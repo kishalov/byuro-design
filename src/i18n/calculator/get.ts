@@ -16,7 +16,7 @@ const loaders: Record<Locale, () => Promise<{ default: CalcSource }>> = {
   ja: () => import("./ja"),
 };
 
-/* Услуги калькулятора — ровно те, что в разделе «Услуги» сайта: название, описание
+/* Услуги калькулятора\u00A0— ровно те, что в разделе «Услуги» сайта: название, описание
    и пункты «Что входит» берутся из основного словаря (services.items), а не дублируются. */
 export async function getCalcDict(locale: Locale): Promise<CalcDict> {
   const [src, site] = await Promise.all([loaders[locale]().then((m) => m.default), getDict(locale)]);

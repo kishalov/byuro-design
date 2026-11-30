@@ -2,10 +2,10 @@ import type { Dict } from "./ru";
 
 const es = {
   meta: {
-    title: "Byuro — diseño y desarrollo que da gusto enseñar",
+    title: "Byuro\u00A0— diseño y desarrollo que da gusto enseñar",
     description:
       "Estudio flexible de diseño y desarrollo para empresas y agencias: branding, webs, apps, chatbots y creatividades con un solo equipo. Para partners: más proyectos sin ampliar el equipo.",
-    ogAlt: "Byuro — diseño y desarrollo en un solo equipo",
+    ogAlt: "Byuro\u00A0— diseño y desarrollo en un solo equipo",
   },
   nav: {
     services: "Servicios",
@@ -20,7 +20,7 @@ const es = {
     openMenu: "Abrir menú",
     closeMenu: "Cerrar menú",
     skip: "Saltar al contenido",
-    home: "Byuro — inicio",
+    home: "Byuro\u00A0— inicio",
     language: "Idioma del sitio",
   },
   cta: {
@@ -54,9 +54,9 @@ const es = {
     toCalc: "Ir a la calculadora",
     prevItem: "Anterior",
     nextItem: "Siguiente",
-    // {n} — число кейсов на сайте (считается автоматически)
+    // {n}\u00A0— число кейсов на сайте (считается автоматически)
     facts: [{ value: "8+", label: "años en diseño y desarrollo" }, { value: "1", label: "equipo en lugar de varios proveedores" }, { value: "{n}", label: "{n, plural, one {proyecto} other {proyectos}} en el portafolio" }],
-    // шоурил — первый слайд в ленте кейсов
+    // шоурил\u00A0— первый слайд в ленте кейсов
     reel: { label: "Showreel", title: "Todo nuestro trabajo en 37 segundos", text: "Un repaso rápido a nuestros proyectos. Para ver cada uno en detalle, sigue deslizando.", next: "Ver casos", soundOn: "Activar sonido", soundOff: "Silenciar", meta: "Vídeo · 37 s", caption: "Lo que hacemos, en breve" },
   },
   hero: {
@@ -152,11 +152,11 @@ const es = {
     },
     items: {
       "dental-clinic": {
-        title: "Clínica dental — diseño y desarrollo web",
+        title: "Clínica dental\u00A0— diseño y desarrollo web",
         client: "Clínica dental (NDA)",
         summary: "Rediseño de la web de una clínica dental: un solo foco en lugar de un collage de fotos de stock, tipografía grande, vidrio 3D y cita en un toque.",
         task: "Hacer la web de la clínica moderna y clara: eliminar el ruido visual, destacar lo importante y simplificar la reserva de citas, sobre todo en el móvil.",
-        solution: ["Quitamos lo que sobraba: un foco por pantalla y un titular a todo lo ancho que se lee en un segundo.", "Sustituimos las fotos de stock por un estilo 3D único —vidrio, cerámica y cromo— y aumentamos el tamaño del texto para que se lea con facilidad.", "Creamos una versión móvil con un solo botón principal: se pide cita en un toque desde la primera pantalla."],
+        solution: ["Quitamos lo que sobraba: un foco por pantalla y un titular a todo lo ancho que se lee en un segundo.", "Sustituimos las fotos de stock por un estilo 3D único\u00A0—vidrio, cerámica y cromo— y aumentamos el tamaño del texto para que se lea con facilidad.", "Creamos una versión móvil con un solo botón principal: se pide cita en un toque desde la primera pantalla."],
         captions: ["Antes: collage de fotos, texto pequeño y demasiados acentos", "Después: un solo foco en lugar de un collage", "Vidrio 3D y tipografía grande", "Versión móvil: cita en un toque", "Visuales 3D en lugar de fotos de stock", "Qué cambiamos"],
         nda: "La marca del cliente está bajo NDA: no mostramos a propósito el nombre ni el logotipo de la clínica.",
         ctaTitle: "¿Quieres un rediseño así?",
@@ -168,7 +168,7 @@ const es = {
         resultVerified: "Todos los resultados están confirmados por la analítica.",
       },
       "telegram-food-delivery": {
-        title: "Entrega de comida — Telegram Mini App",
+        title: "Entrega de comida\u00A0— Telegram Mini App",
         client: "Pizzería",
         summary: "Una mini app dentro de Telegram que funciona como un producto digital independiente: catálogo, carrito, pedido y pago sin instalar nada ni registrarse.",
         task: "Aumentar los ingresos por entrega a domicilio, reducir el abandono al hacer el pedido y aumentar las compras repetidas.",
@@ -233,7 +233,7 @@ const es = {
         client: "Biomavital",
         summary: "Logo, icono, colores, tipografías y soportes para una marca cuyo lema es «Guardianes de la naturaleza, no sus dueños».",
         task: "Crear un signo reconocible que funcione dentro del logo y por sí solo: como favicon, sello o en merch.",
-        solution: ["Un signo triangular hecho de flechas —símbolo del ciclo— integrado en el nombre en lugar de la «O».", "Dos verdes corporativos, las tipografías Jura y Roboto y versiones en blanco y negro del logo y el icono.", "Tarjetas de visita, un folleto en papel kraft y un estampado para camiseta."],
+        solution: ["Un signo triangular hecho de flechas\u00A0—símbolo del ciclo— integrado en el nombre en lugar de la «O».", "Dos verdes corporativos, las tipografías Jura y Roboto y versiones en blanco y negro del logo y el icono.", "Tarjetas de visita, un folleto en papel kraft y un estampado para camiseta."],
         captions: ["Logo e icono", "Tipografías y colores", "Tarjetas y folleto en kraft", "Tarjetas: anverso y reverso", "Folleto y estampado para camiseta"],
       },
       "nibble": {

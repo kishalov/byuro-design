@@ -9,7 +9,7 @@ const sr = {
     eyebrow: "Kalkulator",
     title: "Izračunajte cenu projekta",
     mark: "cenu",
-    lead: "Izaberite usluge i obim — procena i rokovi se odmah preračunavaju. Gotov obračun možete preuzeti kao komercijalnu ponudu ili nam ga poslati uz brif.",
+    lead: "Izaberite usluge i obim\u00A0— procena i rokovi se odmah preračunavaju. Gotov obračun možete preuzeti kao komercijalnu ponudu ili nam ga poslati uz brif.",
     currency: "Cene su izražene u američkim dolarima (USD).",
     disclaimer: "Cena i rokovi su okvirni i biće precizirani nakon analize tehničkog zadatka.",
   },
@@ -30,7 +30,7 @@ const sr = {
   },
   pick: {
     title: "Šta vam je potrebno?",
-    hint: "Izaberite šta vam treba — iznos se računa odmah. Na kartici je početni obim — tačno toliko se dodaje u proračun. Obim možete podesiti u samoj kartici, ali ne morate. Usluge bez cene u cenovniku procenićemo individualno.",
+    hint: "Izaberite šta vam treba\u00A0— iznos se računa odmah. Na kartici je početni obim\u00A0— tačno toliko se dodaje u proračun. Obim možete podesiti u samoj kartici, ali ne morate. Usluge bez cene u cenovniku procenićemo individualno.",
     select: "Izaberi",
     selected: "Izabrano",
     variantsTitle: "Kako pravimo sajt",
@@ -51,7 +51,7 @@ const sr = {
   },
   scope: {
     title: "Precizirajte obim",
-    hint: "Unesite količinu — cena i rokovi se odmah ažuriraju. Nula znači da stavka nije potrebna.",
+    hint: "Unesite količinu\u00A0— cena i rokovi se odmah ažuriraju. Nula znači da stavka nije potrebna.",
     base: "Uvek uključeno",
     core: "Osnovni obim",
     groups: {
@@ -69,8 +69,8 @@ const sr = {
     subtotal: "Ukupno za uslugu",
     zeroHint: "Unesite količinu bar za jednu stavku.",
     partsTitle: "Individualna procena",
-    partsHint: "Za ove poslove nema cene u cenovniku — navešćemo je nakon brifa. Označite šta vam treba:",
-    requestOnlyHint: "Ovu uslugu procenjujemo individualno nakon brifa. Označite šta vam treba — tako ćemo brže pripremiti ponudu.",
+    partsHint: "Za ove poslove nema cene u cenovniku\u00A0— navešćemo je nakon brifa. Označite šta vam treba:",
+    requestOnlyHint: "Ovu uslugu procenjujemo individualno nakon brifa. Označite šta vam treba\u00A0— tako ćemo brže pripremiti ponudu.",
   },
   extras: {
     title: "Opcije i parametri",
@@ -148,11 +148,11 @@ const sr = {
     },
     motion: {
       includes: ["Storiboard ili montaža po gotovom scenariju", "Animacija i montaža", "Izvoz u potrebnim formatima"],
-      excludes: ["Scenario — možete dodati „Koncept / scenario“", "Snimanje i glumci", "Licencirana muzika i stok materijal", "Naracija profesionalnog spikera"],
+      excludes: ["Scenario\u00A0— možete dodati „Koncept / scenario“", "Snimanje i glumci", "Licencirana muzika i stok materijal", "Naracija profesionalnog spikera"],
     },
     ads: {
       includes: ["Dizajn prema brifu i vizuelnom identitetu", "Fajlovi spremni za objavu", "Izvorni fajlovi"],
-      excludes: ["Fotografisanje i plaćene foto-banke", "Tekstovi za kreative", "Podešavanje i vođenje reklama", "Izmene van dogovorenog — po cenovniku"],
+      excludes: ["Fotografisanje i plaćene foto-banke", "Tekstovi za kreative", "Podešavanje i vođenje reklama", "Izmene van dogovorenog\u00A0— po cenovniku"],
     },
     special: {
       includes: [],
@@ -219,7 +219,7 @@ const sr = {
   },
   brief: {
     title: "Brif za Byuro",
-    lead: "Obračun se automatski prilaže uz brif — usluge ne morate ponovo navoditi.",
+    lead: "Obračun se automatski prilaže uz brif\u00A0— usluge ne morate ponovo navoditi.",
     attached: "Priloženi obračun",
     contactsLegend: "Kako da vas kontaktiramo",
     contactsHint: "Navedite bar jedan kontakt: telefon, Telegram ili e-poštu.",
@@ -250,7 +250,7 @@ const sr = {
     sending: "Šaljemo…",
     close: "Zatvori",
     unavailableTitle: "Slanje brifa uskoro",
-    unavailableText: "Povezujemo prijem brifova. Do tada preuzmite ponudu u PDF-u ili kopirajte brif i pošaljite nam ga na Instagramu — ID obračuna {id} već je u tekstu.",
+    unavailableText: "Povezujemo prijem brifova. Do tada preuzmite ponudu u PDF-u ili kopirajte brif i pošaljite nam ga na Instagramu\u00A0— ID obračuna {id} već je u tekstu.",
     copy: "Kopiraj brif",
     copied: "Brif je kopiran",
     instagram: "Pišite nam na Instagramu",
@@ -260,12 +260,12 @@ const sr = {
     sentAt: "Kreirano",
     errors: {
       nameShort: "Kako da vam se obraćamo? Najmanje 2 znaka",
-      nameLong: "Ime je predugačko — do 80 znakova",
+      nameLong: "Ime je predugačko\u00A0— do 80 znakova",
       contactRequired: "Navedite telefon, Telegram ili e-poštu",
       phoneInvalid: "Proverite broj: od 7 do 15 cifara, dozvoljen je +",
-      telegramInvalid: "Telegram korisničko ime: 5–32 znaka — latinica, cifre i _",
+      telegramInvalid: "Telegram korisničko ime: 5–32 znaka\u00A0— latinica, cifre i _",
       emailInvalid: "Proverite e-poštu, na primer: ime@mail.rs",
-      tooLong: "Tekst je predugačak — skratite ga, molimo",
+      tooLong: "Tekst je predugačak\u00A0— skratite ga, molimo",
       consent: "Potrebna je saglasnost da bismo vas kontaktirali",
       emptyCalc: "Dodajte u obračun bar jednu uslugu",
       rate: "Previše pokušaja zaredom. Sačekajte minut i pokušajte ponovo.",

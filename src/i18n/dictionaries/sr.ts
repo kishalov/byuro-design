@@ -3,10 +3,10 @@ import type { Dict } from "./ru";
 /* Srpski, latinica (ekavica) */
 const sr = {
   meta: {
-    title: "Byuro — dizajn i razvoj koje ćete rado pokazati",
+    title: "Byuro\u00A0— dizajn i razvoj koje ćete rado pokazati",
     description:
       "Fleksibilni studio za dizajn i razvoj za kompanije i agencije: brending, sajtovi, aplikacije, čet-botovi i kreative iz jednog tima. Za partnere: više projekata bez širenja tima.",
-    ogAlt: "Byuro — dizajn i razvoj u jednom timu",
+    ogAlt: "Byuro\u00A0— dizajn i razvoj u jednom timu",
   },
   nav: {
     services: "Usluge",
@@ -21,7 +21,7 @@ const sr = {
     openMenu: "Otvori meni",
     closeMenu: "Zatvori meni",
     skip: "Pređi na sadržaj",
-    home: "Byuro — početna",
+    home: "Byuro\u00A0— početna",
     language: "Jezik sajta",
   },
   cta: {
@@ -40,10 +40,10 @@ const sr = {
     collage: {
       stamp: "studio · byuro",
       signature: "s ljubavlju,\ntim Byuro",
-      note: "Složeni zadaci — jednostavna saradnja.",
+      note: "Složeni zadaci\u00A0— jednostavna saradnja.",
       facts: [["8+ godina", "profesionalnog iskustva"], ["Ključ u ruke", "od ideje do lansiranja"], ["Širom sveta", "radimo sa biznisom"]],
     },
-    lead: "Pomažemo da pojednostavite radne procese uz dizajn, razvoj i automatizaciju. Preuzimamo sve — od pronalaženja rešenja do njegove realizacije.",
+    lead: "Pomažemo da pojednostavite radne procese uz dizajn, razvoj i automatizaciju. Preuzimamo sve\u00A0— od pronalaženja rešenja do njegove realizacije.",
     chips: ["Sajtovi", "Aplikacije", "Četbotovi", "Brending", "Reklame", "Moušn"],
     casesTitle: "Naši radovi",
     casesLead: "Sajtovi, aplikacije, brending i reklame za biznis.",
@@ -55,16 +55,16 @@ const sr = {
     toCalc: "Idi na kalkulator",
     prevItem: "Nazad",
     nextItem: "Dalje",
-    // {n} — число кейсов на сайте (считается автоматически)
+    // {n}\u00A0— число кейсов на сайте (считается автоматически)
     facts: [{ value: "8+", label: "godina u dizajnu i razvoju" }, { value: "1", label: "tim umesto više izvođača" }, { value: "{n}", label: "{n, plural, one {projekat} few {projekta} other {projekata}} u portfoliju" }],
-    // шоурил — первый слайд в ленте кейсов
-    reel: { label: "Šoril", title: "Svi radovi za 37 sekundi", text: "Kratak pregled naših projekata. Detaljnije o svakom — listajte dalje.", next: "Listaj projekte", soundOn: "Uključi zvuk", soundOff: "Isključi zvuk", meta: "Video · 37 s", caption: "Ukratko o tome šta radimo" },
+    // шоурил\u00A0— первый слайд в ленте кейсов
+    reel: { label: "Šoril", title: "Svi radovi za 37 sekundi", text: "Kratak pregled naših projekata. Detaljnije o svakom\u00A0— listajte dalje.", next: "Listaj projekte", soundOn: "Uključi zvuk", soundOff: "Isključi zvuk", meta: "Video · 37 s", caption: "Ukratko o tome šta radimo" },
   },
   hero: {
     eyebrow: "Fleksibilni studio za dizajn i razvoj",
     title: "Dizajn i razvoj koje ćete rado pokazati",
     boxed: "rado",
-    lead: "Byuro je studio za kompanije i agencije. Jedan tim radi brending, sajtove, aplikacije, čet-botove i kreative — od ideje do lansiranja.",
+    lead: "Byuro je studio za kompanije i agencije. Jedan tim radi brending, sajtove, aplikacije, čet-botove i kreative\u00A0— od ideje do lansiranja.",
     partnerSticker: "Agencijama: više projekata bez širenja tima",
     hello: "Zdravo!",
     cursorDesign: "dizajn",
@@ -106,7 +106,7 @@ const sr = {
       { id: "graphic", title: "Grafički dizajn", problem: "Prezentacije, štampa i ambalaža zbog kojih vašu kompaniju shvataju ozbiljno.", deliverables: ["Prezentacije", "Štampa", "Ambalaža", "Merč"] },
       { id: "motion", title: "Motion dizajn i animacija", problem: "Složen proizvod objašnjavamo za 30 sekundi i oživljavamo brend u fidu.", deliverables: ["Objašnjavajući video", "Animacija logoa", "Motion za mreže", "3D"] },
       { id: "ads", title: "Reklamne kreative i društvene mreže", problem: "Serije kreativa za lansiranja i testove: jedan stil i formati za svaku platformu.", deliverables: ["Kreative za oglase", "Karuseli", "Stories", "Baneri"] },
-      { id: "special", title: "Digitalni proizvodi i nestandardni zadaci", problem: "Promo stranice, interaktivni sadržaj, specijalni projekti, MVP — kada zadatak ne staje u standardni brif.", deliverables: ["Specijalni projekti", "Interaktivno", "MVP"] },
+      { id: "special", title: "Digitalni proizvodi i nestandardni zadaci", problem: "Promo stranice, interaktivni sadržaj, specijalni projekti, MVP\u00A0— kada zadatak ne staje u standardni brif.", deliverables: ["Specijalni projekti", "Interaktivno", "MVP"] },
     ],
   },
   cases: {
@@ -153,15 +153,15 @@ const sr = {
     },
     items: {
       "dental-clinic": {
-        title: "Stomatološka klinika — dizajn i izrada sajta",
+        title: "Stomatološka klinika\u00A0— dizajn i izrada sajta",
         client: "Stomatološka klinika (NDA)",
         summary: "Redizajn sajta stomatološke klinike: jedan fokus umesto kolaža stok fotografija, krupna tipografija, stakleni 3D i zakazivanje jednim dodirom.",
-        task: "Učiniti sajt klinike modernim i jasnim: ukloniti vizuelni šum, istaći najvažnije i pojednostaviti zakazivanje — naročito na telefonu.",
-        solution: ["Uklonili smo suvišno: jedan fokus po ekranu i naslov preko cele širine koji se pročita za sekundu.", "Stok fotografije zamenili smo jedinstvenim 3D stilom — staklo, keramika i hrom — i povećali tekst da bi se lako čitao.", "Napravili smo mobilnu verziju sa jednim glavnim dugmetom: termin se zakazuje jednim dodirom sa prvog ekrana."],
+        task: "Učiniti sajt klinike modernim i jasnim: ukloniti vizuelni šum, istaći najvažnije i pojednostaviti zakazivanje\u00A0— naročito na telefonu.",
+        solution: ["Uklonili smo suvišno: jedan fokus po ekranu i naslov preko cele širine koji se pročita za sekundu.", "Stok fotografije zamenili smo jedinstvenim 3D stilom\u00A0— staklo, keramika i hrom\u00A0— i povećali tekst da bi se lako čitao.", "Napravili smo mobilnu verziju sa jednim glavnim dugmetom: termin se zakazuje jednim dodirom sa prvog ekrana."],
         captions: ["Pre: kolaž fotografija, sitan tekst i previše akcenata", "Posle: jedan fokus umesto kolaža", "Stakleni 3D i krupna tipografija", "Mobilna verzija: zakazivanje jednim dodirom", "3D vizuali umesto stok fotografija", "Šta smo promenili"],
-        nda: "Brend klijenta je pod NDA — naziv i logo klinike namerno ne prikazujemo.",
+        nda: "Brend klijenta je pod NDA\u00A0— naziv i logo klinike namerno ne prikazujemo.",
         ctaTitle: "Želite ovakav redizajn?",
-        ctaText: "Ostavite zahtev — pogledaćemo vaš sajt i predložiti kako da bude moderniji i pogodniji za zakazivanje.",
+        ctaText: "Ostavite zahtev\u00A0— pogledaćemo vaš sajt i predložiti kako da bude moderniji i pogodniji za zakazivanje.",
         imagesNote: "Slajdovi kejsa su na engleskom, a interfejs sajta na ruskom.",
         resultTitle: "Rezultati redizajna",
         resultParas: ["Redizajn sajta postao je za stomatološku kliniku alat za privlačenje novih pacijenata.", "Povećali smo konverziju posetilaca sajta u ciljne radnje: zahteve, pozive i zakazivanje konsultacija.", "Broj upita je porastao, a praktičniji korisnički tok pomogao je da se izgubi manje potencijalnih pacijenata u fazi izbora usluge."],
@@ -169,11 +169,11 @@ const sr = {
         resultVerified: "Svi rezultati su potvrđeni analitikom.",
       },
       "telegram-food-delivery": {
-        title: "Dostava hrane — Telegram Mini App",
+        title: "Dostava hrane\u00A0— Telegram Mini App",
         client: "Picerija",
         summary: "Mini-aplikacija u Telegramu koja radi kao samostalan digitalni proizvod: katalog, korpa, porudžbina i plaćanje bez instalacije i registracije.",
         task: "Povećati prihod od dostave, smanjiti odustajanje pri poručivanju i povećati broj ponovljenih kupovina.",
-        solution: ["Razvili smo Telegram Mini App u kojoj se jela biraju, poručuju i plaćaju direktno u Telegramu — bez instalacije i registracije.", "Skratili smo put do kupovine: četiri ekrana od prvog dodira do plaćanja.", "Napravili smo pregledan katalog sa kategorijama i filterima i brz tok poručivanja."],
+        solution: ["Razvili smo Telegram Mini App u kojoj se jela biraju, poručuju i plaćaju direktno u Telegramu\u00A0— bez instalacije i registracije.", "Skratili smo put do kupovine: četiri ekrana od prvog dodira do plaćanja.", "Napravili smo pregledan katalog sa kategorijama i filterima i brz tok poručivanja."],
         captions: ["Četiri ekrana: otvori, izaberi kategoriju, izaberi picu, poruči", "Kraći put do kupovine: katalog, korpa i plaćanje u Telegramu"],
         heroAlt: "Naslovna kejsa: interfejs Telegram Mini App za dostavu pice",
         resultsAlt: "Rezultati: prihod +38%, konverzija +32%, ponovljene porudžbine +24%, napuštene korpe −28%",
@@ -192,7 +192,7 @@ const sr = {
       "ads-legal": {
         title: "Kreative za oglase pravnih i migracionih usluga",
         client: "Pravnici u UAE i program boravka u Panami",
-        summary: "Dve serije kreativa: osnivanje firme u UAE i državljanstvo Paname kroz investiciju. Kontrastni vizuelni pristupi jednom cilju — da zaustave skrol.",
+        summary: "Dve serije kreativa: osnivanje firme u UAE i državljanstvo Paname kroz investiciju. Kontrastni vizuelni pristupi jednom cilju\u00A0— da zaustave skrol.",
         task: "Učiniti složene usluge jasnim na prvi pogled: kreativa u fidu ima jednu sekundu da objasni o čemu je reč i zašto kliknuti.",
         solution: ["Serija za pravnika u Dubaiju: 3D objekti i čista tipografija pored bogatog foto-kolaža.", "Serija o državljanstvu Paname: metafore „otvorenih vrata“ i „prozora aviona“ umesto stok pasoša.", "Svaka kreativa ima jednu glavnu poruku, kratku listu prednosti i jasan poziv na akciju."],
         captions: ["Osnivanje firme u UAE: 3D i čista tipografija", "Zakoni UAE: foto-kolaž", "Državljanstvo Paname: „otvorena vrata“", "Državljanstvo Paname: „prozor aviona“"],
@@ -200,7 +200,7 @@ const sr = {
       "realty-ads": {
         title: "Reklamni baneri za investitore u nekretnine",
         client: "Investitori stambenih nekretnina",
-        summary: "Serija banera za prodaju stambenih kompleksa na japanskom, arapskom i engleskom. Jedan cilj — različita tržišta i različita vizuelna kultura.",
+        summary: "Serija banera za prodaju stambenih kompleksa na japanskom, arapskom i engleskom. Jedan cilj\u00A0— različita tržišta i različita vizuelna kultura.",
         task: "Prodati stan sa jednog ekrana: prikazati zgradu, njene glavne prednosti i jasan sledeći korak, uz prilagođavanje jeziku i kulturi svakog tržišta.",
         solution: ["Japanska verzija ima smirenu tipografiju i mnogo prostora, arapska se čita zdesna nalevo i prelazi od skice do gotove zgrade.", "Tri ključne prednosti u ikonama: lokacija, završni radovi, uslovi plaćanja.", "Veliko dugme za poziv na akciju i jedinstvena mreža koja se lako prilagođava novom projektu."],
         captions: ["Japansko tržište: „Kvalitetan prostor u gradu“", "Arapsko tržište: od skice do gotove zgrade", "Izdavanje: „Elevated City Living“", "Vizualizacija za lansiranje projekata"],
@@ -210,7 +210,7 @@ const sr = {
         client: "InOut Games",
         summary: "Stranica konkursa sa nagradnim fondom od 10.000 $: mehanika u četiri koraka, nagrade, pravila i materijali za autore.",
         task: "Objasniti konkurs tako da posle prvog ekrana poželite da snimite video i pošaljete link.",
-        solution: ["Tamni gejming stil i 3D lik brenda u svakoj sekciji.", "Mehanika u četiri koraka, postolje sa nagradama i pravila u ikonama — bez dugih tekstova.", "Dugme za slanje u svakom bloku i odeljak sa alatima za autore."],
+        solution: ["Tamni gejming stil i 3D lik brenda u svakoj sekciji.", "Mehanika u četiri koraka, postolje sa nagradama i pravila u ikonama\u00A0— bez dugih tekstova.", "Dugme za slanje u svakom bloku i odeljak sa alatima za autore."],
         captions: ["Cela landing stranica"],
       },
       "cape-caviar": {
@@ -233,16 +233,16 @@ const sr = {
         title: "Vizuelni identitet eko brenda",
         client: "Biomavital",
         summary: "Logo, ikona, boje, fontovi i materijali za brend sa sloganom „Čuvari prirode, a ne njeni vlasnici“.",
-        task: "Napraviti prepoznatljiv znak koji radi i u logou i samostalno — kao favicon, pečat i na merču.",
-        solution: ["Trouglasti znak od strelica — simbol kruženja, ugrađen u ime umesto slova „O“.", "Dve brend zelene, fontovi Jura i Roboto, crno-bele verzije logoa i ikone.", "Vizitkarte, flajer na kraft papiru i print za majicu."],
+        task: "Napraviti prepoznatljiv znak koji radi i u logou i samostalno\u00A0— kao favicon, pečat i na merču.",
+        solution: ["Trouglasti znak od strelica\u00A0— simbol kruženja, ugrađen u ime umesto slova „O“.", "Dve brend zelene, fontovi Jura i Roboto, crno-bele verzije logoa i ikone.", "Vizitkarte, flajer na kraft papiru i print za majicu."],
         captions: ["Logo i ikona", "Fontovi i boje", "Vizitkarte i flajer na kraftu", "Vizitkarte: prednja i zadnja strana", "Flajer i print za majicu"],
       },
       "nibble": {
         title: "Vizuelni identitet za kafić-pekaru",
         client: "Nibble",
         summary: "Logo, maskota-kroasan, set nalepnica i nosioci brenda za kafić-pekaru sa sloganom „Coffee, pastries, good mood“.",
-        task: "Napraviti brend koji se smeje: topao i prijateljski, a prepoznatljiv na prvi pogled – na čaši, kesi i natpisu.",
-        solution: ["Bucmast ručno ispisan logo i maskota – kroasan sa očima koji „šeta“ po svim nosiocima.", "Paleta tamnozelene, krem i roze boje, šahovska šara i monogram N.", "Set nalepnica, čaša za kafu, kesa sa oblikovanom etiketom i svetleći natpis."],
+        task: "Napraviti brend koji se smeje: topao i prijateljski, a prepoznatljiv na prvi pogled\u00A0– na čaši, kesi i natpisu.",
+        solution: ["Bucmast ručno ispisan logo i maskota\u00A0– kroasan sa očima koji „šeta“ po svim nosiocima.", "Paleta tamnozelene, krem i roze boje, šahovska šara i monogram N.", "Set nalepnica, čaša za kafu, kesa sa oblikovanom etiketom i svetleći natpis."],
         captions: ["Logo i maskota-kroasan", "Set nalepnica", "Čaša za kafu", "Kesa sa oblikovanom etiketom", "Natpis"],
       },
       "petal-punk": {
@@ -250,7 +250,7 @@ const sr = {
         client: "Petal Punk, Tbilisi",
         summary: "Logo, poster i vizit-karte za cvećaru u Tbilisiju: drzak pank karakter umesto uobičajene cvetne nežnosti.",
         task: "Izdvojiti radnju od konkurenata u pastelnim tonovima brendom koji se pamti na prvi pogled.",
-        solution: ["Logo sa oštrim serifima i neon roze na crnoj — estetika pank plakata.", "Hromirani anturijum — 3D simbol brenda na roze zvezdi.", "Komplet vizit-karata: roze sa logom, crna sa uslugama i kontaktima, srebrna sa simbolom."],
+        solution: ["Logo sa oštrim serifima i neon roze na crnoj\u00A0— estetika pank plakata.", "Hromirani anturijum\u00A0— 3D simbol brenda na roze zvezdi.", "Komplet vizit-karata: roze sa logom, crna sa uslugama i kontaktima, srebrna sa simbolom."],
         captions: ["Poster: logo i buket u betonskoj vazi", "Komplet vizit-karata"],
       },
       "safin-workshop": {
@@ -265,8 +265,8 @@ const sr = {
         title: "Reklamni moušn video snimci",
         client: "Agencija za nekretnine, Conexus Crypto, fastotc i stručnjak za oglase",
         summary: "Četiri vertikalna videa za društvene mreže i oglase: promo agencije za nekretnine, kripto menjačnice, servisa za plaćanje i ličnog brenda stručnjaka za oglase.",
-        task: "Privući pažnju u prvim sekundama i za 15–35 sekundi objasniti proizvod — čak i kad se video gleda bez zvuka.",
-        solution: ["Kinetička tipografija i 3D objekti: svaki kadar se razume bez zvuka.", "Poseban vizuelni jezik za svaki brend — od neon roze promoa do kolaža u mixed media stilu.", "Na kraju svakog videa jasan poziv: ostavite zahtev ili pišite na Telegram."],
+        task: "Privući pažnju u prvim sekundama i za 15–35 sekundi objasniti proizvod\u00A0— čak i kad se video gleda bez zvuka.",
+        solution: ["Kinetička tipografija i 3D objekti: svaki kadar se razume bez zvuka.", "Poseban vizuelni jezik za svaki brend\u00A0— od neon roze promoa do kolaža u mixed media stilu.", "Na kraju svakog videa jasan poziv: ostavite zahtev ili pišite na Telegram."],
         captions: ["Promo marketinške agencije za nekretnine", "Conexus Crypto: menjačnica valuta i kriptovaluta", "Reklama stručnjaka za oglase: kolaž i mixed media", "fastotc: rešenja za plaćanje za menjačnice"],
       },
     },
@@ -305,11 +305,11 @@ const sr = {
       "Ne želim da zapošljavam ljude",
       "Odgovaram za rezultat, ali ne kontrolišem kvalitet landing stranice",
     ],
-    painsMascotAlt: "Maskota studija Byuro ljutito se mršti — tako izgleda odbijen projekat",
+    painsMascotAlt: "Maskota studija Byuro ljutito se mršti\u00A0— tako izgleda odbijen projekat",
     answerTitle: "Naš odgovor",
     benefits: [
       { title: "Klijenti su vaši", text: "Ne preotimamo klijente i ne obraćamo im se mimo vas. To piše u uslovima." },
-      { title: "Prihod od svake porudžbine", text: "Dovedite klijenta jednom — procenat dobijate od svake njegove porudžbine, uključujući ponovljene." },
+      { title: "Prihod od svake porudžbine", text: "Dovedite klijenta jednom\u00A0— procenat dobijate od svake njegove porudžbine, uključujući ponovljene." },
       { title: "Transparentna provizija", text: "Iznos provizije i uslove isplate dogovaramo unapred, pismeno." },
       { title: "Više usluga bez zapošljavanja", text: "Prihvatite projekte koje ste ranije odbijali i ponudite klijentima više." },
       { title: "Fleksibilan tim", text: "Uključujemo se u pojedinačne zadatke ili cele projekte bilo koje veličine." },
@@ -318,8 +318,8 @@ const sr = {
     bigStatement: "Dizajn i razvoj su naša briga. Klijenti su vaši.",
     stepsTitle: "Kako funkcioniše",
     steps: [
-      { title: "Prosleđujete zadatak", text: "Klijentu treba sajt, brending ili bot — pošaljete nam brif." },
-      { title: "Dogovaramo uslove", text: "Format, cenu, rokove i vašu proviziju — pismeno." },
+      { title: "Prosleđujete zadatak", text: "Klijentu treba sajt, brending ili bot\u00A0— pošaljete nam brif." },
+      { title: "Dogovaramo uslove", text: "Format, cenu, rokove i vašu proviziju\u00A0— pismeno." },
       { title: "Byuro radi projekat", text: "Produkcija je na nama, komunikacija ide po dogovorenoj šemi." },
       { title: "Dobijate procenat", text: "Od plaćenog projekta i od svake sledeće porudžbine klijenta." },
     ],
@@ -365,7 +365,7 @@ const sr = {
       { title: "Lansiramo", text: "Pomažemo oko objavljivanja i predajemo izvorne fajlove. Ako treba, ostajemo na podršci.", output: "Lansiranje i fajlovi" },
     ],
     principles: [
-      { title: "Jedan kontakt", text: "Jedna osoba zna ceo projekat — nema prosleđivanja mejlova između izvođača." },
+      { title: "Jedan kontakt", text: "Jedna osoba zna ceo projekat\u00A0— nema prosleđivanja mejlova između izvođača." },
       { title: "Iskreno o rokovima", text: "Ako je rok ugrožen, saznaćete odmah, a ne na dan predaje." },
       { title: "Rešenje pre „vau“", text: "Ne obećavamo „vau“ kada treba da radi. Mada nam češće uspe i jedno i drugo." },
     ],
@@ -374,7 +374,7 @@ const sr = {
     eyebrow: "O studiju",
     title: "Mali studio sa sopstvenim rukopisom",
     text: [
-      "Mi smo dizajneri i programeri sa više od osam godina iskustva na projektima za ruske i međunarodne kompanije — od kripto startapa do investitora i klinika.",
+      "Mi smo dizajneri i programeri sa više od osam godina iskustva na projektima za ruske i međunarodne kompanije\u00A0— od kripto startapa do investitora i klinika.",
       "Dovoljno smo mali da svaki projekat vodimo lično, a dovoljno veliki da zadatak završimo od brenda do sajta koji radi.",
     ],
     stats: [
@@ -439,7 +439,7 @@ const sr = {
     projectTabShort: "Projekat",
     partnerTab: "Želim da postanem partner",
     partnerTabShort: "Partnerstvo",
-    project: { title: "Opišite zadatak", lead: "Par rečenica o projektu — javićemo se sa pitanjima, a posle poziva poslati pismenu procenu.", steps: ["Pošaljete upit", "Razgovaramo i analiziramo zadatak", "Šaljemo procenu: obim, rokovi, cena"] },
+    project: { title: "Opišite zadatak", lead: "Par rečenica o projektu\u00A0— javićemo se sa pitanjima, a posle poziva poslati pismenu procenu.", steps: ["Pošaljete upit", "Razgovaramo i analiziramo zadatak", "Šaljemo procenu: obim, rokovi, cena"] },
     partner: { title: "Zarađujmo zajedno", lead: "Recite nam čime se bavite i šta vam klijenti traže. Razgovaraćemo o formatu i uslovima.", steps: ["Pošaljete upit", "Razgovaramo o modelu i uslovima", "Dogovor stavljamo na papir"] },
     direct: "Ili nam pišite direktno",
     telegram: "Pišite na Telegramu",
@@ -449,8 +449,8 @@ const sr = {
   // блок «Как с вами связаться» в формах (телефон с кодом страны, мессенджер с ником)
   contactFields: {
     legend: "Kako da vas kontaktiramo",
-    hint: "Telefon ili korisničko ime u mesindžeru — kako vam je zgodnije. Dovoljno je jedno.",
-    hintWithEmail: "Telefon, korisničko ime u mesindžeru ili email — dovoljno je jedno.",
+    hint: "Telefon ili korisničko ime u mesindžeru\u00A0— kako vam je zgodnije. Dovoljno je jedno.",
+    hintWithEmail: "Telefon, korisničko ime u mesindžeru ili email\u00A0— dovoljno je jedno.",
     phone: "Telefon",
     phonePh: "Broj telefona",
     country: "Zemlja telefona",
@@ -463,8 +463,8 @@ const sr = {
     network: "Gde da vam pišemo",
     handle: "Korisničko ime na {network}",
     errors: {
-      contactRequired: "Unesite telefon ili korisničko ime — bar jedno",
-      contactRequiredEmail: "Unesite telefon, korisničko ime ili email — bar jedno",
+      contactRequired: "Unesite telefon ili korisničko ime\u00A0— bar jedno",
+      contactRequiredEmail: "Unesite telefon, korisničko ime ili email\u00A0— bar jedno",
       phoneTooShort: "Nedostaju cifre. Primer: {example}",
       phoneTooLong: "Previše cifara. Primer: {example}",
       phoneInvalid: "Proverite broj. Primer: {example}",
@@ -507,7 +507,7 @@ const sr = {
     sending: "Šaljemo…",
     note: "Obično je dovoljno par rečenica, ostalo ćemo u razgovoru.",
     preview: "Ovo je pregled: provera polja radi, ali se upiti odavde ne šalju. Slanje će biti uključeno posle objavljivanja sajta.",
-    previewOk: "Sva polja su ispravno popunjena. U pregledu se upit ne šalje — na objavljenom sajtu stiže timu.",
+    previewOk: "Sva polja su ispravno popunjena. U pregledu se upit ne šalje\u00A0— na objavljenom sajtu stiže timu.",
     projectSuccessTitle: "Upit je stigao",
     projectSuccessText: "Javićemo vam se preko navedenog kontakta da razgovaramo o zadatku i dogovorimo poziv.",
     partnerSuccessTitle: "Hvala, primili smo",
@@ -516,10 +516,10 @@ const sr = {
     honeypot: "Sajt",
     errors: {
       nameShort: "Kako da vam se obraćamo? Najmanje 2 znaka",
-      nameLong: "Ime je predugo — najviše 80 znakova",
+      nameLong: "Ime je predugo\u00A0— najviše 80 znakova",
       contactEmpty: "Ostavite telefon, imejl ili Telegram nadimak",
       contactInvalid: "Izgleda kao greška u kucanju. Primer: @nadimak, +381 60 000 0000 ili ime@mail.rs",
-      messageLong: "Najviše 2000 znakova — ostalo ćemo u razgovoru",
+      messageLong: "Najviše 2000 znakova\u00A0— ostalo ćemo u razgovoru",
       role: "Izaberite čime se bavite",
       consent: "Potrebna nam je vaša saglasnost da vas kontaktiramo",
       rate: "Previše pokušaja zaredom. Sačekajte minut i pokušajte ponovo.",
@@ -527,8 +527,8 @@ const sr = {
       generic: "Upit nije poslat. Pokušajte ponovo ili nam pišite direktno.",
       network: "Nema veze sa serverom. Proverite internet i pokušajte ponovo ili nam pišite direktno.",
     },
-    sadAlt: "Maskota studija Byuro je tužna — upit nije poslat",
-    happyAlt: "Maskota studija Byuro se raduje — upit je poslat",
+    sadAlt: "Maskota studija Byuro je tužna\u00A0— upit nije poslat",
+    happyAlt: "Maskota studija Byuro se raduje\u00A0— upit je poslat",
   },
   footer: {
     tagline: "Dizajn i razvoj koje ćete rado pokazati.",
@@ -545,7 +545,7 @@ const sr = {
     intro: "Ova politika opisuje koje podatke sajt studija Byuro prikuplja i kako se koriste.",
     sections: [
       { h: "Koje podatke dobijamo", p: "Preko formi na sajtu: ime, kontakt i tekst poruke, ako ste je ostavili." },
-      { h: "Zaštita formi od spama", p: "Da bismo odstranili botove, pri slanju forme sajt proverava vreme popunjavanja, učestalost upita i tip uređaja, a može da koristi i Cloudflare Turnstile (Cloudflare, Inc.) — obično neprimetno i bez reklamnih kolačića. Uz upit čuvamo tehničke podatke: vreme, oznake izvora (UTM), tip uređaja i pregledač, zemlju i rezultat provere. IP adresa se čuva samo kao nepovratan pseudonim i najduže 30 dana." },
+      { h: "Zaštita formi od spama", p: "Da bismo odstranili botove, pri slanju forme sajt proverava vreme popunjavanja, učestalost upita i tip uređaja, a može da koristi i Cloudflare Turnstile (Cloudflare, Inc.)\u00A0— obično neprimetno i bez reklamnih kolačića. Uz upit čuvamo tehničke podatke: vreme, oznake izvora (UTM), tip uređaja i pregledač, zemlju i rezultat provere. IP adresa se čuva samo kao nepovratan pseudonim i najduže 30 dana." },
       { h: "Zašto", p: "Samo da bismo odgovorili na upit i razgovarali o projektu ili saradnji. Podatke ne prosleđujemo trećim licima radi reklame." },
       { h: "Kolačići i analitika", p: "Ako dozvolite analitiku, sajt koristi Yandex Metricu (YANDEX LLC). Ona postavlja kolačiće i prikuplja podatke o poseti: pregledane stranice, izvor posete, uređaj i pregledač, IP adresu, klikove i skrolovanje. Imena, kontakti i tekstovi upita se ne šalju u Metricu. Ove podatke koristimo da poboljšamo sajt. Bez vaše saglasnosti Metrica se ne učitava. Odluku možete promeniti preko „Podešavanja kolačića“ na dnu svake stranice." },
       { h: "Kako povući saglasnost", p: "Pišite nam na bilo koji način iz odeljka Kontakt i obrisaćemo vaše podatke." },

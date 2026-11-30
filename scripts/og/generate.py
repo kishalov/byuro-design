@@ -1,7 +1,7 @@
 """OG-картинки 1200×630 для соцсетей и мессенджеров.
 
 Что делает:
-  • public/og/home-<locale>.png — обложка сайта на каждом языке (заголовок героя, маскот, стикеры);
+  • public/og/home-<locale>.png — обложка сайта на каждом языке (заголовок первого экрана и бумажный коллаж со штампом);
   • public/og/case-<slug>.jpg   — обложка каждого кейса: та же композиция, что на карточке сайта, + логотип.
 
 Как запустить (после добавления кейса или смены заголовка):
@@ -22,41 +22,31 @@ W, H = 1200, 630
 LOGO = '<span class="og-logo">БЮР<i></i></span>'
 
 CSS = """
-html,body{margin:0!important;padding:0!important;background:#F1ECE2!important;overflow:hidden!important}
+html,body{margin:0!important;padding:0!important;background:#F4EFE7!important;overflow:hidden!important}
 body>*:not(#og){display:none!important}
-#og{position:fixed;inset:0 auto auto 0;width:1200px;height:630px;overflow:hidden;background:#F1ECE2;color:#121212;z-index:2147483647;
-  background-image:radial-gradient(circle,rgb(18 18 18 / .13) 1.5px,transparent 1.7px);background-size:26px 26px}
+#og{position:fixed;inset:0 auto auto 0;width:1200px;height:630px;overflow:hidden;background:#F4EFE7;color:#292924;z-index:2147483647}
+#og::before{content:"";position:absolute;inset:0;background:url(/noise.png) repeat;background-size:128px;opacity:.35;mix-blend-mode:multiply;pointer-events:none}
 .og-logo{font-family:var(--font-display);font-weight:900;font-size:34px;letter-spacing:-.02em;display:inline-flex;align-items:baseline;line-height:1}
-.og-logo i{display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#FF4D2E;margin-left:.08em}
+.og-logo i{display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#EE7438;margin-left:.08em}
 #og .top{position:absolute;left:68px;top:58px;display:flex;align-items:center;gap:22px}
-#og .eb{font-family:'JetBrains Mono',monospace;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:#5F5A52;
-  padding:8px 14px;border:2px dashed #8C867B;border-radius:999px;white-space:nowrap;max-width:610px;overflow:hidden;text-overflow:ellipsis}
-#og h1{position:absolute;left:68px;top:150px;width:640px;height:300px;margin:0;display:flex;align-items:center}
-#og h1 span.t{font-family:var(--font-display);font-weight:800;letter-spacing:-.03em;line-height:1.02;text-wrap:balance}
-:lang(hi) #og h1 span.t{letter-spacing:0;line-height:1.3}
-:lang(zh) #og h1 span.t,:lang(ja) #og h1 span.t{letter-spacing:.02em;line-height:1.2;font-family:var(--font-display),"Noto Sans CJK SC","Noto Sans CJK JP",sans-serif;font-weight:900}
+#og .eb{font-family:var(--font-display);font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;color:#5D5C51;
+  display:inline-flex;align-items:center;gap:10px;white-space:nowrap;max-width:560px;overflow:hidden;text-overflow:ellipsis}
+#og .eb::before{content:"";width:9px;height:9px;border-radius:50%;background:#EE7438;flex:none}
+#og h1{position:absolute;left:68px;top:150px;width:540px;height:380px;margin:0;display:flex;align-items:center}
+#og h1 span.t{font-family:var(--font-serif);font-weight:600;letter-spacing:-.012em;line-height:1.04;text-wrap:balance}
+#og h1 em{font-style:italic;font-weight:500}
+#og h1 .dot{display:inline-block;width:.2em;height:.2em;border-radius:50%;background:#EE7438;margin-left:.06em}
+:lang(hi) #og h1 span.t{line-height:1.3}
+:lang(zh) #og h1 span.t,:lang(ja) #og h1 span.t{letter-spacing:.02em;line-height:1.25}
 :lang(ja) #og h1 span.t{word-break:auto-phrase}
-#og .sel{position:relative;display:inline-block;white-space:nowrap;line-height:1;padding:0 .06em;outline:3px solid #FF4D2E;outline-offset:.05em}
-#og .sel b{position:absolute;width:12px;height:12px;background:#fff;border:3px solid #FF4D2E}
-#og .chips{position:absolute;left:62px;bottom:52px;display:flex;flex-wrap:wrap;gap:10px;max-width:660px}
-#og .chip{font-family:var(--font-display);font-weight:700;font-size:19px;padding:10px 18px;border-radius:999px;border:3px solid #fff;
-  background:#fff;box-shadow:0 10px 22px -8px rgb(18 18 18 / .3);line-height:1.1}
-#og .chip.ink{background:#121212;color:#F1ECE2}
-#og .chip.coral{background:#FF4D2E;color:#121212}
-#og .chip.sand{background:#E4DCCD}
-#og .disc{position:absolute;right:-70px;bottom:-150px;width:600px;height:600px;border-radius:50%;background:#FF4D2E}
-#og .ring{position:absolute;right:-110px;bottom:-190px;width:680px;height:680px;border-radius:50%;border:3px dashed rgb(18 18 18 / .35)}
-#og .masc{position:absolute;right:58px;bottom:-6px;height:470px}
-#og .bub{position:absolute;right:360px;top:120px;font-family:var(--font-display);font-weight:800;font-size:26px;background:#fff;border:3px solid #121212;
-  padding:12px 22px;border-radius:26px 26px 26px 6px;transform:rotate(-6deg);box-shadow:5px 6px 0 #121212}
-#og .star{position:absolute;right:420px;top:400px;width:46px;height:46px;background:#121212;
-  clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+#og .art{position:absolute;right:50px;top:50px;width:480px}
 /* кейс */
-#og.case{background:#F1ECE2}
+#og.case{background:#F4EFE7}
+#og.case::before{display:none}
 #og .cover{position:absolute;inset:0}
 #og .cover>*{width:100%!important;height:100%!important;aspect-ratio:auto!important;border-radius:0!important;box-shadow:none!important}
-#og .badge{position:absolute;left:34px;bottom:30px;z-index:30;background:#121212;color:#F1ECE2;padding:14px 22px;border-radius:999px;
-  box-shadow:0 12px 26px -10px rgb(0 0 0 / .55);border:3px solid #fff}
+#og .badge{position:absolute;left:34px;bottom:30px;z-index:30;background:#F4EFE7;color:#292924;padding:14px 22px;border-radius:999px;
+  box-shadow:0 12px 26px -10px rgb(0 0 0 / .45)}
 #og .badge .og-logo{font-size:28px}
 """
 
@@ -77,23 +67,22 @@ async def fit(page):
 
 async def home(page, loc, t):
     await page.goto(f"{BASE}/{loc}/", wait_until="networkidle")
-    title, boxed = html.escape(t["title"]), html.escape(t["boxed"])
-    title = title.replace(boxed, f'<span class="sel">{boxed}<b></b><b></b><b></b><b></b></span>', 1)
-    tones = ["ink", "coral", "", "sand"]
-    chips = "".join(f'<span class="chip {tones[i % 4]}" style="transform:rotate({[-3, 2, -1.5, 3][i % 4]}deg)">{html.escape(c)}</span>'
-                    for i, c in enumerate(t["categories"]))
+    title, mark = html.escape(t["title"]), html.escape(t["mark"])
+    if mark and mark in title:
+        title = title.replace(mark, f"<em>{mark}</em>", 1)
     markup = f"""<div id="og">
       <div class="top">{LOGO}<span class="eb">{html.escape(t['eyebrow'])}</span></div>
-      <h1><span class="t">{title}</span></h1>
-      <div class="chips">{chips}</div>
-      <div class="ring"></div><div class="disc"></div>
-      <span class="star"></span>
-      <img class="masc" src="/mascot/happy-640.webp" alt="">
-      <span class="bub">{html.escape(t['hello'])}</span>
+      <h1><span class="t">{title}<span class="dot"></span></span></h1>
+      <div class="art"></div>
     </div>"""
-    await page.evaluate("([css, m]) => { const s = document.createElement('style'); s.textContent = css; document.head.append(s); document.body.insertAdjacentHTML('beforeend', m); }", [CSS, markup])
+    await page.evaluate("""([css, m]) => {
+      const s = document.createElement('style'); s.textContent = css; document.head.append(s);
+      document.body.insertAdjacentHTML('beforeend', m);
+      // бумажный коллаж первого экрана — тот же, что на сайте
+      const art = document.querySelector('#hero [class*="@container"]');
+      if (art) document.querySelector('#og .art').append(art);
+    }""", [CSS, markup])
     await page.evaluate("document.fonts.ready")
-    await page.wait_for_function("[...document.images].filter(i=>i.closest('#og')).every(i=>i.complete && i.naturalWidth)")
     await fit(page)
     await page.wait_for_timeout(150)
     await page.screenshot(path=str(OUT / f"home-{loc}.png"), clip={"x": 0, "y": 0, "width": W, "height": H})

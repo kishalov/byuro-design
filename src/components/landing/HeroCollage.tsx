@@ -45,7 +45,7 @@ export function HeroCollage({ t }: { t: C }) {
       </div>
 
       {/* голубой стикер: опыт */}
-      <Fact f={t.facts[0]} className="top-[1%] left-[39%] h-[30%] w-[22%] -rotate-1 bg-sky text-white" />
+      <Fact f={t.facts[0]} className="top-[1%] left-[39%] h-[30%] w-[22%] -rotate-1 bg-sky text-ink" />
 
       {/* рыжий стикер: под ключ */}
       <Fact f={t.facts[1]} className="bottom-[2%] left-[24%] h-[25%] w-[44%] rotate-[0.8deg] bg-coral text-ink" />

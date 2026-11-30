@@ -1,7 +1,7 @@
 import type { Dict } from "@/i18n/dictionaries/ru";
 import type { CaseCategory, CaseCover, CaseMedia, CooperationFormat, Img, Industry } from "./types";
 
-/* Реальные работы студии. Тексты — в словарях (dict.cases.items[slug]).
+/* Реальные работы студии. Тексты\u00A0— в словарях (dict.cases.items[slug]).
    Формат сотрудничества и результаты не указаны: данных пока нет,
    поэтому на сайте они не выводятся (не придумываем). */
 
@@ -14,8 +14,8 @@ export type CaseBase = {
   industry?: Industry;
   format?: CooperationFormat;
   tags: TagKey[];
-  /** Только подтверждённые результаты (доли: 0.38 = +38 %); null — честная заглушка.
-      Подписи — в словаре: dict.cases.items[slug].metrics[key] */
+  /** Только подтверждённые результаты (доли: 0.38 = +38 %); null\u00A0— честная заглушка.
+      Подписи\u00A0— в словаре: dict.cases.items[slug].metrics[key] */
   results: { value: number; key: string }[] | null;
   /** Не показывать блок «Результат» на странице кейса (по просьбе клиента) */
   hideResult?: boolean;
@@ -34,11 +34,11 @@ const nibble = (
   [[1, 1483], [2, 1379], [3, 1500], [4, 1374], [5, 1137]] as const
 ).map(([i, h]) => img(`nibble-${i}`, 1200, h, [600, 1200]));
 const petal = [img("petal-1", 960, 1280, [600, 960]), img("petal-2", 1280, 853, [800, 1280])];
-// Японский баннер — первым (по просьбе студии)
+// Японский баннер\u00A0— первым (по просьбе студии)
 const realty = [1, 2, 3, 4].map((i) => img(`realty-${i}`, 1080, 1350, [540, 1080]));
-// Ролики: pepperpromo — первым и самым заметным
+// Ролики: pepperpromo\u00A0— первым и самым заметным
 const reel = [1, 2, 3, 4].map((i) => ({ src: `/cases/reel-${i}.mp4`, poster: img(`reel-${i}-poster`, 720, 1280, [360, 720]) }));
-// Telegram Mini App: готовые слайды 2250×1800 (оригиналы — assets/originals/telegram-food-delivery)
+// Telegram Mini App: готовые слайды 2250×1800 (оригиналы\u00A0— assets/originals/telegram-food-delivery)
 const tg = [1, 2, 3, 4, 5].map((i): Img => ({ base: `tgfood-${i}`, w: 2250, h: 1800, widths: [750, 1125, 1500, 2250], avif: true }));
 const tgCover: Img = { base: "tgfood-cover", w: 2090, h: 1000, widths: [800, 1400, 2090], avif: true }; // кадр из слайда 02
 // Стоматология (NDA): 6 слайдов 1024×1280; на 6-м CTA заменён на «оставьте заявку внизу сайта»
@@ -112,7 +112,7 @@ export const cases: CaseBase[] = [
     industry: "health",
     tags: ["webDesign", "ui", "frontend"],
     results: null,
-    // свой синий фон кейса; сверху — «стало»
+    // свой синий фон кейса; сверху\u00A0— «стало»
     cover: { kind: "collage", images: [dental[0], dental[1], dental[3], dental[4]], front: 1, surface: "#1E4BFE" },
     gallery: dental.map((image) => ({ kind: "image", image })),
     layout: "pairs",

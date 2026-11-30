@@ -1,5 +1,5 @@
 /* Мини-реализация ICU MessageFormat: {var}, {n, plural, one {...} few {...} other {...}}
-   и # внутри plural. Правила множественного числа — из Intl.PluralRules,
+   и # внутри plural. Правила множественного числа\u00A0— из Intl.PluralRules,
    поэтому корректны для всех языков (ru: one/few/many, ja/zh: other и т. д.). */
 
 type Vars = Record<string, string | number>;

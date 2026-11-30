@@ -30,7 +30,7 @@ const fr = {
   },
   pick: {
     title: "De quoi avez-vous besoin ?",
-    hint: "Choisissez ce dont vous avez besoin : le total se calcule aussitôt. Chaque carte indique le volume de départ — exactement ce qui s’ajoute. Vous pouvez ajuster le volume directement dans la carte, sans obligation. Les services sans prix dans notre grille sont chiffrés sur devis.",
+    hint: "Choisissez ce dont vous avez besoin : le total se calcule aussitôt. Chaque carte indique le volume de départ\u00A0— exactement ce qui s’ajoute. Vous pouvez ajuster le volume directement dans la carte, sans obligation. Les services sans prix dans notre grille sont chiffrés sur devis.",
     select: "Choisir",
     selected: "Choisi",
     variantsTitle: "Comment nous réalisons le site",
@@ -69,7 +69,7 @@ const fr = {
     subtotal: "Total du service",
     zeroHint: "Indiquez une quantité pour au moins un élément.",
     partsTitle: "Sur devis",
-    partsHint: "Ces travaux n’ont pas de prix dans notre grille — nous les chiffrerons après le brief. Cochez ce dont vous avez besoin :",
+    partsHint: "Ces travaux n’ont pas de prix dans notre grille\u00A0— nous les chiffrerons après le brief. Cochez ce dont vous avez besoin :",
     requestOnlyHint: "Nous chiffrons ce service sur devis après le brief. Cochez ce dont vous avez besoin pour que nous préparions la proposition plus vite.",
   },
   extras: {
@@ -148,11 +148,11 @@ const fr = {
     },
     motion: {
       includes: ["Storyboard ou montage d’après un script fourni", "Animation et montage", "Export dans les formats nécessaires"],
-      excludes: ["Script — vous pouvez ajouter « Concept / script »", "Tournage et acteurs", "Musique sous licence et banques d’images", "Voix off par un comédien professionnel"],
+      excludes: ["Script\u00A0— vous pouvez ajouter « Concept / script »", "Tournage et acteurs", "Musique sous licence et banques d’images", "Voix off par un comédien professionnel"],
     },
     ads: {
       includes: ["Design selon votre brief et votre charte", "Fichiers prêts à publier", "Fichiers sources"],
-      excludes: ["Shooting photo et banques d’images payantes", "Textes des visuels", "Configuration et gestion des campagnes", "Retouches au-delà du convenu — selon la grille tarifaire"],
+      excludes: ["Shooting photo et banques d’images payantes", "Textes des visuels", "Configuration et gestion des campagnes", "Retouches au-delà du convenu\u00A0— selon la grille tarifaire"],
     },
     special: {
       includes: [],
@@ -219,7 +219,7 @@ const fr = {
   },
   brief: {
     title: "Brief pour Byuro",
-    lead: "Le calcul est joint automatiquement au brief — inutile de ressaisir les services.",
+    lead: "Le calcul est joint automatiquement au brief\u00A0— inutile de ressaisir les services.",
     attached: "Calcul joint",
     contactsLegend: "Comment vous joindre",
     contactsHint: "Indiquez au moins un contact : téléphone, Telegram ou e-mail.",
@@ -250,7 +250,7 @@ const fr = {
     sending: "Envoi…",
     close: "Fermer",
     unavailableTitle: "L’envoi du brief arrive bientôt",
-    unavailableText: "Nous mettons en place la réception des briefs. En attendant, téléchargez la proposition en PDF ou copiez le brief et envoyez-le-nous sur Instagram — l’ID du calcul {id} figure déjà dans le texte.",
+    unavailableText: "Nous mettons en place la réception des briefs. En attendant, téléchargez la proposition en PDF ou copiez le brief et envoyez-le-nous sur Instagram\u00A0— l’ID du calcul {id} figure déjà dans le texte.",
     copy: "Copier le brief",
     copied: "Brief copié",
     instagram: "Nous écrire sur Instagram",
@@ -260,12 +260,12 @@ const fr = {
     sentAt: "Créé le",
     errors: {
       nameShort: "Comment vous appeler ? 2 caractères minimum",
-      nameLong: "Nom trop long — 80 caractères maximum",
+      nameLong: "Nom trop long\u00A0— 80 caractères maximum",
       contactRequired: "Indiquez un téléphone, un Telegram ou un e-mail",
       phoneInvalid: "Vérifiez le numéro : de 7 à 15 chiffres, + autorisé",
-      telegramInvalid: "Pseudo Telegram : 5 à 32 caractères — lettres latines, chiffres et _",
+      telegramInvalid: "Pseudo Telegram : 5 à 32 caractères\u00A0— lettres latines, chiffres et _",
       emailInvalid: "Vérifiez l’e-mail, par ex. nom@mail.fr",
-      tooLong: "Texte trop long — merci de le raccourcir",
+      tooLong: "Texte trop long\u00A0— merci de le raccourcir",
       consent: "Votre accord est nécessaire pour que nous puissions vous contacter",
       emptyCalc: "Ajoutez au moins un service au calcul",
       rate: "Trop de tentatives d’affilée. Patientez une minute et réessayez.",

@@ -7,10 +7,9 @@ async function main() {
   for (const l of localeCodes) {
     const d = (await import(`../../src/i18n/dictionaries/${l}.ts`)).default;
     (out.locales as Record<string, unknown>)[l] = {
-      title: d.hero.title,
-      boxed: d.hero.boxed,
-      eyebrow: d.hero.eyebrow,
-      hello: d.hero.hello,
+      title: d.landing.title,
+      mark: d.landing.mark,
+      eyebrow: d.landing.eyebrow,
       categories: Object.values(d.cases.categories),
     };
   }

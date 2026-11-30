@@ -25,9 +25,9 @@ def svg(size=512, rx=112, scale_k=1.0):
     tr = f'translate({x0:.2f} {base + ymin * k:.2f}) scale({k:.5f} {-k:.5f})'
     r = f' rx="{rx}"' if rx else ''
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {S} {S}">'
-            f'<rect width="{S}" height="{S}"{r} fill="#121212"/>'
-            f'<path transform="{tr}" fill="#F1ECE2" d="{d}"/>'
-            f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{dot/2:.2f}" fill="#FF4D2E"/></svg>')
+            f'<rect width="{S}" height="{S}"{r} fill="#292924"/>'
+            f'<path transform="{tr}" fill="#F4EFE7" d="{d}"/>'
+            f'<circle cx="{cx:.2f}" cy="{cy:.2f}" r="{dot/2:.2f}" fill="#EE7438"/></svg>')
 out = sys.argv[1] if len(sys.argv) > 1 else '.'
 open(f'{out}/icon-rounded.svg', 'w').write(svg(rx=112))
 open(f'{out}/icon-square.svg', 'w').write(svg(rx=0))

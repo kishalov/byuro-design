@@ -9,7 +9,7 @@ const de = {
     eyebrow: "Rechner",
     title: "Projektkosten berechnen",
     mark: "Projektkosten",
-    lead: "Wählen Sie Leistungen und Umfang – Kosten und Fristen werden sofort neu berechnet. Das Ergebnis können Sie als Angebot herunterladen oder mit einem Briefing an uns senden.",
+    lead: "Wählen Sie Leistungen und Umfang\u00A0– Kosten und Fristen werden sofort neu berechnet. Das Ergebnis können Sie als Angebot herunterladen oder mit einem Briefing an uns senden.",
     currency: "Preise in US-Dollar (USD).",
     disclaimer: "Kosten und Fristen sind vorläufig und werden nach Prüfung des technischen Briefings präzisiert.",
   },
@@ -30,7 +30,7 @@ const de = {
   },
   pick: {
     title: "Was brauchen Sie?",
-    hint: "Wählen Sie, was Sie brauchen – die Summe wird sofort berechnet. Jede Karte zeigt den Startumfang – genau dieser Betrag kommt in die Kalkulation. Den Umfang können Sie direkt in der Karte anpassen, müssen es aber nicht. Leistungen ohne Listenpreis kalkulieren wir individuell.",
+    hint: "Wählen Sie, was Sie brauchen\u00A0– die Summe wird sofort berechnet. Jede Karte zeigt den Startumfang\u00A0– genau dieser Betrag kommt in die Kalkulation. Den Umfang können Sie direkt in der Karte anpassen, müssen es aber nicht. Leistungen ohne Listenpreis kalkulieren wir individuell.",
     select: "Auswählen",
     selected: "Ausgewählt",
     variantsTitle: "Wie wir die Website umsetzen",
@@ -51,7 +51,7 @@ const de = {
   },
   scope: {
     title: "Umfang festlegen",
-    hint: "Geben Sie die Menge an – Kosten und Fristen aktualisieren sich sofort. Null bedeutet: Position nicht nötig.",
+    hint: "Geben Sie die Menge an\u00A0– Kosten und Fristen aktualisieren sich sofort. Null bedeutet: Position nicht nötig.",
     base: "Immer enthalten",
     core: "Hauptumfang",
     groups: {
@@ -69,8 +69,8 @@ const de = {
     subtotal: "Summe der Leistung",
     zeroHint: "Geben Sie für mindestens eine Position eine Menge an.",
     partsTitle: "Individuelles Angebot",
-    partsHint: "Für diese Arbeiten gibt es keinen Preis in der Preisliste – wir nennen ihn nach dem Briefing. Markieren Sie, was Sie brauchen:",
-    requestOnlyHint: "Diese Leistung kalkulieren wir individuell nach dem Briefing. Markieren Sie, was Sie brauchen – so bereiten wir das Angebot schneller vor.",
+    partsHint: "Für diese Arbeiten gibt es keinen Preis in der Preisliste\u00A0– wir nennen ihn nach dem Briefing. Markieren Sie, was Sie brauchen:",
+    requestOnlyHint: "Diese Leistung kalkulieren wir individuell nach dem Briefing. Markieren Sie, was Sie brauchen\u00A0– so bereiten wir das Angebot schneller vor.",
   },
   extras: {
     title: "Optionen und Parameter",
@@ -148,11 +148,11 @@ const de = {
     },
     motion: {
       includes: ["Storyboard oder Umsetzung nach fertigem Skript", "Animation und Schnitt", "Export in den benötigten Formaten"],
-      excludes: ["Skript – „Konzept / Skript“ kann ergänzt werden", "Dreh und Darsteller", "Lizenzierte Musik und Stockmaterial", "Vertonung durch professionelle Sprecher"],
+      excludes: ["Skript\u00A0– „Konzept / Skript“ kann ergänzt werden", "Dreh und Darsteller", "Lizenzierte Musik und Stockmaterial", "Vertonung durch professionelle Sprecher"],
     },
     ads: {
       includes: ["Design nach Briefing und Corporate Design", "Dateien, bereit zur Veröffentlichung", "Quelldateien"],
-      excludes: ["Fotoshooting und kostenpflichtige Stockfotos", "Texte für die Werbemittel", "Einrichtung und Betreuung von Werbung", "Korrekturen über das Vereinbarte hinaus – laut Preisliste"],
+      excludes: ["Fotoshooting und kostenpflichtige Stockfotos", "Texte für die Werbemittel", "Einrichtung und Betreuung von Werbung", "Korrekturen über das Vereinbarte hinaus\u00A0– laut Preisliste"],
     },
     special: {
       includes: [],
@@ -219,7 +219,7 @@ const de = {
   },
   brief: {
     title: "Briefing für Byuro",
-    lead: "Die Kalkulation wird automatisch angehängt – Leistungen müssen Sie nicht erneut angeben.",
+    lead: "Die Kalkulation wird automatisch angehängt\u00A0– Leistungen müssen Sie nicht erneut angeben.",
     attached: "Angehängte Kalkulation",
     contactsLegend: "Wie erreichen wir Sie",
     contactsHint: "Geben Sie mindestens einen Kontakt an: Telefon, Telegram oder E-Mail.",
@@ -250,7 +250,7 @@ const de = {
     sending: "Wird gesendet…",
     close: "Schließen",
     unavailableTitle: "Briefing-Versand folgt in Kürze",
-    unavailableText: "Wir richten den Empfang von Briefings gerade ein. Laden Sie bis dahin das Angebot als PDF herunter oder kopieren Sie das Briefing und senden Sie es uns auf Instagram – die Kalkulations-ID {id} steht bereits im Text.",
+    unavailableText: "Wir richten den Empfang von Briefings gerade ein. Laden Sie bis dahin das Angebot als PDF herunter oder kopieren Sie das Briefing und senden Sie es uns auf Instagram\u00A0– die Kalkulations-ID {id} steht bereits im Text.",
     copy: "Briefing kopieren",
     copied: "Briefing kopiert",
     instagram: "Auf Instagram schreiben",
@@ -260,12 +260,12 @@ const de = {
     sentAt: "Erstellt",
     errors: {
       nameShort: "Wie dürfen wir Sie ansprechen? Mindestens 2 Zeichen",
-      nameLong: "Name zu lang – bis zu 80 Zeichen",
+      nameLong: "Name zu lang\u00A0– bis zu 80 Zeichen",
       contactRequired: "Geben Sie Telefon, Telegram oder E-Mail an",
       phoneInvalid: "Bitte Nummer prüfen: 7 bis 15 Ziffern, + ist erlaubt",
-      telegramInvalid: "Telegram-Name: 5–32 Zeichen – lateinische Buchstaben, Ziffern und _",
+      telegramInvalid: "Telegram-Name: 5–32 Zeichen\u00A0– lateinische Buchstaben, Ziffern und _",
       emailInvalid: "Bitte E-Mail prüfen, z. B. name@mail.de",
-      tooLong: "Der Text ist zu lang – bitte kürzen",
+      tooLong: "Der Text ist zu lang\u00A0– bitte kürzen",
       consent: "Wir benötigen Ihre Zustimmung, um Sie kontaktieren zu können",
       emptyCalc: "Fügen Sie der Kalkulation mindestens eine Leistung hinzu",
       rate: "Zu viele Versuche hintereinander. Bitte warten Sie eine Minute.",

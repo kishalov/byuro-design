@@ -5,7 +5,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import { defaultLocale, isLocale } from "@/i18n/config";
 
 /* not-found не получает params, поэтому язык берём из адреса,
-   а тексты — из маленького встроенного набора (без загрузки всех словарей). */
+   а тексты\u00A0— из маленького встроенного набора (без загрузки всех словарей). */
 const T: Record<string, { label: string; title: string; text: string; home: string; alt: string }> = {
   ru: { label: "Ошибка 404", title: "Здесь точку поставили раньше времени", text: "Такой страницы нет. Зато на главной есть всё остальное.", home: "На главную", alt: "Маскот Бюро грустит" },
   en: { label: "Error 404", title: "Someone put the full stop here too early", text: "This page doesn't exist. Everything else is on the home page.", home: "Go home", alt: "The Byuro mascot looks sad" },

@@ -2,10 +2,10 @@ import type { Dict } from "./ru";
 
 const fr = {
   meta: {
-    title: "Byuro — un design et un développement dont vous serez fiers",
+    title: "Byuro\u00A0— un design et un développement dont vous serez fiers",
     description:
       "Studio flexible de design et de développement pour les entreprises et les agences : branding, sites, applications, chatbots et créations publicitaires par une seule équipe. Pour les partenaires : plus de projets sans agrandir l’équipe.",
-    ogAlt: "Byuro — design et développement en une seule équipe",
+    ogAlt: "Byuro\u00A0— design et développement en une seule équipe",
   },
   nav: {
     services: "Services",
@@ -20,7 +20,7 @@ const fr = {
     openMenu: "Ouvrir le menu",
     closeMenu: "Fermer le menu",
     skip: "Aller au contenu",
-    home: "Byuro — accueil",
+    home: "Byuro\u00A0— accueil",
     language: "Langue du site",
   },
   cta: {
@@ -54,16 +54,16 @@ const fr = {
     toCalc: "Aller au calculateur",
     prevItem: "Précédent",
     nextItem: "Suivant",
-    // {n} — число кейсов на сайте (считается автоматически)
+    // {n}\u00A0— число кейсов на сайте (считается автоматически)
     facts: [{ value: "8+", label: "ans en design et développement" }, { value: "1", label: "équipe au lieu de plusieurs prestataires" }, { value: "{n}", label: "{n, plural, one {projet} other {projets}} dans le portfolio" }],
-    // шоурил — первый слайд в ленте кейсов
+    // шоурил\u00A0— первый слайд в ленте кейсов
     reel: { label: "Showreel", title: "Tous nos projets en 37 secondes", text: "Un aperçu rapide de nos projets. Pour le détail de chacun, faites défiler.", next: "Voir les projets", soundOn: "Activer le son", soundOff: "Couper le son", meta: "Vidéo · 37 s", caption: "Ce que nous faisons, en bref" },
   },
   hero: {
     eyebrow: "Studio flexible de design et de développement",
     title: "Un design et un développement dont vous serez fiers",
     boxed: "fiers",
-    lead: "Byuro est un studio pour les entreprises et les agences. Une seule équipe s’occupe du branding, des sites, des applications, des chatbots et des créations — de l’idée au lancement.",
+    lead: "Byuro est un studio pour les entreprises et les agences. Une seule équipe s’occupe du branding, des sites, des applications, des chatbots et des créations\u00A0— de l’idée au lancement.",
     partnerSticker: "Agences : plus de projets sans agrandir l’équipe",
     hello: "Salut !",
     cursorDesign: "design",
@@ -105,7 +105,7 @@ const fr = {
       { id: "graphic", title: "Design graphique", problem: "Présentations, imprimés et packagings qui font prendre votre entreprise au sérieux.", deliverables: ["Présentations", "Imprimés", "Packaging", "Merch"] },
       { id: "motion", title: "Motion design et animation", problem: "Nous expliquons un produit complexe en 30 secondes et donnons vie à votre marque dans le fil d’actualité.", deliverables: ["Vidéos explicatives", "Animation de logo", "Motion pour les réseaux", "3D"] },
       { id: "ads", title: "Créations publicitaires et réseaux sociaux", problem: "Des séries de créations pour les lancements et les tests : un style unique, des formats pour chaque plateforme.", deliverables: ["Créations pour le social ads", "Carrousels", "Stories", "Bannières"] },
-      { id: "special", title: "Produits digitaux et projets hors norme", problem: "Pages promo, interactif, projets spéciaux, MVP — quand la tâche ne rentre dans aucun brief standard.", deliverables: ["Projets spéciaux", "Interactif", "MVP"] },
+      { id: "special", title: "Produits digitaux et projets hors norme", problem: "Pages promo, interactif, projets spéciaux, MVP\u00A0— quand la tâche ne rentre dans aucun brief standard.", deliverables: ["Projets spéciaux", "Interactif", "MVP"] },
     ],
   },
   cases: {
@@ -114,7 +114,7 @@ const fr = {
     lead: "Travaux du studio : créations publicitaires, sites, identité visuelle et animation. Ouvrez une carte pour voir le projet en entier.",
     demoNote: "Ce sont pour l’instant des projets de démonstration qui montrent la structure. Les vrais projets du studio apparaîtront ici.",
     count: "{n, plural, one {# projet} other {# projets}}",
-    ctaQuestion: "Besoin d’un projet similaire — ou de tout autre chose ?",
+    ctaQuestion: "Besoin d’un projet similaire\u00A0— ou de tout autre chose ?",
     demoBadge: "Projet démo",
     demoPageBadge: "Projet démo : sera remplacé par un vrai projet",
     servicesLabel: "Services",
@@ -152,11 +152,11 @@ const fr = {
     },
     items: {
       "dental-clinic": {
-        title: "Clinique dentaire — design et développement du site",
+        title: "Clinique dentaire\u00A0— design et développement du site",
         client: "Clinique dentaire (NDA)",
         summary: "Refonte du site d’une clinique dentaire : un seul point focal au lieu d’un collage de photos de stock, une typographie forte, du verre 3D et la prise de rendez-vous en un tap.",
         task: "Rendre le site de la clinique moderne et clair : supprimer le bruit visuel, mettre en avant l’essentiel et simplifier la prise de rendez-vous, surtout sur mobile.",
-        solution: ["Nous avons fait le tri : un seul point focal par écran et un titre pleine largeur qui se lit en une seconde.", "Nous avons remplacé les photos de stock par un style 3D unique — verre, céramique et chrome — et agrandi le texte pour qu’il soit facile à lire.", "Nous avons créé une version mobile avec un seul bouton principal : on prend rendez-vous en un tap dès le premier écran."],
+        solution: ["Nous avons fait le tri : un seul point focal par écran et un titre pleine largeur qui se lit en une seconde.", "Nous avons remplacé les photos de stock par un style 3D unique\u00A0— verre, céramique et chrome\u00A0— et agrandi le texte pour qu’il soit facile à lire.", "Nous avons créé une version mobile avec un seul bouton principal : on prend rendez-vous en un tap dès le premier écran."],
         captions: ["Avant : un collage de photos, un petit texte et trop d’accents", "Après : un seul point focal au lieu d’un collage", "Verre 3D et typographie forte", "Version mobile : rendez-vous en un tap", "Visuels 3D au lieu de photos de stock", "Ce que nous avons changé"],
         nda: "La marque du client est sous NDA : nous ne montrons volontairement ni le nom ni le logo de la clinique.",
         ctaTitle: "Vous voulez une refonte comme celle-ci ?",
@@ -168,7 +168,7 @@ const fr = {
         resultVerified: "Tous les résultats sont confirmés par les données d’analyse.",
       },
       "telegram-food-delivery": {
-        title: "Livraison de repas — Telegram Mini App",
+        title: "Livraison de repas\u00A0— Telegram Mini App",
         client: "Pizzeria",
         summary: "Une mini-app dans Telegram qui fonctionne comme un produit numérique à part entière : catalogue, panier, commande et paiement, sans installation ni inscription.",
         task: "Augmenter le chiffre d’affaires de la livraison, réduire les abandons au moment de commander et multiplier les achats répétés.",
@@ -209,7 +209,7 @@ const fr = {
         client: "InOut Games",
         summary: "Page de concours avec 10 000 $ de dotation : mécanique en quatre étapes, prix, règles et ressources pour les créateurs.",
         task: "Expliquer le concours si clairement qu’après le premier écran on ait envie de filmer une vidéo et d’envoyer le lien.",
-        solution: ["Style gaming sombre et personnage 3D de la marque dans chaque section.", "Mécanique en quatre étapes, podium des prix et règles en icônes — sans longs textes.", "Bouton d’envoi dans chaque bloc et section d’outils pour les créateurs."],
+        solution: ["Style gaming sombre et personnage 3D de la marque dans chaque section.", "Mécanique en quatre étapes, podium des prix et règles en icônes\u00A0— sans longs textes.", "Bouton d’envoi dans chaque bloc et section d’outils pour les créateurs."],
         captions: ["La landing page complète"],
       },
       "cape-caviar": {
@@ -232,16 +232,16 @@ const fr = {
         title: "Identité visuelle d’une marque éco",
         client: "Biomavital",
         summary: "Logo, icône, couleurs, typographies et supports pour une marque dont le slogan est « Les gardiens de la nature, pas les propriétaires ».",
-        task: "Créer un signe reconnaissable qui fonctionne dans le logo comme seul — en favicon, en tampon et sur le merch.",
-        solution: ["Un signe triangulaire fait de flèches — symbole du cycle, intégré au nom à la place du « O ».", "Deux verts de marque, les polices Jura et Roboto, versions noir et blanc du logo et de l’icône.", "Cartes de visite, dépliant sur papier kraft et visuel pour t-shirt."],
+        task: "Créer un signe reconnaissable qui fonctionne dans le logo comme seul\u00A0— en favicon, en tampon et sur le merch.",
+        solution: ["Un signe triangulaire fait de flèches\u00A0— symbole du cycle, intégré au nom à la place du « O ».", "Deux verts de marque, les polices Jura et Roboto, versions noir et blanc du logo et de l’icône.", "Cartes de visite, dépliant sur papier kraft et visuel pour t-shirt."],
         captions: ["Logo et icône", "Typographies et couleurs", "Cartes de visite et dépliant kraft", "Cartes de visite : recto et verso", "Dépliant et visuel pour t-shirt"],
       },
       "nibble": {
         title: "Identité visuelle d’un café-boulangerie",
         client: "Nibble",
         summary: "Logo, mascotte croissant, planche de stickers et supports pour un café-boulangerie au slogan « Coffee, pastries, good mood ».",
-        task: "Créer une marque qui sourit : chaleureuse et sympathique, mais reconnaissable d’un coup d’œil – sur un gobelet, un sac et une enseigne.",
-        solution: ["Un logo dessiné à la main aux formes généreuses et une mascotte – un croissant avec des yeux qui « se promène » sur tous les supports.", "Une palette vert profond, crème et rose, un motif damier et un monogramme N.", "Planche de stickers, gobelet à café, sac avec étiquette découpée et enseigne lumineuse."],
+        task: "Créer une marque qui sourit : chaleureuse et sympathique, mais reconnaissable d’un coup d’œil\u00A0– sur un gobelet, un sac et une enseigne.",
+        solution: ["Un logo dessiné à la main aux formes généreuses et une mascotte\u00A0– un croissant avec des yeux qui « se promène » sur tous les supports.", "Une palette vert profond, crème et rose, un motif damier et un monogramme N.", "Planche de stickers, gobelet à café, sac avec étiquette découpée et enseigne lumineuse."],
         captions: ["Logo et mascotte croissant", "Planche de stickers", "Gobelet à café", "Sac avec étiquette découpée", "Enseigne"],
       },
       "petal-punk": {
@@ -304,11 +304,11 @@ const fr = {
       "Je ne veux pas embaucher",
       "Je réponds des résultats, mais je ne maîtrise pas la qualité de la landing page",
     ],
-    painsMascotAlt: "La mascotte de Byuro fronce les sourcils — voilà à quoi ressemble un projet refusé",
+    painsMascotAlt: "La mascotte de Byuro fronce les sourcils\u00A0— voilà à quoi ressemble un projet refusé",
     answerTitle: "Notre réponse",
     benefits: [
       { title: "Vos clients restent les vôtres", text: "Nous ne débauchons pas vos clients et ne les contactons pas dans votre dos. C’est écrit dans les conditions." },
-      { title: "Un revenu sur chaque commande", text: "Amenez un client une fois — touchez un pourcentage sur chacune de ses commandes, y compris les suivantes." },
+      { title: "Un revenu sur chaque commande", text: "Amenez un client une fois\u00A0— touchez un pourcentage sur chacune de ses commandes, y compris les suivantes." },
       { title: "Commission transparente", text: "Le montant de la commission et les conditions de paiement sont fixés à l’avance, par écrit." },
       { title: "Plus de services sans recruter", text: "Acceptez les projets que vous refusiez et proposez davantage à vos clients." },
       { title: "Équipe flexible", text: "Nous intervenons sur des tâches ponctuelles ou des projets entiers, de toute taille." },
@@ -317,8 +317,8 @@ const fr = {
     bigStatement: "Le design et le développement, c’est pour nous. Les clients, c’est pour vous.",
     stepsTitle: "Comment ça marche",
     steps: [
-      { title: "Vous transmettez la demande", text: "Votre client a besoin d’un site, d’un branding ou d’un bot — envoyez-nous le brief." },
-      { title: "Nous fixons les conditions", text: "Format, prix, délais et votre commission — par écrit." },
+      { title: "Vous transmettez la demande", text: "Votre client a besoin d’un site, d’un branding ou d’un bot\u00A0— envoyez-nous le brief." },
+      { title: "Nous fixons les conditions", text: "Format, prix, délais et votre commission\u00A0— par écrit." },
       { title: "Byuro réalise le projet", text: "La production est pour nous, la communication suit le schéma convenu." },
       { title: "Vous touchez votre pourcentage", text: "Sur le projet payé et sur chaque nouvelle commande du client." },
     ],
@@ -364,7 +364,7 @@ const fr = {
       { title: "Nous lançons", text: "Nous aidons à la mise en ligne et remettons les sources. Support possible si besoin.", output: "Lancement et sources" },
     ],
     principles: [
-      { title: "Un seul interlocuteur", text: "Une personne connaît tout le projet — pas d’e-mails transférés entre prestataires." },
+      { title: "Un seul interlocuteur", text: "Une personne connaît tout le projet\u00A0— pas d’e-mails transférés entre prestataires." },
       { title: "Honnêtes sur les délais", text: "Si une échéance est menacée, vous le savez tout de suite, pas le jour de la livraison." },
       { title: "La solution avant le « waouh »", text: "Nous ne promettons pas de « waouh » quand il faut que ça marche. Même si, souvent, on a les deux." },
     ],
@@ -373,7 +373,7 @@ const fr = {
     eyebrow: "Le studio",
     title: "Un petit studio avec une vraie signature",
     text: [
-      "Nous sommes des designers et des développeurs avec plus de huit ans d’expérience sur des projets pour des entreprises russes et internationales — des start-up crypto aux promoteurs et aux cliniques.",
+      "Nous sommes des designers et des développeurs avec plus de huit ans d’expérience sur des projets pour des entreprises russes et internationales\u00A0— des start-up crypto aux promoteurs et aux cliniques.",
       "Assez petits pour suivre chaque projet personnellement, assez nombreux pour mener une tâche de la marque jusqu’au site qui fonctionne.",
     ],
     stats: [
@@ -448,8 +448,8 @@ const fr = {
   // блок «Как с вами связаться» в формах (телефон с кодом страны, мессенджер с ником)
   contactFields: {
     legend: "Comment vous joindre",
-    hint: "Téléphone ou identifiant de messagerie — comme vous préférez. Un seul suffit.",
-    hintWithEmail: "Téléphone, identifiant de messagerie ou e-mail — un seul suffit.",
+    hint: "Téléphone ou identifiant de messagerie\u00A0— comme vous préférez. Un seul suffit.",
+    hintWithEmail: "Téléphone, identifiant de messagerie ou e-mail\u00A0— un seul suffit.",
     phone: "Téléphone",
     phonePh: "Numéro de téléphone",
     country: "Pays du numéro",
@@ -462,8 +462,8 @@ const fr = {
     network: "Où vous écrire",
     handle: "Identifiant {network}",
     errors: {
-      contactRequired: "Indiquez un téléphone ou un identifiant — au moins l’un des deux",
-      contactRequiredEmail: "Indiquez un téléphone, un identifiant ou un e-mail — au moins l’un des trois",
+      contactRequired: "Indiquez un téléphone ou un identifiant\u00A0— au moins l’un des deux",
+      contactRequiredEmail: "Indiquez un téléphone, un identifiant ou un e-mail\u00A0— au moins l’un des trois",
       phoneTooShort: "Il manque des chiffres. Exemple : {example}",
       phoneTooLong: "Trop de chiffres. Exemple : {example}",
       phoneInvalid: "Vérifiez le numéro. Exemple : {example}",
@@ -504,9 +504,9 @@ const fr = {
     consentAfter: ".",
     submit: "Envoyer la demande",
     sending: "Envoi…",
-    note: "Quelques lignes suffisent en général — nous verrons le reste lors d’un appel.",
+    note: "Quelques lignes suffisent en général\u00A0— nous verrons le reste lors d’un appel.",
     preview: "Ceci est un aperçu : la vérification des champs fonctionne, mais les demandes ne sont pas envoyées d’ici. L’envoi sera activé après la mise en ligne.",
-    previewOk: "Tous les champs sont correctement remplis. Dans l’aperçu, la demande n’est pas envoyée — sur le site en ligne, elle part à l’équipe.",
+    previewOk: "Tous les champs sont correctement remplis. Dans l’aperçu, la demande n’est pas envoyée\u00A0— sur le site en ligne, elle part à l’équipe.",
     projectSuccessTitle: "Demande bien reçue",
     projectSuccessText: "Nous vous contacterons via le moyen indiqué pour parler de votre besoin et fixer un appel.",
     partnerSuccessTitle: "Merci, c’est reçu",
@@ -515,10 +515,10 @@ const fr = {
     honeypot: "Site web",
     errors: {
       nameShort: "Comment vous appeler ? 2 caractères minimum",
-      nameLong: "Nom trop long — 80 caractères maximum",
+      nameLong: "Nom trop long\u00A0— 80 caractères maximum",
       contactEmpty: "Indiquez un téléphone, un e-mail ou un pseudo Telegram",
       contactInvalid: "Cela ressemble à une faute de frappe. Exemple : @pseudo, +33 6 00 00 00 00 ou nom@mail.fr",
-      messageLong: "2 000 caractères maximum — nous verrons le reste lors d’un appel",
+      messageLong: "2 000 caractères maximum\u00A0— nous verrons le reste lors d’un appel",
       role: "Choisissez votre activité",
       consent: "Nous avons besoin de votre accord pour vous contacter",
       rate: "Trop de tentatives d’affilée. Attendez une minute et réessayez.",
@@ -526,8 +526,8 @@ const fr = {
       generic: "Impossible d’envoyer la demande. Réessayez ou écrivez-nous directement.",
       network: "Pas de connexion au serveur. Vérifiez votre connexion et réessayez, ou écrivez-nous directement.",
     },
-    sadAlt: "La mascotte de Byuro est triste — la demande n’est pas partie",
-    happyAlt: "La mascotte de Byuro est ravie — la demande est envoyée",
+    sadAlt: "La mascotte de Byuro est triste\u00A0— la demande n’est pas partie",
+    happyAlt: "La mascotte de Byuro est ravie\u00A0— la demande est envoyée",
   },
   footer: {
     tagline: "Un design et un développement dont vous serez fiers.",
@@ -544,7 +544,7 @@ const fr = {
     intro: "Cette politique décrit les données collectées par le site du studio Byuro et leur utilisation.",
     sections: [
       { h: "Les données que nous recevons", p: "Via les formulaires : votre nom, votre moyen de contact et votre message, si vous en avez laissé un." },
-      { h: "Protection anti-spam des formulaires", p: "Pour filtrer les robots, lors de l’envoi d’un formulaire le site vérifie la durée de saisie, la fréquence des demandes et le type d’appareil, et peut utiliser Cloudflare Turnstile (Cloudflare, Inc.) — en général de façon invisible et sans cookies publicitaires. Avec votre demande, nous conservons des données techniques : heure, balises de provenance (UTM), type d’appareil et navigateur, pays et résultat de la vérification. L’adresse IP n’est conservée que sous forme de pseudonyme irréversible et pendant 30 jours au plus." },
+      { h: "Protection anti-spam des formulaires", p: "Pour filtrer les robots, lors de l’envoi d’un formulaire le site vérifie la durée de saisie, la fréquence des demandes et le type d’appareil, et peut utiliser Cloudflare Turnstile (Cloudflare, Inc.)\u00A0— en général de façon invisible et sans cookies publicitaires. Avec votre demande, nous conservons des données techniques : heure, balises de provenance (UTM), type d’appareil et navigateur, pays et résultat de la vérification. L’adresse IP n’est conservée que sous forme de pseudonyme irréversible et pendant 30 jours au plus." },
       { h: "Dans quel but", p: "Uniquement pour répondre à votre demande et discuter d’un projet ou d’un partenariat. Nous ne transmettons pas vos données à des tiers à des fins publicitaires." },
       { h: "Cookies et mesure d’audience", p: "Si vous l’acceptez, le site utilise Yandex Metrica (YANDEX LLC). Ce service dépose des cookies et collecte des données de visite : pages vues, provenance, appareil et navigateur, adresse IP, clics et défilement. Les noms, coordonnées et textes des demandes ne sont jamais transmis à Metrica. Ces données nous servent à améliorer le site. Sans votre accord, Metrica n’est pas chargé. Vous pouvez modifier votre choix via « Paramètres des cookies » en bas de chaque page." },
       { h: "Retirer votre consentement", p: "Écrivez-nous par l’un des moyens de la rubrique Contact et nous supprimerons vos données." },

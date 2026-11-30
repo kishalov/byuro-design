@@ -9,7 +9,7 @@ const en = {
     eyebrow: "Calculator",
     title: "Estimate the cost of your project",
     mark: "cost",
-    lead: "Tap “+” next to a service — the price and timeline are calculated instantly. Where there’s no price, we’ll name it after a quick call.",
+    lead: "Tap “+” next to a service\u00A0— the price and timeline are calculated instantly. Where there’s no price, we’ll name it after a quick call.",
     currency: "Prices are in US dollars (USD).",
     disclaimer: "Price and timeline are preliminary: we’ll confirm them once we’ve discussed your task.",
   },
@@ -30,7 +30,7 @@ const en = {
   },
   pick: {
     title: "What do you need?",
-    hint: "Tap “+” next to a service and the price is calculated instantly. Each card shows the basic option — you can adjust it if you like. Where there’s no price, we’ll name it after a quick call.",
+    hint: "Tap “+” next to a service and the price is calculated instantly. Each card shows the basic option\u00A0— you can adjust it if you like. Where there’s no price, we’ll name it after a quick call.",
     select: "Select",
     selected: "Selected",
     variantsTitle: "How we build the website",
@@ -51,7 +51,7 @@ const en = {
   },
   scope: {
     title: "Define the scope",
-    hint: "Set the quantities — the cost and timeline update instantly. Zero means the item isn’t needed.",
+    hint: "Set the quantities\u00A0— the cost and timeline update instantly. Zero means the item isn’t needed.",
     base: "Always included",
     core: "Main scope",
     groups: {
@@ -69,7 +69,7 @@ const en = {
     subtotal: "Service subtotal",
     zeroHint: "Set a quantity for at least one item.",
     partsTitle: "Quoted individually",
-    partsHint: "These items have no price in our price list — we’ll price them after a quick call. Tick what you need:",
+    partsHint: "These items have no price in our price list\u00A0— we’ll price them after a quick call. Tick what you need:",
     requestOnlyHint: "We’ll price this service after a quick call. Tick what you need so we can prepare a proposal faster.",
   },
   extras: {
@@ -148,11 +148,11 @@ const en = {
     },
     motion: {
       includes: ["Storyboard or assembly from a ready script", "Animation and editing", "Export in the formats you need"],
-      excludes: ["Script — you can add “Concept / script”", "Filming and actors", "Licensed music and stock", "Professional voice actor"],
+      excludes: ["Script\u00A0— you can add “Concept / script”", "Filming and actors", "Licensed music and stock", "Professional voice actor"],
     },
     ads: {
       includes: ["Design based on your task and brand style", "Files ready to publish", "Source files"],
-      excludes: ["Photo shoots and paid stock", "Copy for creatives", "Ad setup and management", "Revisions beyond the agreed scope — per price list"],
+      excludes: ["Photo shoots and paid stock", "Copy for creatives", "Ad setup and management", "Revisions beyond the agreed scope\u00A0— per price list"],
     },
     special: {
       includes: [],
@@ -219,7 +219,7 @@ const en = {
   },
   brief: {
     title: "Project request",
-    lead: "Your estimate is attached automatically — no need to list the services again.",
+    lead: "Your estimate is attached automatically\u00A0— no need to list the services again.",
     attached: "Attached estimate",
     contactsLegend: "How can we reach you",
     contactsHint: "Provide at least one contact: phone, Telegram or email.",
@@ -250,7 +250,7 @@ const en = {
     sending: "Sending…",
     close: "Close",
     unavailableTitle: "Requests are coming soon",
-    unavailableText: "We’re connecting request submission. For now, download your estimate as a PDF or copy the request and send it to us — estimate number {id} is already in the text.",
+    unavailableText: "We’re connecting request submission. For now, download your estimate as a PDF or copy the request and send it to us\u00A0— estimate number {id} is already in the text.",
     copy: "Copy request",
     copied: "Request copied",
     instagram: "Message us on Instagram",
@@ -260,12 +260,12 @@ const en = {
     sentAt: "Created",
     errors: {
       nameShort: "How should we address you? At least 2 characters",
-      nameLong: "Name is too long — up to 80 characters",
+      nameLong: "Name is too long\u00A0— up to 80 characters",
       contactRequired: "Provide a phone, Telegram or email",
       phoneInvalid: "Check the number: 7 to 15 digits, + is allowed",
-      telegramInvalid: "Telegram username: 5–32 characters — Latin letters, digits and _",
+      telegramInvalid: "Telegram username: 5–32 characters\u00A0— Latin letters, digits and _",
       emailInvalid: "Check the email, e.g. name@mail.com",
-      tooLong: "The text is too long — please shorten it",
+      tooLong: "The text is too long\u00A0— please shorten it",
       consent: "We need your consent to contact you",
       emptyCalc: "Add at least one service to the estimate",
       rate: "Too many attempts in a row. Wait a minute and try again.",

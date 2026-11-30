@@ -3,9 +3,9 @@ import type { Dict } from "./ru";
 /* 简体中文 */
 const zh = {
   meta: {
-    title: "Byuro — 拿得出手的设计与开发",
+    title: "Byuro\u00A0— 拿得出手的设计与开发",
     description: "面向企业和代理机构的灵活设计与开发工作室：品牌、网站、应用、聊天机器人和广告创意，由同一个团队完成。合作伙伴无需扩充团队，即可承接更多项目。",
-    ogAlt: "Byuro — 设计与开发，一个团队完成",
+    ogAlt: "Byuro\u00A0— 设计与开发，一个团队完成",
   },
   nav: {
     services: "服务",
@@ -20,7 +20,7 @@ const zh = {
     openMenu: "打开菜单",
     closeMenu: "关闭菜单",
     skip: "跳到正文",
-    home: "Byuro — 首页",
+    home: "Byuro\u00A0— 首页",
     language: "网站语言",
   },
   cta: {
@@ -54,9 +54,9 @@ const zh = {
     toCalc: "前往计算器",
     prevItem: "上一个",
     nextItem: "下一个",
-    // {n} — число кейсов на сайте (считается автоматически)
+    // {n}\u00A0— число кейсов на сайте (считается автоматически)
     facts: [{ value: "8+", label: "年设计与开发经验" }, { value: "1", label: "个团队，替代多个外包方" }, { value: "{n}", label: "{n, plural, other {个项目}}收录在作品集中" }],
-    // шоурил — первый слайд в ленте кейсов
+    // шоурил\u00A0— первый слайд в ленте кейсов
     reel: { label: "作品集锦", title: "37 秒看完我们的作品", text: "快速浏览我们的项目。想了解每个项目的详情，请继续向后翻。", next: "浏览案例", soundOn: "打开声音", soundOff: "关闭声音", meta: "视频 · 37 秒", caption: "一句话了解我们做什么" },
   },
   hero: {
@@ -152,7 +152,7 @@ const zh = {
     },
     items: {
       "dental-clinic": {
-        title: "牙科诊所 — 网站设计与开发",
+        title: "牙科诊所\u00A0— 网站设计与开发",
         client: "牙科诊所（NDA）",
         summary: "牙科诊所网站改版：用单一焦点取代图库照片拼贴，搭配大字号排版、玻璃质感 3D 和一键预约。",
         task: "让诊所网站更现代、更清晰：去除视觉干扰，突出重点，并简化预约流程——尤其是在手机上。",
@@ -168,7 +168,7 @@ const zh = {
         resultVerified: "所有结果均有数据分析佐证。",
       },
       "telegram-food-delivery": {
-        title: "外卖配送 — Telegram Mini App",
+        title: "外卖配送\u00A0— Telegram Mini App",
         client: "披萨店",
         summary: "一款运行在 Telegram 内、可作为独立数字产品使用的小应用：商品目录、购物车、下单与支付，无需安装，无需注册。",
         task: "提升外卖收入，减少下单环节的客户流失，增加复购。",
