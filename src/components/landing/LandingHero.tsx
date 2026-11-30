@@ -86,12 +86,16 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
                 ].join(" ")}
               >
                 <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[url('/noise.png')] bg-[length:128px_128px] opacity-35 mix-blend-multiply" />
-                <span className="relative font-serif text-[17px] leading-[1.05] font-semibold [text-wrap:balance]">{f[0]}</span>
-                <span className="relative mt-1 text-[11px] leading-[1.3] font-medium hyphens-auto opacity-90">{f[1]}</span>
+                <span className="relative block origin-bottom-left font-hand text-[24px] leading-[0.92] font-semibold [text-wrap:balance]" style={{ transform: `rotate(${[-3, -1.5, -2.5][i % 3]}deg)` }}>
+                  {f[0]}
+                </span>
+                <span className="relative mt-1 block origin-top-left font-hand text-[15px] leading-[1.05] font-medium hyphens-auto opacity-90" style={{ transform: `rotate(${[-0.8, 0.2, -0.5][i % 3]}deg)` }}>
+                  {f[1]}
+                </span>
               </li>
             ))}
             {/* штамп-смайлик внахлёст на угол стикеров — как в коллаже на десктопе */}
-            <li aria-hidden="true" className="pointer-events-none absolute -top-9 -right-2.5 w-[58px] rotate-[8deg]">
+            <li aria-hidden="true" className="pointer-events-none absolute -top-[52px] -right-2 w-[56px] rotate-[8deg]">
               <SmileStamp text={t.collage.stamp} idSuffix="-m" className="w-full text-ink" />
             </li>
           </ul>
