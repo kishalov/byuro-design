@@ -223,7 +223,6 @@ export default async function CasePage({ params }: Props) {
                   c.layout === "reel" && i === 0 ? (
                     // главный ролик — крупно, на тёмной сцене
                     <div className="on-dark relative overflow-hidden rounded-[var(--radius-card)] bg-ink px-6 py-10 sm:py-14">
-                      <div aria-hidden="true" className="dot-grid-dark absolute inset-0 opacity-70" />
                       <span aria-hidden="true" className="absolute top-1/2 left-1/2 size-[60%] max-w-[560px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-moss/70 blur-3xl" />
                       <div className="relative mx-auto aspect-[9/16] w-full max-w-[380px] overflow-hidden rounded-[26px] border-[6px] border-white shadow-[0_40px_80px_-30px_rgb(0_0_0/0.9)]">
                         <AutoVideo src={m.src} poster={`/cases/${m.poster.base}-${m.poster.widths[m.poster.widths.length - 1]}.webp`} label={alt} controls className="size-full object-cover" />

@@ -35,7 +35,8 @@ const fan2 = [
 ];
 
 export function CaseCover({ cover, label, className, priority, tone = "sand" }: { cover: Cover; label: string; className?: string; priority?: boolean; tone?: "sand" | "ink" | "coral" | "paper" }) {
-  const bg = { sand: "bg-sand", ink: "bg-ink", coral: "bg-moss", paper: "bg-paper" }[tone];
+  // светлые подложки отличаются от фона страницы: тёплый серый и почти белый лист
+  const bg = { sand: "bg-[#e6e2dc]", ink: "bg-ink", coral: "bg-moss", paper: "bg-[#fcfaf6]" }[tone];
 
   if (cover.kind === "image") {
     // Готовая презентация кейса: светлая подложка, мягкая тень, лёгкое приближение при наведении
@@ -59,7 +60,6 @@ export function CaseCover({ cover, label, className, priority, tone = "sand" }: 
     const tall = cover.images[0].h > cover.images[0].w * 1.5;
     return (
       <div role="img" aria-label={label} className={cn("group/cover relative overflow-hidden", !cover.surface && bg, className)} style={cover.surface ? { background: cover.surface } : undefined}>
-        <div aria-hidden="true" className={cn("absolute inset-0", cover.surface ? "dot-grid-dark opacity-30" : "dot-grid opacity-60")} />
         <div aria-hidden="true" className="absolute inset-0 grid place-items-center">
           {cover.images.map((im, i) => {
             const p = pos[i % pos.length];
@@ -89,7 +89,6 @@ export function CaseCover({ cover, label, className, priority, tone = "sand" }: 
   if (cover.kind === "browser") {
     return (
       <div role="img" aria-label={label} className={cn("group/cover relative overflow-hidden", bg, className)}>
-        <div aria-hidden="true" className="dot-grid absolute inset-0 opacity-60" />
         <div aria-hidden="true" className="absolute inset-x-[7%] top-[9%] bottom-0 flex flex-col overflow-hidden rounded-t-[14px] bg-white shadow-[0_30px_60px_-25px_rgb(41_41_36/0.6)]">
           <div className="flex shrink-0 items-center gap-1.5 bg-ink px-3 py-2.5">
             <span className="size-2.5 rounded-full bg-coral" />
@@ -115,7 +114,6 @@ export function CaseCover({ cover, label, className, priority, tone = "sand" }: 
     ].filter((s) => s.v);
     return (
       <div className={cn("relative overflow-hidden bg-ink", className)}>
-        <div aria-hidden="true" className="dot-grid-dark absolute inset-0 opacity-70" />
         <span aria-hidden="true" className="absolute top-1/2 left-1/2 size-[46%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-moss/80 blur-3xl" />
         <div className="absolute inset-0 grid place-items-center">
           {side.map(({ v, r, x, spread }) => (

@@ -18,7 +18,6 @@ export function Hero({ locale, t, cta }: { locale: Locale; t: Dict["hero"]; cta:
   const [before, after] = found ? splitOnce(t.title, t.boxed) : [t.title, ""];
   return (
     <section id="hero" aria-labelledby="hero-title" className="hero grain relative overflow-hidden">
-      <div aria-hidden="true" className="dot-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_70%_60%_at_80%_35%,#000_10%,transparent_70%)]" />
 
       <Parallax className="wrap relative grid gap-y-10 pt-8 pb-16 sm:pt-12 lg:grid-cols-12 lg:gap-x-8 lg:pt-14 lg:pb-24 xl:pt-16">
         {/* Пунктирная траектория через весь экран (десктоп) */}
@@ -118,7 +117,6 @@ function HeroStage({ t }: { t: Dict["hero"] }) {
         {/* Сцена: фирменная точка с растром */}
         <div data-depth style={L(-6)} className="absolute inset-x-[4%] top-[14%] aspect-square">
           <div className="anim-pop size-full overflow-hidden rounded-full bg-moss" style={{ ["--d" as string]: "100ms" }}>
-            <div className="halftone size-full" />
           </div>
         </div>
 

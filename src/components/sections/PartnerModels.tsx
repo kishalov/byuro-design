@@ -59,7 +59,6 @@ function Rows({ rows }: { rows: [string, string][] }) {
 function Result({ label, value }: { label: string; value: string }) {
   return (
     <div className="relative mt-5 overflow-hidden rounded-[22px] bg-moss px-5 py-4 text-paper sm:px-6 sm:py-5">
-      <span aria-hidden="true" className="halftone absolute inset-y-0 right-0 w-1/3 opacity-40" />
       <p className="relative t-label">{label}</p>
       <p className="relative mt-1 font-display text-[clamp(2rem,6vw,3rem)] leading-none font-black tracking-tight tabular-nums">{value}</p>
     </div>

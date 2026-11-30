@@ -16,9 +16,7 @@ export function Partners({ locale, t, inDialog }: { locale: Locale; t: Dict["par
   return (
     <section id={inDialog ? undefined : "partners"} aria-labelledby="partners-title" className={`${inDialog ? "" : "cv "}on-dark relative overflow-hidden bg-ink text-paper`}>
       <div aria-hidden="true" className="absolute -top-[18vw] right-[-12vw] size-[40vw] min-h-[260px] min-w-[260px] rounded-full bg-moss max-md:-top-[150px] max-md:right-[-170px]">
-        <div className="halftone size-full rounded-full" />
       </div>
-      <div aria-hidden="true" className="dot-grid-dark absolute inset-0 [mask-image:linear-gradient(to_bottom,#000,transparent_55%)]" />
 
       <div className="wrap section relative">
         <div className="max-w-[64rem]" data-reveal>

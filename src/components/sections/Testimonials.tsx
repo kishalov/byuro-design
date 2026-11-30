@@ -67,7 +67,6 @@ export function Testimonials({ t }: { t: Dict["reviews"] }) {
   const word = t.eyebrow;
   return (
     <section id="reviews" aria-labelledby="reviews-title" className="cv section on-dark relative overflow-hidden bg-ink text-paper">
-      <div aria-hidden="true" className="dot-grid-dark absolute inset-0 opacity-60" />
       <span aria-hidden="true" className="absolute -top-24 -left-24 size-72 rounded-full bg-moss/25 blur-3xl" />
 
       <div className="wrap relative">

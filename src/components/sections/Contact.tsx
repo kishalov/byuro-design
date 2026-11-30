@@ -46,7 +46,6 @@ export function Contact({ locale, t, form }: { locale: Locale; t: Dict["contact"
       <span id="contact-project" className="absolute top-0" aria-hidden="true" />
       <span id="contact-partner" className="absolute top-0" aria-hidden="true" />
       <div aria-hidden="true" className="absolute -bottom-[26vw] -left-[14vw] size-[40vw] min-h-[260px] min-w-[260px] overflow-hidden rounded-full bg-moss max-lg:hidden">
-        <div className="halftone size-full" />
       </div>
 
       <div className="wrap relative">
