@@ -75,6 +75,27 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
           </div>
           <TelegramLink variant="inline" label={tg} className="mt-4" />
 
+          {/* Мобильный: факты о студии — три маленьких бумажных стикера в ряд (на десктопе они в коллаже справа) */}
+          <ul className="relative mt-12 grid grid-cols-[1.2fr_1fr_1fr] gap-2.5 sm:hidden">
+            {t.collage.facts.map((f, i) => (
+              <li
+                key={f[0]}
+                className={[
+                  "relative flex min-h-[92px] flex-col justify-end overflow-hidden rounded-[3px] p-2.5 shadow-[0_16px_26px_-18px_rgb(41_41_36/0.6),0_1px_3px_rgb(41_41_36/0.06)]",
+                  ["-rotate-[1.5deg] bg-sky text-ink", "rotate-[0.8deg] bg-coral text-ink", "-rotate-[0.6deg] bg-mint text-mint-ink"][i % 3],
+                ].join(" ")}
+              >
+                <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[url('/noise.png')] bg-[length:128px_128px] opacity-35 mix-blend-multiply" />
+                <span className="relative font-serif text-[17px] leading-[1.05] font-semibold [text-wrap:balance]">{f[0]}</span>
+                <span className="relative mt-1 text-[11px] leading-[1.3] font-medium hyphens-auto opacity-90">{f[1]}</span>
+              </li>
+            ))}
+            {/* штамп-смайлик внахлёст на угол стикеров — как в коллаже на десктопе */}
+            <li aria-hidden="true" className="pointer-events-none absolute -top-9 -right-2.5 w-[58px] rotate-[8deg]">
+              <SmileStamp text={t.collage.stamp} idSuffix="-m" className="w-full text-ink" />
+            </li>
+          </ul>
+
           {/* Ряд фактов (8+ лет, 1 команда, N кейсов) убран с первого экрана — рябил;
               опыт теперь в подзаголовке «Наших работ». Тексты остались в landing.facts. */}
         </div>
@@ -82,9 +103,6 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
         <div aria-hidden="true" className="relative mx-auto hidden w-full max-w-[34rem] sm:block lg:col-span-5 lg:max-w-[min(100%,calc((100svh-var(--header-h)-4rem)*0.91))]">
           <HeroCollage t={t.collage} />
         </div>
-
-        {/* мобильный: штамп-смайлик в свободном верхнем углу (только если экран достаточно высокий) */}
-        <SmileStamp text={t.collage.stamp} idSuffix="-m" className="pointer-events-none absolute top-5 right-[var(--gutter)] w-[88px] -rotate-6 text-ink sm:hidden [@media(max-height:760px)]:hidden" />
       </div>
     </section>
   );
