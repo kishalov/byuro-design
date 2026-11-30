@@ -26,6 +26,8 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
   const dot = <span aria-hidden="true" className="ml-[0.06em] inline-block size-[0.2em] rounded-full bg-coral align-baseline" />;
   return (
     <section id="hero" aria-labelledby="hero-title" className="hero relative overflow-hidden">
+      {/* «стена» в полоску за коллажем, слева — спокойный однотонный фон под текстом */}
+      <div aria-hidden="true" className="stripes pointer-events-none absolute inset-y-0 right-0 hidden w-[44%] bg-moss-30/45 lg:block" />
       <div className="wrap relative grid min-h-[calc(100svh-var(--header-h))] items-center gap-y-8 py-8 sm:py-12 lg:grid-cols-12 lg:gap-x-10 lg:py-10">
         <div className="relative z-10 lg:col-span-7">
           <p className="t-label flex items-center gap-2 text-stone-ink">

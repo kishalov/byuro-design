@@ -8,7 +8,7 @@ import { Rail } from "./Rail";
 export function LandingProcess({ locale, t, labels }: { locale: Locale; t: Dict["process"]; labels: { prev: string; next: string } }) {
   const steps = t.steps;
   return (
-    <Rail id="process" title={t.title} lead={t.lead} labels={{ ...labels, slider: t.eyebrow }} className="relative overflow-hidden border-t border-ink/10 bg-sand py-16 sm:py-20">
+    <Rail id="process" title={t.title} lead={t.lead} labels={{ ...labels, slider: t.eyebrow }} className="stripes-soft relative overflow-hidden border-t border-ink/10 bg-sand py-16 sm:py-20">
       {steps.map((s, i) => (
         <li key={s.title} aria-roledescription="slide" aria-label={`${i + 1} / ${steps.length}: ${s.title}`} className="w-[78%] shrink-0 snap-start sm:w-[44%] lg:w-[30%] xl:w-[23%]">
           <div className="flex h-full flex-col rounded-[var(--radius-card)] bg-paper p-6 sm:p-7">
