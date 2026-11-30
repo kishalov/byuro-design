@@ -2,7 +2,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dictionaries/ru";
 import { partnerCalc } from "@/i18n/market";
 import { anchors, lp } from "@/i18n/paths";
-import { Mascot } from "../mm/Mascot";
+import { SmileStamp } from "../ui/SmileStamp";
 import { DashPath, Orb, Sticker } from "../mm/Kit";
 import { PartnerModels } from "./PartnerModels";
 import { ButtonLink } from "../ui/Button";
@@ -45,8 +45,8 @@ export function Partners({ locale, t, inDialog }: { locale: Locale; t: Dict["par
           <div className="relative mx-auto w-[min(78%,22rem)] lg:col-span-4 lg:w-full lg:max-w-[24rem]">
             <div aria-hidden="true" className="absolute inset-x-[2%] top-[18%] aspect-square rounded-full bg-graphite" />
             <Orb tone="coral" className="anim-float absolute top-[10%] right-[4%] size-[16%]" />
-            <div className="mascot-idle relative">
-              <Mascot emotion="angry" alt={t.painsMascotAlt} sizes="(min-width: 1024px) 24rem, 70vw" />
+            <div className="relative grid aspect-square place-items-center">
+              <SmileStamp mood="sad" className="relative top-[8%] w-[58%] text-paper" />
             </div>
           </div>
           <div className="lg:col-span-8">

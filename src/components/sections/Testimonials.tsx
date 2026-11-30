@@ -3,7 +3,7 @@ import { useState } from "react";
 import { reviewMeta } from "@/content/reviews";
 import type { Dict } from "@/i18n/dictionaries/ru";
 import { cn } from "@/lib/cn";
-import { Mascot } from "../mm/Mascot";
+import { SmileStamp } from "../ui/SmileStamp";
 import { Eyebrow } from "../ui/SectionHead";
 import { TabList } from "../ui/Tabs";
 
@@ -168,12 +168,7 @@ export function Testimonials({ t }: { t: Dict["reviews"] }) {
         ))}
       </div>
 
-      <Mascot
-        emotion="happy"
-        alt=""
-        sizes="200px"
-        className="pointer-events-none absolute right-[3%] bottom-0 hidden w-[150px] translate-y-[22%] xl:block 2xl:w-[190px]"
-      />
+      <SmileStamp className="pointer-events-none absolute right-[3%] bottom-0 hidden w-[150px] translate-y-[22%] xl:block 2xl:w-[190px] text-ink" />
     </section>
   );
 }

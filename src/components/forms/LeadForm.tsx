@@ -8,7 +8,7 @@ import type { Dict } from "@/i18n/dictionaries/ru";
 import { lp } from "@/i18n/paths";
 import { cn } from "@/lib/cn";
 import { validateLead, type LeadErrors, type LeadPayload, type LeadType } from "@/lib/lead";
-import { Mascot } from "../mm/Mascot";
+import { SmileStamp } from "../ui/SmileStamp";
 import { Button } from "../ui/Button";
 import { Icon } from "../ui/Icon";
 import { useFormGuard } from "./useFormGuard";
@@ -108,8 +108,8 @@ export function LeadForm({ type, locale, t }: { type: LeadType; locale: Locale; 
   if (status === "success") {
     return (
       <div role="status" className="flex min-h-[420px] flex-col items-start justify-center sm:flex-row sm:items-center sm:gap-8">
-        <div className="anim-pop w-36 shrink-0 sm:w-44">
-          <Mascot emotion="happy" alt={t.happyAlt} sizes="176px" />
+        <div className="anim-pop w-28 shrink-0 sm:w-36">
+          <SmileStamp className="w-full text-ink" />
         </div>
         <div>
           <h3 className="t-h2 mt-6 sm:mt-0">{type === "project" ? t.projectSuccessTitle : t.partnerSuccessTitle}</h3>
@@ -218,8 +218,8 @@ export function LeadForm({ type, locale, t }: { type: LeadType; locale: Locale; 
       <div aria-live="polite">
         {status === "error" && serverError && (
           <div role="alert" className="mt-6 flex items-center gap-4 rounded-2xl bg-error/10 p-4 text-[15px] text-ink">
-            <div className="w-14 shrink-0">
-              <Mascot emotion="sad" alt={t.sadAlt} sizes="56px" />
+            <div className="w-11 shrink-0">
+              <SmileStamp mood="sad" className="w-full text-ink" />
             </div>
             <span>
               {serverError}{" "}

@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dictionaries/ru";
 import { anchors, lp } from "@/i18n/paths";
-import { Mascot } from "../mm/Mascot";
+import { SmileStamp } from "../ui/SmileStamp";
 import { Cursor, DashPath, Orb, RingBadge, SelBox, Sticker, Toggle3D } from "../mm/Kit";
 import { Parallax } from "../mm/Parallax";
 import { ButtonLink } from "../ui/Button";
@@ -149,7 +149,7 @@ function HeroStage({ t }: { t: Dict["hero"] }) {
           <div className="anim-pop" style={{ ["--d" as string]: "250ms" }}>
             <div className="mascot-react">
               <div className="mascot-idle mascot-click">
-                <Mascot emotion="happy" alt={t.mascotAlt} priority sizes="(min-width: 1024px) 28vw, 70vw" />
+                <SmileStamp className="w-full text-ink" />
               </div>
             </div>
           </div>

@@ -33,17 +33,16 @@ const es = {
   },
   landing: {
     eyebrow: "Estudio de diseño y desarrollo",
-    title: "Diseño y desarrollo en un solo equipo",
-    mark: "un solo equipo",
+    title: "Ponemos punto final a todas tus tareas",
+    mark: "punto final",
     /** Коллаж первого экрана (декоративный): штамп-смайлик, подпись, карточки */
     collage: {
       stamp: "estudio · byuro",
       signature: "con cariño,\nel equipo Byuro",
       note: "Tareas complejas, colaboración sencilla.",
-      duo: "byuro & tú",
-      hello: ["Hola", "Hello", "Bonjour"],
+      facts: [["8+ años", "de experiencia profesional"], ["Llave en mano", "de la idea al lanzamiento"], ["En todo el mundo", "trabajamos con empresas"]],
     },
-    lead: "Webs, chatbots, apps, branding y publicidad. No hace falta buscar por separado diseñador, desarrollador y animador: llevamos tu proyecto de la idea al lanzamiento. Puedes calcular el precio aquí mismo.",
+    lead: "Te ayudamos a simplificar tus procesos de trabajo con diseño, desarrollo y automatización. Nos encargamos de todo: desde encontrar la solución hasta ponerla en marcha.",
     chips: ["Webs", "Apps", "Chatbots", "Branding", "Creatividades", "Motion"],
     casesTitle: "Nuestros trabajos",
     casesLead: "Webs, apps, branding y publicidad para empresas.",

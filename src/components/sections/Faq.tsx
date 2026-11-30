@@ -3,7 +3,7 @@ import { useState } from "react";
 import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dictionaries/ru";
 import { anchors, lp } from "@/i18n/paths";
-import { Mascot } from "../mm/Mascot";
+import { SmileStamp } from "../ui/SmileStamp";
 import { Sticker } from "../mm/Kit";
 import { ButtonLink } from "../ui/Button";
 import { Icon } from "../ui/Icon";
@@ -31,7 +31,7 @@ export function Faq({ locale, t }: { locale: Locale; t: Dict["faq"] }) {
             {/* Задумчивый маскот */}
             <div className="relative mt-10 flex items-end gap-2">
               <div className="mascot-idle w-32 shrink-0 sm:w-40 lg:w-44">
-                <Mascot emotion="think" alt={t.mascotAlt} sizes="176px" />
+                <SmileStamp className="w-full text-ink" />
               </div>
               <Sticker tone="paper" rotate={-5} bubble="left" className="mb-28 sm:mb-36" decorative>
                 {t.bubble}

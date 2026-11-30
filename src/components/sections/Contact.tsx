@@ -6,7 +6,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dictionaries/ru";
 import type { LeadType } from "@/lib/lead";
 import { LeadForm, type FormDict } from "../forms/LeadForm";
-import { Mascot } from "../mm/Mascot";
+import { SmileStamp } from "../ui/SmileStamp";
 import { Orb, Sticker } from "../mm/Kit";
 import { Icon } from "../ui/Icon";
 import { Eyebrow } from "../ui/SectionHead";
@@ -110,7 +110,7 @@ export function Contact({ locale, t, form }: { locale: Locale; t: Dict["contact"
             {/* Маскот выглядывает из-за карточки */}
             <div aria-hidden="true" className="pointer-events-none absolute -top-[92px] right-6 z-0 w-[130px] sm:-top-[118px] sm:right-12 sm:w-[160px]">
               <div className="mascot-peek transition-transform duration-500 ease-spring">
-                <Mascot emotion="neutral" alt="" sizes="160px" />
+                <SmileStamp className="w-full text-ink" />
               </div>
             </div>
             <Sticker tone="coral" rotate={6} bubble="right" className="absolute -top-14 right-[150px] z-20 hidden sm:inline-flex sm:right-[200px]" decorative>

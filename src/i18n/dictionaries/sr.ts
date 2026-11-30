@@ -34,17 +34,16 @@ const sr = {
   },
   landing: {
     eyebrow: "Studio za dizajn i razvoj",
-    title: "Dizajn i razvoj u jednom timu",
-    mark: "u jednom timu",
+    title: "Stavljamo tačku na sve vaše zadatke",
+    mark: "tačku",
     /** Коллаж первого экрана (декоративный): штамп-смайлик, подпись, карточки */
     collage: {
       stamp: "studio · byuro",
       signature: "s ljubavlju,\ntim Byuro",
       note: "Složeni zadaci — jednostavna saradnja.",
-      duo: "byuro & vi",
-      hello: ["Zdravo", "Hello", "Привет"],
+      facts: [["8+ godina", "profesionalnog iskustva"], ["Ključ u ruke", "od ideje do lansiranja"], ["Širom sveta", "radimo sa biznisom"]],
     },
-    lead: "Sajtovi, čet-botovi, aplikacije, brending i reklame. Ne morate posebno da tražite dizajnera, programera i animatora — vodimo projekat od ideje do pokretanja. Cenu možete da izračunate odmah na sajtu.",
+    lead: "Pomažemo da pojednostavite radne procese uz dizajn, razvoj i automatizaciju. Preuzimamo sve — od pronalaženja rešenja do njegove realizacije.",
     chips: ["Sajtovi", "Aplikacije", "Četbotovi", "Brending", "Reklame", "Moušn"],
     casesTitle: "Naši radovi",
     casesLead: "Sajtovi, aplikacije, brending i reklame za biznis.",

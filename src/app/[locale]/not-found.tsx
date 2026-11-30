@@ -1,6 +1,6 @@
 "use client";
 import { usePathname } from "next/navigation";
-import { Mascot } from "@/components/mm/Mascot";
+import { SmileStamp } from "@/components/ui/SmileStamp";
 import { ButtonLink } from "@/components/ui/Button";
 import { defaultLocale, isLocale } from "@/i18n/config";
 
@@ -35,8 +35,8 @@ export default function NotFound() {
           {t.home}
         </ButtonLink>
       </div>
-      <div className="mascot-idle mx-auto w-44 sm:w-56">
-        <Mascot emotion="sad" alt={t.alt} sizes="224px" />
+      <div className="mx-auto w-40 sm:w-52">
+        <SmileStamp mood="sad" className="w-full text-ink" />
       </div>
     </div>
   );
