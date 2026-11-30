@@ -82,7 +82,7 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
                 key={f[0]}
                 className={[
                   "relative flex min-h-[100px] flex-col justify-start overflow-hidden rounded-[3px] p-2.5 shadow-[0_12px_20px_-16px_rgb(41_41_36/0.35),0_1px_2px_rgb(41_41_36/0.05)]",
-                  ["-rotate-[1.5deg] bg-sky text-ink", "rotate-[0.8deg] bg-apricot text-ink", "-rotate-[0.6deg] bg-mint text-mint-ink"][i % 3],
+                  ["-rotate-[1.5deg] bg-sky text-ink", "rotate-[0.8deg] bg-coral text-ink", "-rotate-[0.6deg] bg-mint text-mint-ink"][i % 3],
                 ].join(" ")}
               >
                 <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[url('/noise.png')] bg-[length:128px_128px] opacity-35 mix-blend-multiply" />

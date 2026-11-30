@@ -31,7 +31,7 @@ export function HeroCollage({ t }: { t: C }) {
   return (
     <div aria-hidden="true" className="@container relative aspect-[10/11] w-full select-none">
       {/* большой лист бумаги с тонкой линией и концепцией */}
-      <div className={`${card} top-[10%] right-0 left-[24%] h-[66%] rounded-[3px] bg-[#f9f6f0]`}>
+      <div className={`${card} top-[10%] right-0 left-[24%] h-[66%] rounded-[3px] bg-[#fcfaf6]`}>
         <Paper />
         <svg viewBox="0 0 100 70" preserveAspectRatio="none" className="absolute inset-0 size-full text-sky-ink/60">
           <path d="M-2 44 C 18 40, 30 47, 46 52 S 78 58, 104 49" fill="none" stroke="currentColor" strokeWidth="0.35" vectorEffect="non-scaling-stroke" />
@@ -50,7 +50,7 @@ export function HeroCollage({ t }: { t: C }) {
       <Fact f={t.facts[0]} tilt={-3} className="top-[1%] left-[38%] h-[30%] w-[25%] -rotate-1 bg-sky text-ink" />
 
       {/* рыжий стикер: под ключ */}
-      <Fact f={t.facts[1]} tilt={-1.5} className="bottom-[2%] left-[24%] h-[25%] w-[44%] rotate-[0.8deg] bg-apricot text-ink" />
+      <Fact f={t.facts[1]} tilt={-1.5} className="bottom-[2%] left-[24%] h-[25%] w-[44%] rotate-[0.8deg] bg-coral text-ink" />
 
       {/* мятный стикер: по всему миру */}
       <Fact f={t.facts[2]} tilt={-2.5} className="right-[1%] bottom-[10%] h-[30%] w-[33%] rotate-[1.2deg] bg-mint text-mint-ink" />
