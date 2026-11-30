@@ -35,6 +35,14 @@ const fr = {
     eyebrow: "Studio de design et de développement",
     title: "Design et développement par une seule équipe",
     mark: "une seule équipe",
+    /** Коллаж первого экрана (декоративный): штамп-смайлик, подпись, карточки */
+    collage: {
+      stamp: "studio · byuro",
+      signature: "avec soin,\nl’équipe Byuro",
+      note: "Des tâches complexes, une collaboration simple.",
+      duo: "byuro & vous",
+      hello: ["Bonjour", "Hello", "Hola"],
+    },
     lead: "Sites, chatbots, applications, identité de marque et publicité. Inutile de chercher séparément un designer, un développeur et un animateur : nous menons votre projet de l’idée au lancement. Le prix se calcule directement sur le site.",
     chips: ["Sites web", "Applications", "Chatbots", "Branding", "Créas pub", "Motion"],
     casesTitle: "Nos réalisations",

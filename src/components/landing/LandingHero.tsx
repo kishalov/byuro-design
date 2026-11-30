@@ -1,7 +1,7 @@
 import type { Locale } from "@/i18n/config";
 import type { Dict } from "@/i18n/dictionaries/ru";
 import type { FormDict } from "../forms/LeadForm";
-import { Mascot } from "../mm/Mascot";
+import { HeroCollage, SmileStamp } from "./HeroCollage";
 import { LeadDialog } from "../forms/LeadDialog";
 import { anchors, lp } from "@/i18n/paths";
 import { ButtonLink } from "../ui/Button";
@@ -9,8 +9,8 @@ import { TelegramLink } from "../ui/TelegramLink";
 
 /* Первый экран лендинга: кто мы и что делаем — в одном заголовке,
    главное действие — оставить заявку, рядом — расчёт стоимости и Telegram и короткие факты.
-   Справа — маскот на фирменной точке. Экран намеренно спокойный: без фоновых
-   текстур, стикеров и чипсов — один акцент (маркер в заголовке) и понятные кнопки. */
+   Справа — бумажный коллаж со штампом-смайликом (вместо маскота), на мобильном — только штамп.
+   Заголовок — засечки, выделенная часть — курсивом; рыжая — только «точка». */
 export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Locale; t: Dict["landing"]; cta: Dict["cta"]; tg: string; contact: Dict["contact"]; form: FormDict }) {
   const at = t.title.indexOf(t.mark);
   const before = at >= 0 ? t.title.slice(0, at) : t.title;
@@ -33,12 +33,12 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
             {t.eyebrow}
           </p>
 
-          <h1 id="hero-title" className="t-display mt-5 !text-[calc(clamp(2.3rem,9vw,4.6rem)*var(--hs,1))] [text-wrap:balance] sm:mt-7 lg:!text-[calc(clamp(2.8rem,4.6vw,4.6rem)*var(--hs,1))]">
+          <h1 id="hero-title" className="t-display mt-5 !text-[calc(clamp(2.6rem,11vw,5rem)*var(--hs,1))] [text-wrap:balance] sm:mt-7 lg:!text-[calc(clamp(3.2rem,5.3vw,5.6rem)*var(--hs,1))]">
             {before}
             {/* выделение может переноситься по словам (длинные фразы на узких экранах),
                 а последнее слово всегда держит при себе фирменную точку */}
             {mark && (
-              <span className="marker [box-decoration-break:clone] [-webkit-box-decoration-break:clone]">
+              <span className="font-[500] italic">
                 {markHead}
                 {!after && <span className="whitespace-nowrap">{markTail}{dot}</span>}
                 {after && markTail}
@@ -77,14 +77,12 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
               опыт теперь в подзаголовке «Наших работ». Тексты остались в landing.facts. */}
         </div>
 
-        <div aria-hidden="true" className="relative mx-auto hidden w-full max-w-[30rem] sm:block lg:col-span-5 lg:max-w-[min(100%,calc(100svh-var(--header-h)-5rem))]">
-          <div className="relative aspect-square">
-            <div className="absolute inset-[8%] rounded-full bg-sand" />
-            <div className="absolute inset-x-[14%] bottom-[2%]">
-              <Mascot emotion="happy" alt="" sizes="(min-width: 1024px) 34vw, 60vw" priority />
-            </div>
-          </div>
+        <div aria-hidden="true" className="relative mx-auto hidden w-full max-w-[34rem] sm:block lg:col-span-5 lg:max-w-[min(100%,calc((100svh-var(--header-h)-4rem)*0.91))]">
+          <HeroCollage t={t.collage} />
         </div>
+
+        {/* мобильный: штамп-смайлик в свободном верхнем углу (только если экран достаточно высокий) */}
+        <SmileStamp text={t.collage.stamp} idSuffix="-m" className="pointer-events-none absolute top-5 right-[var(--gutter)] w-[88px] -rotate-6 text-ink sm:hidden [@media(max-height:760px)]:hidden" />
       </div>
     </section>
   );
