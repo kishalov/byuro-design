@@ -68,7 +68,7 @@ export function QtyRow({
           aria-label={fmt(t.scope.qty, { item: label, unit })}
           className="h-10 w-16 rounded-xl border-2 border-ink/20 bg-white text-center text-base font-semibold tabular-nums focus:border-ink focus:outline-none"
         />
-        <button type="button" onClick={() => step(1)} disabled={value >= rule.max} aria-label={fmt(t.scope.increase, { item: label })} className="grid size-10 place-items-center rounded-full border-2 border-ink bg-ink text-lg font-semibold text-paper transition-colors hover:border-coral hover:bg-coral hover:text-ink disabled:opacity-35">
+        <button type="button" onClick={() => step(1)} disabled={value >= rule.max} aria-label={fmt(t.scope.increase, { item: label })} className="grid size-10 place-items-center rounded-full border-2 border-ink bg-ink text-lg font-semibold text-paper transition-colors hover:border-moss hover:bg-moss hover:text-paper disabled:opacity-35">
           +
         </button>
         <span className="w-9 pl-1 text-[13px] text-stone-ink">{unit}</span>

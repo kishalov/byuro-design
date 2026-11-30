@@ -184,7 +184,7 @@ export function Picker({
           {/* затемнение под листом на телефоне */}
           <div aria-hidden="true" className="fixed inset-0 z-40 bg-ink/40 sm:hidden" onPointerDown={() => close(false)} />
           <div
-            className="fixed inset-x-0 bottom-0 z-50 flex max-h-[78vh] flex-col rounded-t-[24px] bg-white pb-[env(safe-area-inset-bottom)] shadow-[0_-10px_40px_rgb(18_18_18/0.25)] sm:absolute sm:inset-x-auto sm:top-[calc(100%+8px)] sm:bottom-auto sm:left-0 sm:max-h-[min(380px,60vh)] sm:w-[min(360px,calc(100vw-48px))] sm:rounded-[20px] sm:border-2 sm:border-ink/10 sm:shadow-[0_18px_40px_-12px_rgb(18_18_18/0.35)]"
+            className="fixed inset-x-0 bottom-0 z-50 flex max-h-[78vh] flex-col rounded-t-[24px] bg-white pb-[env(safe-area-inset-bottom)] shadow-[0_-10px_40px_rgb(41_41_36/0.25)] sm:absolute sm:inset-x-auto sm:top-[calc(100%+8px)] sm:bottom-auto sm:left-0 sm:max-h-[min(380px,60vh)] sm:w-[min(360px,calc(100vw-48px))] sm:rounded-[20px] sm:border-2 sm:border-ink/10 sm:shadow-[0_18px_40px_-12px_rgb(41_41_36/0.35)]"
             onKeyDown={onKey}
           >
             <div className="flex items-center justify-between px-5 pt-4 pb-2 sm:hidden">

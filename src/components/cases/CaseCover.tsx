@@ -35,7 +35,7 @@ const fan2 = [
 ];
 
 export function CaseCover({ cover, label, className, priority, tone = "sand" }: { cover: Cover; label: string; className?: string; priority?: boolean; tone?: "sand" | "ink" | "coral" | "paper" }) {
-  const bg = { sand: "bg-sand", ink: "bg-ink", coral: "bg-coral", paper: "bg-paper" }[tone];
+  const bg = { sand: "bg-sand", ink: "bg-ink", coral: "bg-moss", paper: "bg-paper" }[tone];
 
   if (cover.kind === "image") {
     // Готовая презентация кейса: светлая подложка, мягкая тень, лёгкое приближение при наведении
@@ -48,7 +48,7 @@ export function CaseCover({ cover, label, className, priority, tone = "sand" }: 
           priority={priority}
           className="!h-full w-full object-cover transition-transform duration-[1200ms] ease-out group-hover/case:scale-[1.025] motion-reduce:transition-none"
         />
-        <span aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_0_0_1px_rgb(18_18_18/0.06)]" />
+        <span aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_0_0_1px_rgb(41_41_36/0.06)]" />
       </div>
     );
   }
@@ -68,7 +68,7 @@ export function CaseCover({ cover, label, className, priority, tone = "sand" }: 
               <div
                 key={im.base}
                 className={cn(
-                  "fan-card absolute overflow-hidden rounded-[10px] border-[5px] border-white bg-white shadow-[0_24px_40px_-18px_rgb(18_18_18/0.55)] transition-transform duration-700 ease-spring motion-reduce:transition-none",
+                  "fan-card absolute overflow-hidden rounded-[10px] border-[5px] border-white bg-white shadow-[0_24px_40px_-18px_rgb(41_41_36/0.55)] transition-transform duration-700 ease-spring motion-reduce:transition-none",
                   n === 2 ? (portrait ? "w-[36%] sm:w-[30%]" : "w-[52%] sm:w-[44%]") : n === 5 ? "w-[21%] sm:w-[19%] lg:w-[17%]" : tall ? "w-[30%] sm:w-[24%]" : "w-[30%] sm:w-[26%]",
                 )}
                 style={{
@@ -90,7 +90,7 @@ export function CaseCover({ cover, label, className, priority, tone = "sand" }: 
     return (
       <div role="img" aria-label={label} className={cn("group/cover relative overflow-hidden", bg, className)}>
         <div aria-hidden="true" className="dot-grid absolute inset-0 opacity-60" />
-        <div aria-hidden="true" className="absolute inset-x-[7%] top-[9%] bottom-0 flex flex-col overflow-hidden rounded-t-[14px] bg-white shadow-[0_30px_60px_-25px_rgb(18_18_18/0.6)]">
+        <div aria-hidden="true" className="absolute inset-x-[7%] top-[9%] bottom-0 flex flex-col overflow-hidden rounded-t-[14px] bg-white shadow-[0_30px_60px_-25px_rgb(41_41_36/0.6)]">
           <div className="flex shrink-0 items-center gap-1.5 bg-ink px-3 py-2.5">
             <span className="size-2.5 rounded-full bg-coral" />
             <span className="size-2.5 rounded-full bg-paper/40" />
@@ -116,7 +116,7 @@ export function CaseCover({ cover, label, className, priority, tone = "sand" }: 
     return (
       <div className={cn("relative overflow-hidden bg-ink", className)}>
         <div aria-hidden="true" className="dot-grid-dark absolute inset-0 opacity-70" />
-        <span aria-hidden="true" className="absolute top-1/2 left-1/2 size-[46%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-coral/80 blur-3xl" />
+        <span aria-hidden="true" className="absolute top-1/2 left-1/2 size-[46%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-moss/80 blur-3xl" />
         <div className="absolute inset-0 grid place-items-center">
           {side.map(({ v, r, x, spread }) => (
             <div

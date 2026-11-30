@@ -45,7 +45,7 @@ export function Services({ locale, t, calc }: { locale: Locale; t: Dict["service
                 <summary className="flex items-start gap-4 py-6 sm:items-center sm:gap-6 sm:py-7 [&:hover_.svc-title]:translate-x-1">
                   <span className="t-mono w-7 shrink-0 pt-1.5 text-stone-ink sm:pt-0">{String(i + 1).padStart(2, "0")}</span>
                   <h3 className="svc-title t-h3 min-w-0 flex-1 transition-transform duration-300 ease-out-soft">{s.title}</h3>
-                  <span aria-hidden="true" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-ink transition-all duration-300 group-open:rotate-45 group-open:border-coral group-open:bg-coral">
+                  <span aria-hidden="true" className="grid size-11 shrink-0 place-items-center rounded-full border-2 border-ink transition-all duration-300 group-open:rotate-45 group-open:border-moss group-open:bg-moss group-open:text-paper">
                     <Icon name="plus" size={20} />
                   </span>
                 </summary>
@@ -53,7 +53,7 @@ export function Services({ locale, t, calc }: { locale: Locale; t: Dict["service
                   <p className="t-body-l max-w-[38rem] text-ink/85">{s.problem}</p>
                   <ul className="mt-5 flex flex-wrap gap-2" aria-label={t.deliverables}>
                     {s.deliverables.map((d, j) => (
-                      <li key={d} className="rounded-pill border-2 border-white bg-sand px-3.5 py-1.5 text-[14px] font-medium shadow-[0_4px_10px_-6px_rgb(18_18_18/0.4)] transition-transform hover:-rotate-2" style={{ rotate: `${(j % 3) - 1}deg` }}>
+                      <li key={d} className="rounded-pill border-2 border-white bg-sand px-3.5 py-1.5 text-[14px] font-medium shadow-[0_4px_10px_-6px_rgb(41_41_36/0.4)] transition-transform hover:-rotate-2" style={{ rotate: `${(j % 3) - 1}deg` }}>
                         {d}
                       </li>
                     ))}

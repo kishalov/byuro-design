@@ -182,7 +182,7 @@ export function Calculator({ locale, t, cf, briefEnabled, privacyHref, instagram
       {/* Итог внизу экрана (телефон и планшет): появляется, как только что-то выбрано */}
       {inView && !quote.isEmpty && (
         <div className="fixed inset-x-0 bottom-0 z-40 px-3 pb-[max(12px,env(safe-area-inset-bottom))] lg:hidden">
-          <div className="flex items-center gap-3 rounded-[22px] bg-ink p-2 pl-4 text-paper shadow-[0_10px_30px_rgb(18_18_18/0.3)]">
+          <div className="flex items-center gap-3 rounded-[22px] bg-ink p-2 pl-4 text-paper shadow-[0_10px_30px_rgb(41_41_36/0.3)]">
             <div className="min-w-0 flex-1" aria-live="polite">
               <p className="truncate font-display text-[18px] leading-tight font-bold tabular-nums">
                 <span className="mr-1.5 font-sans text-[13px] font-medium text-paper/70">{t.summary.total}</span>
@@ -190,7 +190,7 @@ export function Calculator({ locale, t, cf, briefEnabled, privacyHref, instagram
               </p>
               <p className="truncate text-[12px] text-paper/70">{quote.timeline ? formatDays(quote.timeline, t.days, locale) : quote.hasOnRequest ? t.summary.totalNote : null}</p>
             </div>
-            <button type="button" onClick={openBrief} className="min-h-12 shrink-0 rounded-pill bg-coral px-5 font-semibold text-ink">
+            <button type="button" onClick={openBrief} className="min-h-12 shrink-0 rounded-pill bg-moss px-5 font-semibold text-paper">
               {t.actions.lead}
             </button>
           </div>
@@ -271,7 +271,7 @@ function ServiceCard({
   const canEdit = on && (!s.requestOnly || s.requestParts.length > 0);
   const editId = `calc-edit-${id}`;
   return (
-    <li className={cn("flex flex-col rounded-card border-2 p-4 transition-colors sm:p-6", on ? "border-ink bg-white shadow-[0_14px_30px_-18px_rgb(18_18_18/0.45)]" : "border-ink/15 bg-white/60 hover:border-ink/40", editing && "sm:col-span-2")}>
+    <li className={cn("flex flex-col rounded-card border-2 p-4 transition-colors sm:p-6", on ? "border-ink bg-white shadow-[0_14px_30px_-18px_rgb(41_41_36/0.45)]" : "border-ink/15 bg-white/60 hover:border-ink/40", editing && "sm:col-span-2")}>
       <div className="flex items-start justify-between gap-3">
         <h3 className="t-h4 pt-1.5 sm:pt-0">{svc.title}</h3>
         {/* телефон: компактная карточка — выбор круглой кнопкой справа от названия */}
@@ -280,12 +280,12 @@ function ServiceCard({
           aria-pressed={on}
           aria-label={`${on ? t.pick.selected : t.pick.select}: ${svc.title}`}
           onClick={onToggle}
-          className={cn("grid size-11 shrink-0 place-items-center rounded-full border-2 transition-colors sm:hidden", on ? "border-coral bg-coral text-ink" : "border-ink text-ink")}
+          className={cn("grid size-11 shrink-0 place-items-center rounded-full border-2 transition-colors sm:hidden", on ? "border-moss bg-moss text-paper" : "border-ink text-ink")}
         >
           <Icon name={on ? "check" : "plus"} size={20} />
         </button>
         {on && (
-          <span className="hidden size-8 shrink-0 place-items-center rounded-full bg-coral sm:grid" aria-hidden="true">
+          <span className="hidden size-8 shrink-0 place-items-center rounded-full bg-moss sm:grid" aria-hidden="true">
             <Icon name="check" size={18} />
           </span>
         )}
@@ -308,7 +308,7 @@ function ServiceCard({
 
       {!on && (
         <details className="group mt-2 sm:mt-3">
-          <summary className="inline-flex min-h-10 cursor-pointer items-center gap-1.5 text-[15px] font-semibold underline decoration-ink/30 underline-offset-4 hover:decoration-coral">
+          <summary className="inline-flex min-h-10 cursor-pointer items-center gap-1.5 text-[15px] font-semibold underline decoration-ink/30 underline-offset-4 hover:decoration-moss">
             {t.pick.details}
             <Icon name="plus" size={16} className="transition-transform group-open:rotate-45" />
           </summary>
@@ -386,7 +386,7 @@ function ListBlock({ title, items, tone }: { title: string; items: readonly stri
       <ul className="mt-1.5 space-y-1">
         {items.map((x) => (
           <li key={x} className="flex gap-2 text-ink/85">
-            <span aria-hidden="true" className={cn("mt-[0.55em] size-1.5 shrink-0 rounded-full", tone === "in" ? "bg-coral" : "bg-stone")} />
+            <span aria-hidden="true" className={cn("mt-[0.55em] size-1.5 shrink-0 rounded-full", tone === "in" ? "bg-moss" : "bg-stone")} />
             {x}
           </li>
         ))}
@@ -465,7 +465,7 @@ function ScopeEditor({
                 <span className="flex h-full flex-col rounded-2xl border-2 border-ink/15 bg-white/60 p-4 transition-colors peer-checked:border-ink peer-checked:bg-white peer-hover:border-ink/40 peer-focus-visible:outline-[3px] peer-focus-visible:outline-offset-2 peer-focus-visible:outline-ink">
                   <span className="flex items-start justify-between gap-2">
                     <span className="font-semibold">{t.variants[v].title}</span>
-                    <span className={cn("shrink-0 rounded-pill px-2 py-0.5 font-mono text-[12px]", selection.variant === v ? "bg-coral text-ink" : "bg-sand")}>{money(startPackage(id, v, quote.currency)!.svc.subtotal)}</span>
+                    <span className={cn("shrink-0 rounded-pill px-2 py-0.5 font-mono text-[12px]", selection.variant === v ? "bg-moss text-paper" : "bg-sand")}>{money(startPackage(id, v, quote.currency)!.svc.subtotal)}</span>
                   </span>
                   <span className="mt-1 text-[14px] text-stone-ink">{t.variants[v].text}</span>
                 </span>
@@ -536,7 +536,7 @@ function ScopeEditor({
 
 function SideSummary({ t, locale, quote, money, pdf, onBrief }: { t: CalcDict; locale: Locale; quote: Quote; money: (v: number) => string; pdf: PdfState; onBrief: () => void }) {
   return (
-    <div className="rounded-card bg-white p-6 shadow-[0_20px_40px_-28px_rgb(18_18_18/0.5)]">
+    <div className="rounded-card bg-white p-6 shadow-[0_20px_40px_-28px_rgb(41_41_36/0.5)]">
       <div className="flex items-center justify-between gap-3">
         <p className="t-label flex items-center gap-2 text-stone-ink">
           <span aria-hidden="true" className="size-2.5 rounded-full bg-coral" />

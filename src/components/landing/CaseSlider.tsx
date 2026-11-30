@@ -75,7 +75,7 @@ export function CaseSlider({ cases, t, l, locale }: { cases: CaseBase[]; t: Dict
             <button type="button" onClick={() => go(-1)} disabled={edge.start} aria-label={l.prev} aria-controls="case-track" className="grid size-12 place-items-center rounded-full border-2 border-ink transition-colors hover:bg-ink hover:text-paper disabled:pointer-events-none disabled:opacity-30">
               <Icon name="arrow-left" size={22} />
             </button>
-            <button type="button" onClick={() => go(1)} disabled={edge.end} aria-label={l.next} aria-controls="case-track" className="grid size-12 place-items-center rounded-full border-2 border-ink bg-ink text-paper transition-colors hover:border-coral hover:bg-coral hover:text-ink disabled:pointer-events-none disabled:opacity-30">
+            <button type="button" onClick={() => go(1)} disabled={edge.end} aria-label={l.next} aria-controls="case-track" className="grid size-12 place-items-center rounded-full border-2 border-ink bg-ink text-paper transition-colors hover:border-moss hover:bg-moss hover:text-paper disabled:pointer-events-none disabled:opacity-30">
               <Icon name="arrow-right" size={22} />
             </button>
           </div>
@@ -103,7 +103,7 @@ export function CaseSlider({ cases, t, l, locale }: { cases: CaseBase[]; t: Dict
                 cover={c.cover}
                 tone={tones[c.category]}
                 label={text.title}
-                className="aspect-[4/3] rounded-[var(--radius-card)] shadow-[0_24px_50px_-30px_rgb(18_18_18/0.5)]"
+                className="aspect-[4/3] rounded-[var(--radius-card)] shadow-[0_24px_50px_-30px_rgb(41_41_36/0.5)]"
               />
               <div className="mt-4 flex items-start justify-between gap-4">
                 <div className="min-w-0">
@@ -114,13 +114,13 @@ export function CaseSlider({ cases, t, l, locale }: { cases: CaseBase[]; t: Dict
                   <h3 className="t-h4 mt-1.5">
                     <Link
                       href={lp(locale, `/cases/${c.slug}/`)}
-                      className="decoration-coral decoration-[3px] underline-offset-4 group-hover/case:underline after:absolute after:inset-0 after:z-20 focus-visible:outline-none focus-visible:after:rounded-[var(--radius-card)] focus-visible:after:outline focus-visible:after:outline-[3px] focus-visible:after:outline-offset-4 focus-visible:after:outline-ink"
+                      className="decoration-moss decoration-[3px] underline-offset-4 group-hover/case:underline after:absolute after:inset-0 after:z-20 focus-visible:outline-none focus-visible:after:rounded-[var(--radius-card)] focus-visible:after:outline focus-visible:after:outline-[3px] focus-visible:after:outline-offset-4 focus-visible:after:outline-ink"
                     >
                       {text.title}
                     </Link>
                   </h3>
                 </div>
-                <span aria-hidden="true" className="mt-1 grid size-11 shrink-0 place-items-center rounded-full bg-coral text-ink transition-transform duration-300 group-hover/case:-translate-y-0.5 group-hover/case:translate-x-0.5">
+                <span aria-hidden="true" className="mt-1 grid size-11 shrink-0 place-items-center rounded-full bg-moss text-paper transition-transform duration-300 group-hover/case:-translate-y-0.5 group-hover/case:translate-x-0.5">
                   <Icon name="arrow-up-right" size={20} />
                 </span>
               </div>
@@ -133,7 +133,7 @@ export function CaseSlider({ cases, t, l, locale }: { cases: CaseBase[]; t: Dict
       {/* прогресс */}
       <div className="wrap">
         <div aria-hidden="true" className="h-1 overflow-hidden rounded-full bg-ink/10">
-          <div className="h-full rounded-full bg-coral transition-[width] duration-300" style={{ width: `${((index + 1) / total) * 100}%` }} />
+          <div className="h-full rounded-full bg-moss transition-[width] duration-300" style={{ width: `${((index + 1) / total) * 100}%` }} />
         </div>
       </div>
     </section>

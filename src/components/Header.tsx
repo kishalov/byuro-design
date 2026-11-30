@@ -89,7 +89,7 @@ export function Header({ locale, nav, cta }: { locale: Locale; nav: Dict["nav"];
         aria-hidden="true"
         className={cn(
           "absolute inset-0 transition-[background-color,box-shadow] duration-300",
-          scrolled || open ? "bg-paper/92 shadow-[0_1px_0_rgb(18_18_18/0.1)] backdrop-blur-md" : "bg-paper/0",
+          scrolled || open ? "bg-paper/92 shadow-[0_1px_0_rgb(41_41_36/0.1)] backdrop-blur-md" : "bg-paper/0",
         )}
       />
       <div className="wrap relative flex h-[var(--header-h)] items-center justify-between gap-4">

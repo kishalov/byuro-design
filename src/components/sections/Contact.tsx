@@ -45,7 +45,7 @@ export function Contact({ locale, t, form }: { locale: Locale; t: Dict["contact"
     <section id="contact" aria-labelledby="contact-title" className="section grain relative overflow-hidden">
       <span id="contact-project" className="absolute top-0" aria-hidden="true" />
       <span id="contact-partner" className="absolute top-0" aria-hidden="true" />
-      <div aria-hidden="true" className="absolute -bottom-[26vw] -left-[14vw] size-[40vw] min-h-[260px] min-w-[260px] overflow-hidden rounded-full bg-coral max-lg:hidden">
+      <div aria-hidden="true" className="absolute -bottom-[26vw] -left-[14vw] size-[40vw] min-h-[260px] min-w-[260px] overflow-hidden rounded-full bg-moss max-lg:hidden">
         <div className="halftone size-full" />
       </div>
 
@@ -118,7 +118,7 @@ export function Contact({ locale, t, form }: { locale: Locale; t: Dict["contact"
             </Sticker>
             <Orb tone="ink" className="anim-float absolute -bottom-5 -left-5 z-20 size-12 sm:size-16" />
             {(["project", "partner"] as LeadType[]).map((v) => (
-              <div key={v} role="tabpanel" id={`contact-panel-${v}`} aria-labelledby={`contact-tab-${v}`} hidden={v !== type} className="relative z-10 rounded-[var(--radius-card)] border-[3px] border-white bg-white p-6 shadow-[0_24px_60px_-30px_rgb(18_18_18/0.45)] sm:p-10">
+              <div key={v} role="tabpanel" id={`contact-panel-${v}`} aria-labelledby={`contact-tab-${v}`} hidden={v !== type} className="relative z-10 rounded-[var(--radius-card)] border-[3px] border-white bg-white p-6 shadow-[0_24px_60px_-30px_rgb(41_41_36/0.45)] sm:p-10">
                 {v === type && <LeadForm type={v} locale={locale} t={form} />}
               </div>
             ))}

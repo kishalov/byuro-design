@@ -15,7 +15,7 @@ export function Partners({ locale, t, inDialog }: { locale: Locale; t: Dict["par
   const rot = [-2.5, 1.5, -1, 2.5, -2, 1];
   return (
     <section id={inDialog ? undefined : "partners"} aria-labelledby="partners-title" className={`${inDialog ? "" : "cv "}on-dark relative overflow-hidden bg-ink text-paper`}>
-      <div aria-hidden="true" className="absolute -top-[18vw] right-[-12vw] size-[40vw] min-h-[260px] min-w-[260px] rounded-full bg-coral max-md:-top-[150px] max-md:right-[-170px]">
+      <div aria-hidden="true" className="absolute -top-[18vw] right-[-12vw] size-[40vw] min-h-[260px] min-w-[260px] rounded-full bg-moss max-md:-top-[150px] max-md:right-[-170px]">
         <div className="halftone size-full rounded-full" />
       </div>
       <div aria-hidden="true" className="dot-grid-dark absolute inset-0 [mask-image:linear-gradient(to_bottom,#000,transparent_55%)]" />
@@ -68,7 +68,7 @@ export function Partners({ locale, t, inDialog }: { locale: Locale; t: Dict["par
 
         {/* Наш ответ */}
         <div className="mt-24" data-reveal>
-          <p className="t-label flex items-center gap-2.5 text-coral">
+          <p className="t-label flex items-center gap-2.5 text-moss">
             <span aria-hidden="true" className="size-2.5 rounded-full bg-coral" />
             {t.answerTitle}
           </p>
@@ -78,7 +78,7 @@ export function Partners({ locale, t, inDialog }: { locale: Locale; t: Dict["par
           {t.benefits.map((b, i) => (
             <li key={b.title} className="border-t border-paper/20 pt-6" data-reveal style={{ ["--d" as string]: `${(i % 3) * 70}ms` }}>
               <h4 className="t-h4 flex items-center gap-3">
-                <span aria-hidden="true" className="size-3 shrink-0 rounded-full bg-coral" />
+                <span aria-hidden="true" className="size-3 shrink-0 rounded-full bg-moss" />
                 {b.title}
               </h4>
               <p className="mt-3 text-paper/75">{b.text}</p>
@@ -96,7 +96,7 @@ export function Partners({ locale, t, inDialog }: { locale: Locale; t: Dict["par
             <ol className="relative grid gap-10 before:absolute before:top-[22px] before:left-[21px] before:h-[calc(100%-44px)] before:w-0.5 before:bg-paper/25 md:grid-cols-4 md:gap-6 md:before:hidden">
               {t.steps.map((s, i) => (
                 <li key={s.title} className="relative grid grid-cols-[44px_1fr] gap-5 md:block">
-                  <span className={`relative z-10 grid size-11 place-items-center rounded-full font-display text-base font-bold ${i === t.steps.length - 1 ? "bg-coral text-ink" : "border-2 border-paper/40 bg-ink text-paper"}`}>
+                  <span className={`relative z-10 grid size-11 place-items-center rounded-full font-display text-base font-bold ${i === t.steps.length - 1 ? "bg-moss text-paper" : "border-2 border-paper/40 bg-ink text-paper"}`}>
                     {i + 1}
                   </span>
                   <div className="md:mt-6 md:pr-4">

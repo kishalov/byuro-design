@@ -32,16 +32,16 @@ export function Why({ t, cursors }: { t: Dict["why"]; cursors: { design: string;
                   <span className="block font-display text-lg font-black">Aa</span>
                   <span className="mt-2 block h-2 w-3/4 rounded-full bg-ink/20" />
                   <span className="mt-1.5 block h-2 w-1/2 rounded-full bg-ink/20" />
-                  <span className="mt-3 inline-block rounded-full bg-coral px-3 py-1 text-[11px] font-semibold">Button</span>
+                  <span className="mt-3 inline-block rounded-full bg-moss px-3 py-1 text-[11px] font-semibold">Button</span>
                 </div>
               </div>
               <div className="absolute right-0 bottom-0 w-[58%] rotate-2 rounded-2xl bg-graphite p-4 font-mono text-[11px] leading-relaxed shadow-[0_20px_40px_-15px_rgb(0_0_0/0.6)] sm:text-[12px]">
-                <span className="text-coral">&lt;Button</span> <span className="text-paper/60">variant</span>=<span className="text-paper">&quot;coral&quot;</span>
-                <span className="text-coral">&gt;</span>
+                <span className="text-moss">&lt;Button</span> <span className="text-paper/60">variant</span>=<span className="text-paper">&quot;coral&quot;</span>
+                <span className="text-moss">&gt;</span>
                 <br />
                 <span className="pl-3 text-paper/80">…</span>
                 <br />
-                <span className="text-coral">&lt;/Button&gt;</span>
+                <span className="text-moss">&lt;/Button&gt;</span>
               </div>
               <Cursor label={cursors.design} tone="coral" className="absolute top-[38%] left-[34%]" />
               <Cursor label={cursors.code} tone="ink" className="absolute top-[-6%] right-[6%] sm:top-auto sm:right-[22%] sm:bottom-[42%] [&>span]:!bg-paper [&>span]:!text-ink" style={{ ["--cd" as string]: "-2s" }} />
@@ -58,7 +58,7 @@ export function Why({ t, cursors }: { t: Dict["why"]; cursors: { design: string;
               {/* «След»: точки растут — от одной задачи до проекта целиком */}
               <div className="flex items-end gap-2 sm:gap-3">
                 {[10, 16, 24, 34, 48, 66].map((s, i) => (
-                  <span key={s} className={`block rounded-full ${i === 5 ? "bg-coral" : "bg-ink"}`} style={{ width: s, height: s, opacity: i === 5 ? 1 : 0.25 + i * 0.13 }} />
+                  <span key={s} className={`block rounded-full ${i === 5 ? "bg-moss" : "bg-ink"}`} style={{ width: s, height: s, opacity: i === 5 ? 1 : 0.25 + i * 0.13 }} />
                 ))}
               </div>
               <span className="text-[9px] sm:text-[11px]">
@@ -79,8 +79,8 @@ export function Why({ t, cursors }: { t: Dict["why"]; cursors: { design: string;
                 <span className="mt-2 block h-2 w-1/2 rounded-full bg-ink/20" />
                 <div className="mt-3 flex gap-1.5">{[0, 1, 2].map((i) => <span key={i} className="h-6 flex-1 rounded-md bg-sand" />)}</div>
               </div>
-              <span className="absolute top-1 right-[6%] grid size-12 rotate-6 place-items-center rounded-full border-[3px] border-white bg-coral shadow-lg">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#121212" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
+              <span className="absolute top-1 right-[6%] grid size-12 rotate-6 place-items-center rounded-full border-[3px] border-white bg-moss shadow-lg">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#292924" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5" /></svg>
               </span>
             </div>
           </li>

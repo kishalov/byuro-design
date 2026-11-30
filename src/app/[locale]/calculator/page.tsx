@@ -46,7 +46,7 @@ export default async function CalculatorPage({ params }: Props) {
           </h1>
           <p className="t-lead mt-6 max-w-[44rem] text-ink/80">{t.page.lead}</p>
           <p className="t-small mt-4 flex items-start gap-2 text-stone-ink">
-            <span aria-hidden="true" className="mt-1.5 size-2 shrink-0 rounded-full bg-coral" />
+            <span aria-hidden="true" className="mt-1.5 size-2 shrink-0 rounded-full bg-moss" />
             {t.page.disclaimer} {t.page.currency}
           </p>
         </header>

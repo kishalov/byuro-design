@@ -25,11 +25,11 @@ export function TelegramLink({
       <a
         {...common}
         className={cn(
-          "group flex items-center gap-4 rounded-[22px] bg-coral p-4 pr-5 text-ink shadow-[0_18px_36px_-22px_rgb(255_77_46/0.9)] transition-transform duration-300 ease-spring hover:-translate-y-0.5 motion-reduce:transition-none",
+          "group flex items-center gap-4 rounded-[22px] bg-moss p-4 pr-5 text-paper shadow-[0_18px_36px_-22px_rgb(67_83_62/0.9)] transition-transform duration-300 ease-spring hover:-translate-y-0.5 motion-reduce:transition-none",
           className,
         )}
       >
-        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-ink text-coral">
+        <span className="grid size-12 shrink-0 place-items-center rounded-full bg-ink text-moss">
           <Icon name="telegram" size={24} />
         </span>
         <span className="min-w-0 flex-1">
@@ -46,7 +46,7 @@ export function TelegramLink({
         {...common}
         aria-label={`Telegram ${tg.handle}`}
         className={cn(
-          "inline-flex min-h-12 items-center justify-center gap-2.5 rounded-pill border-2 border-paper/35 bg-ink px-5 sm:px-6 font-display text-[15px] font-bold whitespace-nowrap text-paper transition-colors hover:border-coral hover:text-coral",
+          "inline-flex min-h-12 items-center justify-center gap-2.5 rounded-pill border-2 border-paper/35 bg-ink px-5 sm:px-6 font-display text-[15px] font-bold whitespace-nowrap text-paper transition-colors hover:border-moss hover:text-moss",
           className,
         )}
       >
@@ -77,7 +77,7 @@ export function TelegramLink({
         aria-label={`Telegram ${tg.handle}`}
         title={`Telegram ${tg.handle}`}
         className={cn(
-          "grid size-11 place-items-center rounded-full border-2 border-ink/15 bg-white text-ink transition-colors hover:border-coral hover:bg-coral",
+          "grid size-11 place-items-center rounded-full border-2 border-ink/15 bg-white text-ink transition-colors hover:border-moss hover:bg-moss hover:text-paper",
           className,
         )}
       >
@@ -87,12 +87,12 @@ export function TelegramLink({
 
   return (
     <a {...common} className={cn("group inline-flex items-start gap-3 font-semibold", className)}>
-      <span className="grid size-8 shrink-0 place-items-center rounded-full bg-coral text-ink">
+      <span className="grid size-8 shrink-0 place-items-center rounded-full bg-moss text-paper">
         <Icon name="telegram" size={17} />
       </span>
       <span className="pt-1">
         {label && <span className="font-normal">{label} </span>}
-        <span className="whitespace-nowrap underline decoration-coral decoration-2 underline-offset-4 group-hover:text-coral">{tg.handle}</span>
+        <span className="whitespace-nowrap underline decoration-moss decoration-2 underline-offset-4 group-hover:text-moss">{tg.handle}</span>
       </span>
     </a>
   );

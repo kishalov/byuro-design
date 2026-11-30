@@ -6,10 +6,10 @@ import { Icon, type IconName } from "./Icon";
 type Variant = "coral" | "ink" | "outline" | "outline-light" | "paper";
 
 const variants: Record<Variant, string> = {
-  // Чёрный текст на коралле — 5.7:1 (AA), белый на коралле брендбук допускает только крупно
-  coral: "bg-coral text-ink hover:bg-ink hover:text-paper",
-  ink: "bg-ink text-paper hover:bg-coral hover:text-ink",
-  paper: "bg-paper text-ink hover:bg-coral",
+  // Основная кнопка — мох со светлым текстом (8:1, AA); вариант по-прежнему зовётся coral, чтобы не трогать вызовы
+  coral: "bg-moss text-paper hover:bg-moss-deep",
+  ink: "bg-ink text-paper hover:bg-moss hover:text-paper",
+  paper: "bg-paper text-ink hover:bg-moss hover:text-paper",
   outline: "border-2 border-ink text-ink hover:bg-ink hover:text-paper",
   "outline-light": "border-2 border-paper/70 text-paper hover:bg-paper hover:text-ink hover:border-paper",
 };

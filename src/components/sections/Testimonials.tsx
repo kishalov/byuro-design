@@ -15,9 +15,9 @@ type Item = Dict["reviews"]["items"][number];
    Фото, компания и пометка примера — в src/content/reviews.ts. */
 
 const looks = [
-  { card: "bg-paper text-ink", avatar: "bg-ink text-paper", quote: "text-coral", r: -1.2 },
-  { card: "bg-coral text-ink", avatar: "bg-ink text-coral", quote: "text-ink/25", r: 0.9 },
-  { card: "bg-white text-ink", avatar: "bg-coral text-ink", quote: "text-coral", r: -0.6 },
+  { card: "bg-paper text-ink", avatar: "bg-ink text-paper", quote: "text-moss", r: -1.2 },
+  { card: "bg-moss text-paper", avatar: "bg-ink text-moss", quote: "text-ink/25", r: 0.9 },
+  { card: "bg-white text-ink", avatar: "bg-moss text-paper", quote: "text-moss", r: -0.6 },
 ] as const;
 
 /** Инициалы: «Марина С.» → «МС», «玛丽娜 S.» → «玛S» */
@@ -57,7 +57,7 @@ function Avatar({ it, tone }: { it: Item; tone: string }) {
           {initials(it.name)}
         </span>
       )}
-      <span className="absolute -right-0.5 -bottom-0.5 size-4 rounded-full border-[3px] border-current bg-coral" />
+      <span className="absolute -right-0.5 -bottom-0.5 size-4 rounded-full border-[3px] border-current bg-moss" />
     </span>
   );
 }
@@ -68,7 +68,7 @@ export function Testimonials({ t }: { t: Dict["reviews"] }) {
   return (
     <section id="reviews" aria-labelledby="reviews-title" className="cv section on-dark relative overflow-hidden bg-ink text-paper">
       <div aria-hidden="true" className="dot-grid-dark absolute inset-0 opacity-60" />
-      <span aria-hidden="true" className="absolute -top-24 -left-24 size-72 rounded-full bg-coral/25 blur-3xl" />
+      <span aria-hidden="true" className="absolute -top-24 -left-24 size-72 rounded-full bg-moss/25 blur-3xl" />
 
       <div className="wrap relative">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end" data-reveal>

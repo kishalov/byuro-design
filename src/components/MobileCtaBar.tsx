@@ -46,8 +46,8 @@ export function MobileCtaBar({ locale, project, partner }: { locale: Locale; pro
       )}
       aria-hidden={!show}
     >
-      <div className="flex gap-2 rounded-pill bg-ink p-1.5 shadow-[0_10px_30px_rgb(18_18_18/0.25)]">
-        <Link href={lp(locale, anchors.lead)} tabIndex={show ? 0 : -1} className="flex min-h-12 flex-1 items-center justify-center gap-2 rounded-pill bg-coral px-4 text-center leading-tight font-semibold text-ink">
+      <div className="flex gap-2 rounded-pill bg-ink p-1.5 shadow-[0_10px_30px_rgb(41_41_36/0.25)]">
+        <Link href={lp(locale, anchors.lead)} tabIndex={show ? 0 : -1} className="flex min-h-12 flex-1 items-center justify-center gap-2 rounded-pill bg-moss px-4 text-center leading-tight font-semibold text-paper">
           {project}
         </Link>
         {site.contacts.telegram && (

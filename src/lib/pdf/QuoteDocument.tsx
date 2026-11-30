@@ -12,7 +12,7 @@ import { fontStack } from "./fonts";
 /* Коммерческое предложение в фирменном стиле Бюро — без логотипа и контактов (по ТЗ).
    Палитра и шрифты — из брендбука: Бумага, Чёрный, Песок, Коралл (акцент ≤10–15%). */
 
-const C = { ink: "#121212", paper: "#F1ECE2", sand: "#E4DCCD", coral: "#FF4D2E", stone: "#5F5A52", line: "#D9D1C2", white: "#FFFFFF" };
+const C = { ink: "#292924", paper: "#F4EFE7", sand: "#E0D8CC", coral: "#FF4D2E", moss: "#43533E", stone: "#5D5C51", line: "#D6CDBF", white: "#FFFFFF" };
 
 export type QuoteDocProps = {
   t: CalcDict;
@@ -212,12 +212,12 @@ export function QuoteDocument({ t, locale, quote, calcId, projectName, createdAt
           <TotalRow label={t.summary.base} value={money(quote.base)} />
           {quote.complexity.factor !== 1 && <TotalRow label={`${fmt(t.summary.complexity, { level: t.complexity[quote.complexity.key].title })} · +${pct(quote.complexity.factor)}`} value={money(quote.complexity.delta)} />}
           {quote.urgency.factor !== 1 && <TotalRow label={`${fmt(t.summary.urgency, { level: t.urgency[quote.urgency.key].title })} · +${pct(quote.urgency.factor)}`} value={money(quote.urgency.delta)} />}
-          <View style={[s.row, { marginTop: 10, backgroundColor: C.coral, borderRadius: 14, paddingHorizontal: 16, paddingVertical: 13, alignItems: "center" }]}>
+          <View style={[s.row, { marginTop: 10, backgroundColor: C.moss, borderRadius: 14, paddingHorizontal: 16, paddingVertical: 13, alignItems: "center" }]}>
             <View style={{ flex: 1 }}>
-              <Text style={[s.display, { fontSize: 14 }]}>{t.summary.total}</Text>
-              {quote.hasOnRequest && <Text style={{ fontSize: 8, marginTop: 2 }}>{t.summary.totalNote}</Text>}
+              <Text style={[s.display, { fontSize: 14, color: C.paper }]}>{t.summary.total}</Text>
+              {quote.hasOnRequest && <Text style={{ fontSize: 8, marginTop: 2, color: C.paper }}>{t.summary.totalNote}</Text>}
             </View>
-            <Text style={[s.display, { fontSize: 20 }]}>{money(quote.total)}</Text>
+            <Text style={[s.display, { fontSize: 20, color: C.paper }]}>{money(quote.total)}</Text>
           </View>
           <Text style={[s.muted, { marginTop: 6, fontSize: 8 }]}>{t.page.currency}</Text>
         </View>
@@ -278,7 +278,7 @@ export function QuoteDocument({ t, locale, quote, calcId, projectName, createdAt
         )}
 
         {/* Примечание */}
-        <View wrap={false} style={[s.section, { borderLeftWidth: 3, borderLeftColor: C.coral, paddingLeft: 12, paddingVertical: 4 }]}>
+        <View wrap={false} style={[s.section, { borderLeftWidth: 3, borderLeftColor: C.moss, paddingLeft: 12, paddingVertical: 4 }]}>
           <Text style={s.label}>{t.pdf.notesTitle}</Text>
           <Text style={{ marginTop: 4, fontWeight: 600 }}>{t.page.disclaimer}</Text>
         </View>

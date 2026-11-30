@@ -58,7 +58,7 @@ export function Faq({ locale, t }: { locale: Locale; t: Dict["faq"] }) {
                     <details className="group" name={`faq-${a}`} open={i === 0}>
                       <summary className="flex items-center justify-between gap-6 py-6">
                         <h3 className="t-h4 min-w-0">{f.q}</h3>
-                        <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-full bg-sand transition-all duration-300 group-open:rotate-45 group-open:bg-coral">
+                        <span aria-hidden="true" className="grid size-10 shrink-0 place-items-center rounded-full bg-sand transition-all duration-300 group-open:rotate-45 group-open:bg-moss group-open:text-paper">
                           <Icon name="plus" size={18} />
                         </span>
                       </summary>

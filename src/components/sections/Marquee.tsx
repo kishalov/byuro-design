@@ -15,16 +15,16 @@ export function Marquee({ t }: { t: Dict["marquee"] }) {
   );
   return (
     <div role="region" aria-label={t.label} className="relative overflow-hidden py-8 sm:py-12">
-      <div aria-hidden="true" className="marquee absolute inset-x-[-5%] top-1/2 -translate-y-1/2 rotate-[2.5deg] bg-coral py-3 text-ink sm:py-4">
+      <div aria-hidden="true" className="marquee absolute inset-x-[-5%] top-1/2 -translate-y-1/2 rotate-[2.5deg] bg-moss py-3 text-paper sm:py-4">
         <div className="marquee-track rev flex w-max opacity-90">
           {row(true, "bg-ink")}
           {row(true, "bg-ink")}
         </div>
       </div>
-      <div className="marquee relative -mx-[5%] -rotate-[2deg] bg-ink py-4 text-paper shadow-[0_14px_30px_-12px_rgb(18_18_18/0.5)] sm:py-6">
+      <div className="marquee relative -mx-[5%] -rotate-[2deg] bg-ink py-4 text-paper shadow-[0_14px_30px_-12px_rgb(41_41_36/0.5)] sm:py-6">
         <div className="marquee-track flex w-max">
-          {row(false, "bg-coral")}
-          {row(true, "bg-coral")}
+          {row(false, "bg-moss")}
+          {row(true, "bg-moss")}
         </div>
       </div>
     </div>

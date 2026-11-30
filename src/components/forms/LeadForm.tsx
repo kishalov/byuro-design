@@ -206,7 +206,7 @@ export function LeadForm({ type, locale, t }: { type: LeadType; locale: Locale; 
           />
           <span className="t-small text-ink/80">
             {t.consent && <>{t.consent} </>}
-            <a href={lp(locale, "/privacy/")} className="font-medium underline decoration-ink/40 underline-offset-2 hover:decoration-coral">
+            <a href={lp(locale, "/privacy/")} className="font-medium underline decoration-ink/40 underline-offset-2 hover:decoration-moss">
               {t.consentLink}
             </a>
             {t.consentAfter}

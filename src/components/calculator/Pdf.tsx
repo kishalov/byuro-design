@@ -53,7 +53,7 @@ const DownloadIcon = () => (
 export function PdfLink({ t, pdf, className }: { t: CalcDict; pdf: PdfState; className?: string }) {
   return (
     <div className={className} aria-live="polite">
-      <button type="button" onClick={pdf.download} disabled={pdf.disabled} className="inline-flex min-h-11 items-center gap-2 rounded-pill px-1 text-[15px] font-semibold underline decoration-ink/30 underline-offset-4 hover:decoration-coral disabled:no-underline disabled:opacity-50">
+      <button type="button" onClick={pdf.download} disabled={pdf.disabled} className="inline-flex min-h-11 items-center gap-2 rounded-pill px-1 text-[15px] font-semibold underline decoration-ink/30 underline-offset-4 hover:decoration-moss disabled:no-underline disabled:opacity-50">
         {pdf.status === "loading" ? <span aria-hidden="true" className="size-4 animate-spin rounded-full border-2 border-ink/30 border-t-ink" /> : <DownloadIcon />}
         {pdf.status === "loading" ? t.actions.pdfLoading : t.actions.pdf}
       </button>

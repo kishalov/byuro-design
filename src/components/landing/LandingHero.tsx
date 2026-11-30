@@ -79,7 +79,7 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
 
         <div aria-hidden="true" className="relative mx-auto hidden w-full max-w-[30rem] sm:block lg:col-span-5 lg:max-w-[min(100%,calc(100svh-var(--header-h)-5rem))]">
           <div className="relative aspect-square">
-            <div className="absolute inset-[8%] rounded-full bg-coral" />
+            <div className="absolute inset-[8%] rounded-full bg-sand" />
             <div className="absolute inset-x-[14%] bottom-[2%]">
               <Mascot emotion="happy" alt="" sizes="(min-width: 1024px) 34vw, 60vw" priority />
             </div>

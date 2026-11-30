@@ -13,7 +13,7 @@ export function LandingProcess({ locale, t, labels }: { locale: Locale; t: Dict[
         <li key={s.title} aria-roledescription="slide" aria-label={`${i + 1} / ${steps.length}: ${s.title}`} className="w-[78%] shrink-0 snap-start sm:w-[44%] lg:w-[30%] xl:w-[23%]">
           <div className="flex h-full flex-col rounded-[var(--radius-card)] bg-paper p-6 sm:p-7">
             <div className="flex items-center gap-3">
-              <span aria-hidden="true" className={cn("grid size-10 shrink-0 place-items-center rounded-full font-display text-[16px] font-black", i === steps.length - 1 ? "bg-coral text-ink" : "bg-ink text-paper")}>
+              <span aria-hidden="true" className={cn("grid size-10 shrink-0 place-items-center rounded-full font-display text-[16px] font-black", i === steps.length - 1 ? "bg-moss text-paper" : "bg-ink text-paper")}>
                 {i + 1}
               </span>
               <p className="t-mono text-stone-ink">{fmt(t.step, { n: i + 1 }, locale)}</p>

@@ -35,7 +35,7 @@ export function ShowreelSlide({ t, total, onNext }: { t: Dict["landing"]["reel"]
   return (
     <li aria-roledescription="slide" aria-label={`1 / ${total}: ${t.title}`} className="relative w-[86%] shrink-0 snap-start sm:w-[58%] lg:w-[40%] xl:w-[36%]">
       {/* @container: ширина колонки видео считается от ширины карточки (высота = 3/4 ширины, видео 9:16) */}
-      <div className="@container relative aspect-[4/3] overflow-hidden rounded-[var(--radius-card)] bg-ink text-paper shadow-[0_24px_50px_-30px_rgb(18_18_18/0.5)]">
+      <div className="@container relative aspect-[4/3] overflow-hidden rounded-[var(--radius-card)] bg-ink text-paper shadow-[0_24px_50px_-30px_rgb(41_41_36/0.5)]">
         <div className="flex h-full min-w-0 flex-col justify-between py-4 pr-[calc((75cqw-24px)*0.5625+28px)] pl-4 @[420px]:py-6 @[420px]:pl-6">
           <p className="t-label flex items-center gap-2 text-paper/70">
             <span aria-hidden="true" className="size-2 rounded-full bg-coral" />
@@ -45,7 +45,7 @@ export function ShowreelSlide({ t, total, onNext }: { t: Dict["landing"]["reel"]
             <p className="font-display text-[clamp(1rem,7cqw,1.7rem)] leading-[1.08] font-black">{t.title}</p>
             <p className="mt-2 hidden text-[14px] leading-snug text-paper/75 @[400px]:block @[480px]:text-[15px]">{t.text}</p>
           </div>
-          <button type="button" onClick={onNext} className="inline-flex min-h-10 items-center gap-2 self-start rounded-pill bg-coral px-3.5 text-[14px] font-semibold whitespace-nowrap text-ink transition-colors hover:bg-paper @[420px]:min-h-11 @[420px]:px-4 @[420px]:text-[15px]">
+          <button type="button" onClick={onNext} className="inline-flex min-h-10 items-center gap-2 self-start rounded-pill bg-moss px-3.5 text-[14px] font-semibold whitespace-nowrap text-paper transition-colors hover:bg-paper @[420px]:min-h-11 @[420px]:px-4 @[420px]:text-[15px]">
             {t.next}
             <Icon name="arrow-right" size={18} className="hidden @[400px]:block" />
           </button>
@@ -57,7 +57,7 @@ export function ShowreelSlide({ t, total, onNext }: { t: Dict["landing"]["reel"]
             onClick={toggleSound}
             aria-pressed={!muted}
             aria-label={muted ? t.soundOn : t.soundOff}
-            className="absolute right-2 bottom-2 grid size-10 place-items-center rounded-full bg-ink/70 text-paper backdrop-blur transition-colors hover:bg-coral hover:text-ink"
+            className="absolute right-2 bottom-2 grid size-10 place-items-center rounded-full bg-ink/70 text-paper backdrop-blur transition-colors hover:bg-moss hover:text-paper"
           >
             <SoundIcon on={!muted} />
           </button>

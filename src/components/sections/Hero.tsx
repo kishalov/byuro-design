@@ -79,14 +79,14 @@ export function Hero({ locale, t, cta }: { locale: Locale; t: Dict["hero"]; cta:
             <ButtonLink href={lp(locale, anchors.partner)} variant="outline" className="cta-partner bg-paper/60">
               {cta.partner}
             </ButtonLink>
-            <Link href={lp(locale, anchors.calculator)} className="inline-flex min-h-12 items-center gap-2 self-start rounded-pill px-2 font-semibold underline decoration-coral decoration-2 underline-offset-[6px] transition-colors hover:text-coral sm:self-center">
+            <Link href={lp(locale, anchors.calculator)} className="inline-flex min-h-12 items-center gap-2 self-start rounded-pill px-2 font-semibold underline decoration-moss decoration-2 underline-offset-[6px] transition-colors hover:text-moss sm:self-center">
               {cta.calc}
               <Icon name="arrow-right" size={18} />
             </Link>
           </div>
           <div className="anim-fade mt-6" style={{ ["--d" as string]: "420ms" }}>
             <Sticker tone="white" rotate={2} className="!text-[13px] sm:!text-[14px]">
-              <span aria-hidden="true" className="grid size-6 place-items-center rounded-full bg-coral text-[13px] font-black text-ink">%</span>
+              <span aria-hidden="true" className="grid size-6 place-items-center rounded-full bg-moss text-[13px] font-black text-paper">%</span>
               {t.partnerSticker}
             </Sticker>
           </div>
@@ -117,7 +117,7 @@ function HeroStage({ t }: { t: Dict["hero"] }) {
       <div className="relative aspect-[1/1.08]">
         {/* Сцена: фирменная точка с растром */}
         <div data-depth style={L(-6)} className="absolute inset-x-[4%] top-[14%] aspect-square">
-          <div className="anim-pop size-full overflow-hidden rounded-full bg-coral" style={{ ["--d" as string]: "100ms" }}>
+          <div className="anim-pop size-full overflow-hidden rounded-full bg-moss" style={{ ["--d" as string]: "100ms" }}>
             <div className="halftone size-full" />
           </div>
         </div>

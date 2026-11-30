@@ -17,7 +17,7 @@ function Chip({ children, accent }: { children: ReactNode; accent?: boolean }) {
     <span
       className={cn(
         "inline-flex items-center rounded-pill px-3.5 py-2 font-display text-[clamp(0.95rem,2.6vw,1.2rem)] leading-none font-bold whitespace-nowrap tabular-nums",
-        accent ? "bg-coral text-ink" : "border-2 border-paper/35 text-paper",
+        accent ? "bg-moss text-paper" : "border-2 border-paper/35 text-paper",
       )}
     >
       {children}
@@ -58,7 +58,7 @@ function Rows({ rows }: { rows: [string, string][] }) {
 
 function Result({ label, value }: { label: string; value: string }) {
   return (
-    <div className="relative mt-5 overflow-hidden rounded-[22px] bg-coral px-5 py-4 text-ink sm:px-6 sm:py-5">
+    <div className="relative mt-5 overflow-hidden rounded-[22px] bg-moss px-5 py-4 text-paper sm:px-6 sm:py-5">
       <span aria-hidden="true" className="halftone absolute inset-y-0 right-0 w-1/3 opacity-40" />
       <p className="relative t-label">{label}</p>
       <p className="relative mt-1 font-display text-[clamp(2rem,6vw,3rem)] leading-none font-black tracking-tight tabular-nums">{value}</p>
@@ -134,7 +134,7 @@ export function PartnerModels({ t, calc, partnerHref }: { t: T; calc: PartnerCal
         </div>
         <Result label={c.agency.earn} value={calc.agency.earn} />
         <p className="mt-4 flex items-start gap-2 text-paper/85">
-          <span aria-hidden="true" className="mt-2 size-2 shrink-0 rounded-full bg-coral" />
+          <span aria-hidden="true" className="mt-2 size-2 shrink-0 rounded-full bg-moss" />
           {fmt(c.agency.markup, { amount: calc.agency.earn, percent: calc.agency.markup })}
         </p>
       </div>
@@ -167,7 +167,7 @@ export function PartnerModels({ t, calc, partnerHref }: { t: T; calc: PartnerCal
               </h3>
               <p className="t-body-l mt-4 text-paper/85">{m.text}</p>
               <p className="t-small mt-6 flex items-center gap-2 text-paper/70">
-                <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-coral" />
+                <span aria-hidden="true" className="size-2 shrink-0 rounded-full bg-moss" />
                 {m.fits}
               </p>
 
@@ -178,13 +178,13 @@ export function PartnerModels({ t, calc, partnerHref }: { t: T; calc: PartnerCal
                 aria-controls={panelId}
                 aria-describedby={`${uid}-title-${i}`}
                 onClick={() => toggle(i)}
-                className="group/more mt-7 inline-flex min-h-11 items-center gap-3 rounded-pill border-2 border-paper/35 py-2 pr-2 pl-5 font-display text-[15px] font-bold text-paper transition-colors hover:border-coral hover:text-coral focus-visible:border-coral"
+                className="group/more mt-7 inline-flex min-h-11 items-center gap-3 rounded-pill border-2 border-paper/35 py-2 pr-2 pl-5 font-display text-[15px] font-bold text-paper transition-colors hover:border-moss hover:text-moss focus-visible:border-moss"
               >
                 {isOpen ? c.less : c.more}
                 <span
                   aria-hidden="true"
                   className={cn(
-                    "grid size-8 place-items-center rounded-full bg-coral text-ink transition-transform duration-500 ease-spring motion-reduce:transition-none",
+                    "grid size-8 place-items-center rounded-full bg-moss text-paper transition-transform duration-500 ease-spring motion-reduce:transition-none",
                     isOpen && "rotate-45",
                   )}
                 >

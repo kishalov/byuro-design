@@ -45,7 +45,7 @@ export function YandexMetrika({ t, privacyHref }: { t: Dict["consent"]; privacyH
   if (!open) return null;
   return (
     <div role="dialog" aria-modal="false" aria-labelledby="consent-text" className="fixed inset-x-3 bottom-3 z-[60] sm:right-auto sm:bottom-5 sm:left-5 sm:max-w-[26rem]">
-      <div className="rounded-[22px] bg-ink p-4 text-paper shadow-[0_18px_40px_-14px_rgb(18_18_18/0.5)] sm:p-5">
+      <div className="rounded-[22px] bg-ink p-4 text-paper shadow-[0_18px_40px_-14px_rgb(41_41_36/0.5)] sm:p-5">
         <p id="consent-text" className="text-[14px] leading-snug text-paper/85">
           {t.text}{" "}
           <Link href={privacyHref} className="underline decoration-paper/40 underline-offset-4 hover:text-paper">
@@ -56,7 +56,7 @@ export function YandexMetrika({ t, privacyHref }: { t: Dict["consent"]; privacyH
           <button type="button" onClick={() => choose("denied")} className="min-h-11 rounded-pill border-2 border-paper/30 px-4 text-[14px] font-semibold transition-colors hover:border-paper">
             {t.decline}
           </button>
-          <button type="button" onClick={() => choose("granted")} className="min-h-11 rounded-pill border-2 border-paper bg-paper px-4 text-[14px] font-semibold text-ink transition-colors hover:border-coral hover:bg-coral">
+          <button type="button" onClick={() => choose("granted")} className="min-h-11 rounded-pill border-2 border-paper bg-paper px-4 text-[14px] font-semibold text-ink transition-colors hover:border-moss hover:bg-moss hover:text-paper">
             {t.accept}
           </button>
         </div>

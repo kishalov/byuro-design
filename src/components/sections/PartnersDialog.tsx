@@ -47,7 +47,7 @@ export function PartnersDialog({ label, close: closeLabel, children }: { label: 
           type="button"
           onClick={close}
           aria-label={closeLabel}
-          className="mt-3 mr-3 grid size-12 shrink-0 place-items-center rounded-full bg-paper text-ink shadow-[0_10px_30px_-10px_rgb(0_0_0/0.6)] transition-colors hover:bg-coral sm:mt-5 sm:mr-5"
+          className="mt-3 mr-3 grid size-12 shrink-0 place-items-center rounded-full bg-paper text-ink shadow-[0_10px_30px_-10px_rgb(0_0_0/0.6)] transition-colors hover:bg-moss hover:text-paper sm:mt-5 sm:mr-5"
         >
           <Icon name="close" size={24} />
         </button>

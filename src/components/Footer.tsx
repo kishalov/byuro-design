@@ -25,7 +25,7 @@ export function Footer({ locale, t, nav, cta }: { locale: Locale; t: Dict["foote
           <div className="md:col-span-5">
             <p className="t-h3 max-w-[24rem]">{t.tagline}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href={lp(locale, anchors.lead)} className="inline-flex min-h-12 items-center rounded-pill bg-coral px-5 font-semibold text-ink transition-colors hover:bg-paper">
+              <Link href={lp(locale, anchors.lead)} className="inline-flex min-h-12 items-center rounded-pill bg-paper px-5 font-semibold text-ink transition-colors hover:bg-sand">
                 {cta.lead}
               </Link>
               {/* партнёрская форма отключена: <Link href={lp(locale, anchors.partner)}>{cta.partner}</Link> */}
@@ -36,7 +36,7 @@ export function Footer({ locale, t, nav, cta }: { locale: Locale; t: Dict["foote
             <ul className="mt-4 space-y-1">
               {items.map((n) => (
                 <li key={n.href}>
-                  <Link href={n.href} className="inline-block py-1.5 text-paper/85 transition-colors hover:text-coral">
+                  <Link href={n.href} className="inline-block py-1.5 text-paper/85 transition-colors hover:text-moss">
                     {n.label}
                   </Link>
                 </li>
@@ -48,8 +48,8 @@ export function Footer({ locale, t, nav, cta }: { locale: Locale; t: Dict["foote
             <ul className="mt-4 space-y-1">
               {site.contacts.telegram && (
                 <li>
-                  <a href={site.contacts.telegram.url} target="_blank" rel="noopener" className="inline-flex items-center gap-2 py-1.5 font-semibold text-paper hover:text-coral">
-                    <span className="grid size-7 place-items-center rounded-full bg-coral text-ink">
+                  <a href={site.contacts.telegram.url} target="_blank" rel="noopener" className="inline-flex items-center gap-2 py-1.5 font-semibold text-paper hover:text-moss">
+                    <span className="grid size-7 place-items-center rounded-full bg-moss text-paper">
                       <Icon name="telegram" size={15} />
                     </span>
                     Telegram {site.contacts.telegram.handle}
@@ -57,13 +57,13 @@ export function Footer({ locale, t, nav, cta }: { locale: Locale; t: Dict["foote
                 </li>
               )}
               <li>
-                <a href={site.contacts.instagram.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 py-1.5 text-paper/85 hover:text-coral">
+                <a href={site.contacts.instagram.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1.5 py-1.5 text-paper/85 hover:text-moss">
                   Instagram <Icon name="arrow-up-right" size={16} />
                 </a>
               </li>
               {site.contacts.email && (
                 <li>
-                  <a href={`mailto:${site.contacts.email}`} className="inline-block py-1.5 text-paper/85 hover:text-coral">
+                  <a href={`mailto:${site.contacts.email}`} className="inline-block py-1.5 text-paper/85 hover:text-moss">
                     {site.contacts.email}
                   </a>
                 </li>

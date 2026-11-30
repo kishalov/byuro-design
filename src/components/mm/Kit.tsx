@@ -63,7 +63,7 @@ export function RingBadge({ text, className, style }: { text: string; className?
           </textPath>
         </text>
       </svg>
-      <span className="absolute inset-[34%] rounded-full bg-coral" />
+      <span className="absolute inset-[34%] rounded-full bg-moss" />
     </span>
   );
 }
@@ -72,13 +72,13 @@ export function RingBadge({ text, className, style }: { text: string; className?
 export function Cursor({ label, tone = "coral", className, style }: { label: string; tone?: "coral" | "ink"; className?: string; style?: S }) {
   return (
     <span aria-hidden="true" className={cn("anim-cursor pointer-events-none flex items-start", className)} style={style}>
-      <svg width="26" height="26" viewBox="0 0 24 24" className="drop-shadow-[0_4px_6px_rgb(18_18_18/0.3)]">
-        <path d="M4 3l15 7.2-6.4 1.8L9.8 19z" fill={tone === "coral" ? "#FF4D2E" : "#121212"} stroke="#fff" strokeWidth="1.6" strokeLinejoin="round" />
+      <svg width="26" height="26" viewBox="0 0 24 24" className="drop-shadow-[0_4px_6px_rgb(41_41_36/0.3)]">
+        <path d="M4 3l15 7.2-6.4 1.8L9.8 19z" fill={tone === "coral" ? "#43533E" : "#292924"} stroke="#fff" strokeWidth="1.6" strokeLinejoin="round" />
       </svg>
       <span
         className={cn(
-          "mt-4 -ml-1 rounded-pill border-2 border-white px-2.5 py-1 font-display text-[12px] font-bold whitespace-nowrap shadow-[0_6px_14px_-4px_rgb(18_18_18/0.35)]",
-          tone === "coral" ? "bg-coral text-ink" : "bg-ink text-paper",
+          "mt-4 -ml-1 rounded-pill border-2 border-white px-2.5 py-1 font-display text-[12px] font-bold whitespace-nowrap shadow-[0_6px_14px_-4px_rgb(41_41_36/0.35)]",
+          tone === "coral" ? "bg-moss text-paper" : "bg-ink text-paper",
         )}
       >
         {label}
@@ -94,8 +94,8 @@ export function DashPath({ d, viewBox, className, end = true }: { d: string; vie
   const [ex, ey] = [pts[pts.length - 2], pts[pts.length - 1]];
   return (
     <svg aria-hidden="true" viewBox={viewBox} fill="none" preserveAspectRatio="none" className={cn("pointer-events-none overflow-visible", className)}>
-      <path d={d} stroke="#121212" strokeWidth="2.5" strokeLinecap="round" strokeDasharray="10 12" vectorEffect="non-scaling-stroke" className="anim-march" />
-      <circle cx={sx} cy={sy} r="6" fill="#fff" stroke="#121212" strokeWidth="2.5" vectorEffect="non-scaling-stroke" />
+      <path d={d} stroke="#292924" strokeWidth="2.5" strokeLinecap="round" strokeDasharray="10 12" vectorEffect="non-scaling-stroke" className="anim-march" />
+      <circle cx={sx} cy={sy} r="6" fill="#fff" stroke="#292924" strokeWidth="2.5" vectorEffect="non-scaling-stroke" />
       {end && <circle cx={ex} cy={ey} r="6" fill="#FF4D2E" />}
     </svg>
   );
@@ -114,7 +114,7 @@ export function Chevrons({ className }: { className?: string }) {
 
 /** Рамка выделения из редактора с маркерами по углам */
 export function SelBox({ children, label }: { children: ReactNode; label?: string }) {
-  const h = "absolute size-[9px] bg-white border-2 border-coral";
+  const h = "absolute size-[9px] bg-white border-2 border-moss";
   return (
     <span className="selbox">
       {children}
@@ -123,7 +123,7 @@ export function SelBox({ children, label }: { children: ReactNode; label?: strin
       <span aria-hidden="true" className={cn(h, "-bottom-[0.12em] -left-[0.1em] -translate-x-1/2 translate-y-1/2")} />
       <span aria-hidden="true" className={cn(h, "-right-[0.1em] -bottom-[0.12em] translate-x-1/2 translate-y-1/2")} />
       {label && (
-        <span aria-hidden="true" className="absolute -bottom-[1.9em] left-0 rounded-[4px] bg-coral px-1.5 py-0.5 font-mono text-[11px] leading-none font-normal tracking-normal whitespace-nowrap text-ink">
+        <span aria-hidden="true" className="absolute -bottom-[1.9em] left-0 rounded-[4px] bg-moss px-1.5 py-0.5 font-mono text-[11px] leading-none font-normal tracking-normal whitespace-nowrap text-paper">
           {label}
         </span>
       )}

@@ -87,7 +87,7 @@ export function Rail({
               <button type="button" onClick={() => go(-1)} disabled={edge.start} aria-label={labels.prev} aria-controls={`${id}-track`} className="grid size-12 place-items-center rounded-full border-2 border-ink transition-colors hover:bg-ink hover:text-paper disabled:pointer-events-none disabled:opacity-30">
                 <Icon name="arrow-left" size={22} />
               </button>
-              <button type="button" onClick={() => go(1)} disabled={edge.end} aria-label={labels.next} aria-controls={`${id}-track`} className="grid size-12 place-items-center rounded-full border-2 border-ink bg-ink text-paper transition-colors hover:border-coral hover:bg-coral hover:text-ink disabled:pointer-events-none disabled:opacity-30">
+              <button type="button" onClick={() => go(1)} disabled={edge.end} aria-label={labels.next} aria-controls={`${id}-track`} className="grid size-12 place-items-center rounded-full border-2 border-ink bg-ink text-paper transition-colors hover:border-moss hover:bg-moss hover:text-paper disabled:pointer-events-none disabled:opacity-30">
                 <Icon name="arrow-right" size={22} />
               </button>
             </div>

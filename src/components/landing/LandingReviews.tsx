@@ -44,7 +44,7 @@ export function LandingReviews({ t, labels }: { t: Dict["reviews"]; labels: { pr
                   // eslint-disable-next-line @next/next/no-img-element
                   <img src={meta.photo} alt="" width={48} height={48} loading="lazy" decoding="async" className="size-12 shrink-0 rounded-full object-cover" />
                 ) : (
-                  <span aria-hidden="true" className={cn("grid size-12 shrink-0 place-items-center rounded-full font-display text-[15px] font-black", i % 2 ? "bg-coral text-ink" : "bg-ink text-paper")}>
+                  <span aria-hidden="true" className={cn("grid size-12 shrink-0 place-items-center rounded-full font-display text-[15px] font-black", i % 2 ? "bg-moss text-paper" : "bg-ink text-paper")}>
                     {initials(it.name)}
                   </span>
                 )}

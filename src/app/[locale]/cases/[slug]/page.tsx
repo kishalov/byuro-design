@@ -77,7 +77,7 @@ export default async function CasePage({ params }: Props) {
     return locale === "ru" ? out.replace(/[\s\u00a0\u202f]%/, "%") : out;
   };
   // мягкая «продуктовая» рамка для готовых слайдов
-  const slide = "overflow-hidden rounded-[22px] bg-[#F4F0EB] shadow-[0_40px_90px_-48px_rgb(18_18_18/0.45)] ring-1 ring-ink/5 sm:rounded-[32px]";
+  const slide = "overflow-hidden rounded-[22px] bg-[#F4F0EB] shadow-[0_40px_90px_-48px_rgb(41_41_36/0.45)] ring-1 ring-ink/5 sm:rounded-[32px]";
 
   return (
     <article>
@@ -148,7 +148,7 @@ export default async function CasePage({ params }: Props) {
             <ul className="mt-6 space-y-4">
               {text.solution.map((s) => (
                 <li key={s} className="t-body-l flex gap-4">
-                  <span aria-hidden="true" className="mt-[0.55em] size-2.5 shrink-0 rounded-full bg-coral" />
+                  <span aria-hidden="true" className="mt-[0.55em] size-2.5 shrink-0 rounded-full bg-moss" />
                   {s}
                 </li>
               ))}
@@ -167,13 +167,13 @@ export default async function CasePage({ params }: Props) {
                   </div>
                   {extra.outcome && (
                     <p className="t-body-l mt-6 flex items-start gap-4 border-t-2 border-ink pt-6 font-semibold">
-                      <span aria-hidden="true" className="mt-[0.55em] size-3 shrink-0 rounded-full bg-coral" />
+                      <span aria-hidden="true" className="mt-[0.55em] size-3 shrink-0 rounded-full bg-moss" />
                       {extra.outcome}
                     </p>
                   )}
                   {extra.resultVerified && (
                     <p className="t-small mt-5 inline-flex items-center gap-2 rounded-pill border border-ink/20 px-3.5 py-2 text-stone-ink">
-                      <svg aria-hidden="true" viewBox="0 0 16 16" className="size-4 text-coral" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <svg aria-hidden="true" viewBox="0 0 16 16" className="size-4 text-moss" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                         <path d="M3 8.5l3 3 7-7" />
                       </svg>
                       {extra.resultVerified}
@@ -224,7 +224,7 @@ export default async function CasePage({ params }: Props) {
                     // главный ролик — крупно, на тёмной сцене
                     <div className="on-dark relative overflow-hidden rounded-[var(--radius-card)] bg-ink px-6 py-10 sm:py-14">
                       <div aria-hidden="true" className="dot-grid-dark absolute inset-0 opacity-70" />
-                      <span aria-hidden="true" className="absolute top-1/2 left-1/2 size-[60%] max-w-[560px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-coral/70 blur-3xl" />
+                      <span aria-hidden="true" className="absolute top-1/2 left-1/2 size-[60%] max-w-[560px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-moss/70 blur-3xl" />
                       <div className="relative mx-auto aspect-[9/16] w-full max-w-[380px] overflow-hidden rounded-[26px] border-[6px] border-white shadow-[0_40px_80px_-30px_rgb(0_0_0/0.9)]">
                         <AutoVideo src={m.src} poster={`/cases/${m.poster.base}-${m.poster.widths[m.poster.widths.length - 1]}.webp`} label={alt} controls className="size-full object-cover" />
                       </div>
@@ -237,7 +237,7 @@ export default async function CasePage({ params }: Props) {
                 ) : m.frame === "browser" ? (
                   <div className="overflow-hidden rounded-[18px] border-2 border-ink bg-white shadow-[10px_10px_0_var(--color-ink)]">
                     <div aria-hidden="true" className="flex items-center gap-1.5 bg-ink px-4 py-3">
-                      <span className="size-3 rounded-full bg-coral" />
+                      <span className="size-3 rounded-full bg-moss" />
                       <span className="size-3 rounded-full bg-paper/40" />
                       <span className="size-3 rounded-full bg-paper/40" />
                     </div>
@@ -248,7 +248,7 @@ export default async function CasePage({ params }: Props) {
                     <Pic image={m.image} alt={alt} sizes={c.layout === "pairs" ? "(min-width: 1100px) 540px, (min-width: 640px) 50vw, 100vw" : "(min-width: 1280px) 1200px, 100vw"} />
                   </div>
                 ) : (
-                  <div className="overflow-hidden rounded-[18px] border-[5px] border-white bg-white shadow-[0_24px_50px_-28px_rgb(18_18_18/0.55)]">
+                  <div className="overflow-hidden rounded-[18px] border-[5px] border-white bg-white shadow-[0_24px_50px_-28px_rgb(41_41_36/0.55)]">
                     <Pic
                       image={m.image}
                       alt={alt}
@@ -284,7 +284,7 @@ export default async function CasePage({ params }: Props) {
             )}
             {extra.outcome && (
               <p className="t-lead mx-auto mt-12 flex max-w-[50rem] items-start gap-4 sm:mt-16">
-                <span aria-hidden="true" className="mt-[0.5em] size-3 shrink-0 rounded-full bg-coral" />
+                <span aria-hidden="true" className="mt-[0.5em] size-3 shrink-0 rounded-full bg-moss" />
                 {extra.outcome}
               </p>
             )}
@@ -309,7 +309,7 @@ export default async function CasePage({ params }: Props) {
             {/* партнёрская форма отключена: <ButtonLink href={lp(locale, anchors.partner)} variant="outline-light">{d.cta.partner}</ButtonLink> */}
           </div>
           <TelegramLink variant="pill" label={d.contact.telegram} className="relative z-10 mt-3 w-full sm:w-auto" />
-          <span aria-hidden="true" className="absolute -right-16 -bottom-16 size-56 rounded-full bg-coral" />
+          <span aria-hidden="true" className="absolute -right-16 -bottom-16 size-56 rounded-full bg-moss" />
         </div>
       </section>
 

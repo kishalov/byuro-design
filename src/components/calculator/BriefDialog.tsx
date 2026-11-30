@@ -219,7 +219,7 @@ export function BriefDialog({
         <div className="flex-1 overflow-y-auto px-5 pt-6 sm:px-8">
           {status.kind === "success" ? (
             <div role="status" className="pt-2 pb-10">
-              <span className="grid size-14 place-items-center rounded-full bg-coral">
+              <span className="grid size-14 place-items-center rounded-full bg-moss">
                 <Icon name="check" size={28} />
               </span>
               <h3 className="t-h3 mt-5">{t.brief.successTitle}</h3>
@@ -238,12 +238,12 @@ export function BriefDialog({
                   </p>
                   <p className="mt-1 text-[15px] text-ink/80">{fmt(t.brief.unavailableText, { id: calcId })}</p>
                   <div className="mt-3 flex flex-wrap gap-2">
-                    <button type="button" onClick={copy} className="inline-flex min-h-11 items-center gap-2 rounded-pill bg-ink px-4 text-[15px] font-semibold text-paper transition-colors hover:bg-coral hover:text-ink">
+                    <button type="button" onClick={copy} className="inline-flex min-h-11 items-center gap-2 rounded-pill bg-ink px-4 text-[15px] font-semibold text-paper transition-colors hover:bg-moss hover:text-paper">
                       <Icon name={copied ? "check" : "link"} size={18} />
                       {copied ? t.brief.copied : t.brief.copy}
                     </button>
                     {site.contacts.telegram && (
-                      <a href={site.contacts.telegram.url} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center gap-2 rounded-pill bg-coral px-4 text-[15px] font-semibold text-ink transition-colors hover:bg-ink hover:text-paper">
+                      <a href={site.contacts.telegram.url} target="_blank" rel="noopener" className="inline-flex min-h-11 items-center gap-2 rounded-pill bg-moss px-4 text-[15px] font-semibold text-paper transition-colors hover:bg-ink hover:text-paper">
                         <Icon name="telegram" size={18} />
                         Telegram {site.contacts.telegram.handle}
                       </a>
@@ -346,7 +346,7 @@ export function BriefDialog({
                   />
                   <span className="t-small text-ink/80">
                     {t.brief.consent && <>{t.brief.consent} </>}
-                    <a href={privacyHref} target="_blank" className="font-medium underline decoration-ink/40 underline-offset-2 hover:decoration-coral">
+                    <a href={privacyHref} target="_blank" className="font-medium underline decoration-ink/40 underline-offset-2 hover:decoration-moss">
                       {t.brief.consentLink}
                     </a>
                     {t.brief.consentAfter}
