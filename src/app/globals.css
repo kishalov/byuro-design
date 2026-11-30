@@ -29,7 +29,7 @@
 @font-face { font-family: "Playfair Display"; src: url("/fonts/playfair-display-latin-ext-wght-normal.woff2") format("woff2-variations"); font-weight: 400 900; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "Playfair Display"; src: url("/fonts/playfair-display-latin-ext-wght-italic.woff2") format("woff2-variations"); font-weight: 400 900; font-style: italic; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 @font-face { font-family: "Bad Script"; src: url("/fonts/bad-script-latin-ext-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-/* Caveat — «заметки маркером» на стикерах */
+/* Caveat — рукописные заголовки стикеров */
 @font-face { font-family: "Caveat"; src: url("/fonts/caveat-cyrillic-wght-normal.woff2") format("woff2-variations"); font-weight: 400 700; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
 @font-face { font-family: "Caveat"; src: url("/fonts/caveat-latin-wght-normal.woff2") format("woff2-variations"); font-weight: 400 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+20BD, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Caveat"; src: url("/fonts/caveat-latin-ext-wght-normal.woff2") format("woff2-variations"); font-weight: 400 700; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
@@ -52,10 +52,11 @@
   --color-moss-deep: #34412f;
   --color-moss-30: #d6dacb;  /* мягкая подложка-выделение */
   --color-coral: #ee7438;    /* «точка» Бюро — тёплый рыжий (лого, точки, акцентная карточка) */
-  --color-sky: #9dbdcd;      /* пыльно-голубой — акцентные карточки */
+  --color-sky: #a9c2cf;      /* пыльно-голубой стикер (приглушённый) */
   --color-sky-ink: #2e5466;
-  --color-mint: #cfe4d6;     /* мятный — акцентные карточки */
-  --color-mint-ink: #1f6a45;
+  --color-mint: #cddccf;     /* мятный стикер (приглушённый) */
+  --color-mint-ink: #2f5f45; /* мягкий зелёный текст на мятном (5.2:1) */
+  --color-apricot: #e0895c;  /* абрикосовый — рыжий стикер, приглушённее «точки» (графит на нём 5.5:1) */
   --color-greige: #dad1c8;   /* серо-бежевая бумага */
   --color-coral-30: #ffc9bd;
   --color-success: #3f7a4f;

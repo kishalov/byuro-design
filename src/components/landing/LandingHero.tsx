@@ -81,17 +81,15 @@ export function LandingHero({ locale, t, cta, tg, contact, form }: { locale: Loc
               <li
                 key={f[0]}
                 className={[
-                  "relative flex min-h-[92px] flex-col justify-end overflow-hidden rounded-[3px] p-2.5 shadow-[0_16px_26px_-18px_rgb(41_41_36/0.6),0_1px_3px_rgb(41_41_36/0.06)]",
-                  ["-rotate-[1.5deg] bg-sky text-ink", "rotate-[0.8deg] bg-coral text-ink", "-rotate-[0.6deg] bg-mint text-mint-ink"][i % 3],
+                  "relative flex min-h-[100px] flex-col justify-start overflow-hidden rounded-[3px] p-2.5 shadow-[0_12px_20px_-16px_rgb(41_41_36/0.35),0_1px_2px_rgb(41_41_36/0.05)]",
+                  ["-rotate-[1.5deg] bg-sky text-ink", "rotate-[0.8deg] bg-apricot text-ink", "-rotate-[0.6deg] bg-mint text-mint-ink"][i % 3],
                 ].join(" ")}
               >
                 <span aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[url('/noise.png')] bg-[length:128px_128px] opacity-35 mix-blend-multiply" />
-                <span className="relative block origin-bottom-left font-hand text-[24px] leading-[0.92] font-semibold [text-wrap:balance]" style={{ transform: `rotate(${[-3, -1.5, -2.5][i % 3]}deg)` }}>
+                <span className="relative block origin-bottom-left font-hand text-[25px] leading-[0.95] font-medium [text-wrap:balance]" style={{ transform: `rotate(${[-2.5, -1.5, -2][i % 3]}deg)` }}>
                   {f[0]}
                 </span>
-                <span className="relative mt-1 block origin-top-left font-hand text-[15px] leading-[1.05] font-medium hyphens-auto opacity-90" style={{ transform: `rotate(${[-0.8, 0.2, -0.5][i % 3]}deg)` }}>
-                  {f[1]}
-                </span>
+                <span className="relative mt-auto block pt-2 font-sans text-[11px] leading-[1.3] font-medium hyphens-auto">{f[1]}</span>
               </li>
             ))}
             {/* штамп-смайлик внахлёст на угол стикеров — как в коллаже на десктопе */}

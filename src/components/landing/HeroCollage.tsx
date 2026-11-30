@@ -9,22 +9,20 @@ export { SmileStamp };
 
 type C = Dict["landing"]["collage"];
 
-const card = "absolute overflow-hidden shadow-[0_28px_44px_-26px_rgb(41_41_36/0.55),0_2px_4px_rgb(41_41_36/0.06)]";
+const card = "absolute overflow-hidden shadow-[0_18px_30px_-22px_rgb(41_41_36/0.32),0_1px_2px_rgb(41_41_36/0.05)]";
 
 /** Зерно бумаги внутри карточки */
 const Paper = () => <span className="pointer-events-none absolute inset-0 bg-[url('/noise.png')] bg-[length:128px_128px] opacity-35 mix-blend-multiply" />;
 
-/** Стикер-факт: от руки, маркером — крупно и подпись помельче; строки чуть «гуляют» */
+/** Стикер-факт: заголовок от руки (Caveat, без жирности), описание — обычным текстом сайта */
 function Fact({ f, className, tilt = -2 }: { f: readonly string[]; className: string; tilt?: number }) {
   return (
-    <div className={`${card} flex flex-col justify-end rounded-[3px] p-[3cqw] ${className}`}>
+    <div className={`${card} flex flex-col justify-start rounded-[3px] p-[3.2cqw] ${className}`}>
       <Paper />
-      <p className="relative font-hand text-[6.4cqw] leading-[0.92] font-semibold [text-wrap:balance]" style={{ transform: `rotate(${tilt}deg)`, transformOrigin: "left bottom" }}>
+      <p className="relative font-hand text-[6.6cqw] leading-[0.95] font-medium [text-wrap:balance]" style={{ transform: `rotate(${tilt}deg)`, transformOrigin: "left bottom" }}>
         {f[0]}
       </p>
-      <p className="relative mt-[0.9cqw] ml-[0.6cqw] font-hand text-[3cqw] leading-[1.05] font-medium hyphens-auto opacity-90" style={{ transform: `rotate(${tilt * 0.6 + 1}deg)`, transformOrigin: "left top" }}>
-        {f[1]}
-      </p>
+      <p className="relative mt-auto pt-[1.6cqw] font-sans text-[2.15cqw] leading-[1.35] font-medium hyphens-auto">{f[1]}</p>
     </div>
   );
 }
@@ -52,7 +50,7 @@ export function HeroCollage({ t }: { t: C }) {
       <Fact f={t.facts[0]} tilt={-3} className="top-[1%] left-[38%] h-[30%] w-[25%] -rotate-1 bg-sky text-ink" />
 
       {/* рыжий стикер: под ключ */}
-      <Fact f={t.facts[1]} tilt={-1.5} className="bottom-[2%] left-[24%] h-[25%] w-[44%] rotate-[0.8deg] bg-coral text-ink" />
+      <Fact f={t.facts[1]} tilt={-1.5} className="bottom-[2%] left-[24%] h-[25%] w-[44%] rotate-[0.8deg] bg-apricot text-ink" />
 
       {/* мятный стикер: по всему миру */}
       <Fact f={t.facts[2]} tilt={-2.5} className="right-[1%] bottom-[10%] h-[30%] w-[33%] rotate-[1.2deg] bg-mint text-mint-ink" />
