@@ -22,9 +22,9 @@ W, H = 1200, 630
 LOGO = '<span class="og-logo">БЮР<i></i></span>'
 
 CSS = """
-html,body{margin:0!important;padding:0!important;background:#F4EFE7!important;overflow:hidden!important}
+html,body{margin:0!important;padding:0!important;background:#F4F1EA!important;overflow:hidden!important}
 body>*:not(#og){display:none!important}
-#og{position:fixed;inset:0 auto auto 0;width:1200px;height:630px;overflow:hidden;background:#F4EFE7;color:#292924;z-index:2147483647}
+#og{position:fixed;inset:0 auto auto 0;width:1200px;height:630px;overflow:hidden;background:#F4F1EA;color:#292924;z-index:2147483647}
 #og::before{content:"";position:absolute;inset:0;background:url(/noise.png) repeat;background-size:128px;opacity:.35;mix-blend-mode:multiply;pointer-events:none}
 .og-logo{font-family:var(--font-display);font-weight:900;font-size:34px;letter-spacing:-.02em;display:inline-flex;align-items:baseline;line-height:1}
 .og-logo i{display:inline-block;width:.62em;height:.62em;border-radius:50%;background:#EE7438;margin-left:.08em}
@@ -41,11 +41,11 @@ body>*:not(#og){display:none!important}
 :lang(ja) #og h1 span.t{word-break:auto-phrase}
 #og .art{position:absolute;right:50px;top:50px;width:480px}
 /* кейс */
-#og.case{background:#F4EFE7}
+#og.case{background:#F4F1EA}
 #og.case::before{display:none}
 #og .cover{position:absolute;inset:0}
 #og .cover>*{width:100%!important;height:100%!important;aspect-ratio:auto!important;border-radius:0!important;box-shadow:none!important}
-#og .badge{position:absolute;left:34px;bottom:30px;z-index:30;background:#F4EFE7;color:#292924;padding:14px 22px;border-radius:999px;
+#og .badge{position:absolute;left:34px;bottom:30px;z-index:30;background:#F4F1EA;color:#292924;padding:14px 22px;border-radius:999px;
   box-shadow:0 12px 26px -10px rgb(0 0 0 / .45)}
 #og .badge .og-logo{font-size:28px}
 """

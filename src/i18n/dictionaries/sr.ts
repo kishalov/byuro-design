@@ -3,10 +3,10 @@ import type { Dict } from "./ru";
 /* Srpski, latinica (ekavica) */
 const sr = {
   meta: {
-    title: "Byuro\u00A0— dizajn i razvoj koje ćete rado pokazati",
+    title: "Byuro\u00A0— stavljamo tačku na sve vaše zadatke",
     description:
-      "Fleksibilni studio za dizajn i razvoj za kompanije i agencije: brending, sajtovi, aplikacije, čet-botovi i kreative iz jednog tima. Za partnere: više projekata bez širenja tima.",
-    ogAlt: "Byuro\u00A0— dizajn i razvoj u jednom timu",
+      "Studio za dizajn i razvoj: sajtovi, aplikacije, četbotovi, brending i reklame. Pojednostavljujemo radne procese i preuzimamo sve\u00A0— od pronalaženja rešenja do njegove realizacije.",
+    ogAlt: "Byuro\u00A0— stavljamo tačku na sve vaše zadatke",
   },
   nav: {
     services: "Usluge",

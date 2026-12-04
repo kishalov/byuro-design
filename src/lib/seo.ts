@@ -31,9 +31,11 @@ export const ogLocale = (l: Locale) => localeInfo(l).htmlLang.replace("-", "_");
 const ogAlternateLocales = (l: Locale) => locales.filter((x) => x.code !== l).map((x) => ogLocale(x.code));
 
 /** Готовые OG-картинки лежат в /public/og (генерируются скриптом scripts/og — см. README). */
+// ?v= меняем при каждой перерисовке OG, чтобы мессенджеры не держали старую картинку
+const OG_VERSION = "2026-12-04";
 export const ogImage = {
-  home: (l: Locale) => `/og/home-${l}.png`,
-  case: (slug: string) => `/og/case-${slug}.jpg`,
+  home: (l: Locale) => `/og/home-${l}.png?v=${OG_VERSION}`,
+  case: (slug: string) => `/og/case-${slug}.jpg?v=${OG_VERSION}`,
 };
 
 /** Полный набор OG/Twitter для страницы. Next не сливает openGraph из layout,

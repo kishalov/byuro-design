@@ -2,10 +2,10 @@ import type { Dict } from "./ru";
 
 const es = {
   meta: {
-    title: "Byuro\u00A0— diseño y desarrollo que da gusto enseñar",
+    title: "Byuro\u00A0— ponemos punto final a todas tus tareas",
     description:
-      "Estudio flexible de diseño y desarrollo para empresas y agencias: branding, webs, apps, chatbots y creatividades con un solo equipo. Para partners: más proyectos sin ampliar el equipo.",
-    ogAlt: "Byuro\u00A0— diseño y desarrollo en un solo equipo",
+      "Estudio de diseño y desarrollo: webs, apps, chatbots, branding y creatividades. Simplificamos tus procesos de trabajo y nos encargamos de todo: desde encontrar la solución hasta ponerla en marcha.",
+    ogAlt: "Byuro\u00A0— ponemos punto final a todas tus tareas",
   },
   nav: {
     services: "Servicios",

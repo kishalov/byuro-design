@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     siteName: "Byuro",
     title: "Бюро — Byuro design studio",
     description: "Design & development studio Byuro: branding, websites, apps, chatbots and creatives in one team.",
-    images: [{ url: ogImage.home("en"), width: 1200, height: 630, alt: "Byuro — design and development in one team" }],
+    images: [{ url: ogImage.home("en"), width: 1200, height: 630, alt: "Byuro — we put the final dot on every task" }],
   },
   twitter: { card: "summary_large_image", images: [ogImage.home("en")] },
   robots: hasDomain ? { index: true, follow: true } : { index: false, follow: false },
