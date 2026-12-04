@@ -42,7 +42,7 @@
      Слоновая кость — фон, графит — текст, мох — действия и акценты.
      Коралл — только «точка» (лого, точка в конце заголовка, маркеры подписей). */
   --color-ink: #292924;      /* графит */
-  --color-paper: #f4f1ea;    /* песочный белый — основной фон */
+  --color-paper: #f4efe7;    /* слоновая кость — основной фон */
   --color-white: #ffffff;
   --color-sand: #e0d8cc;     /* тёплый лён — плашки, второй фон */
   --color-stone: #888779;    /* серо-оливковый — линии, крупные подписи */
@@ -184,7 +184,7 @@ h1, h2, h3, h4 { overflow-wrap: break-word; }
   .orb { display: block; border-radius: 50%; box-shadow: 0 18px 30px -10px rgb(41 41 36 / 0.35); }
   .orb-coral { background: radial-gradient(circle at 32% 28%, #fff 0 4%, #b9c2ae 9%, #5d6e56 42%, #43533e 82%, #2c3828 100%); }
   .orb-ink { background: radial-gradient(circle at 32% 28%, #fff 0 4%, #8c867b 10%, #3a3734 38%, #292924 80%); }
-  .orb-paper { background: radial-gradient(circle at 32% 28%, #fff 0 10%, #f4f1ea 40%, #d6ccb9 85%, #bfb29b 100%); }
+  .orb-paper { background: radial-gradient(circle at 32% 28%, #fff 0 10%, #f4efe7 40%, #d6ccb9 85%, #bfb29b 100%); }
 
   /* 3D-тумблер (UI-фрагмент) */
   .toggle3d {

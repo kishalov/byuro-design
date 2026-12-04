@@ -12,7 +12,7 @@ import { fontStack } from "./fonts";
 /* Коммерческое предложение в фирменном стиле Бюро — без логотипа и контактов (по ТЗ).
    Палитра и шрифты — из брендбука: Бумага, Чёрный, Песок, Коралл (акцент ≤10–15%). */
 
-const C = { ink: "#292924", paper: "#F4F1EA", sand: "#E0D8CC", coral: "#FF4D2E", moss: "#43533E", stone: "#5D5C51", line: "#D6CDBF", white: "#FFFFFF" };
+const C = { ink: "#292924", paper: "#F4EFE7", sand: "#E0D8CC", coral: "#FF4D2E", moss: "#43533E", stone: "#5D5C51", line: "#D6CDBF", white: "#FFFFFF" };
 
 export type QuoteDocProps = {
   t: CalcDict;
